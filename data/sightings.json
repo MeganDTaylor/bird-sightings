@@ -3447,6 +3447,13 @@
   ],
   "photos": [
    {
+    "file": "anhinga-4",
+    "original": "IMG_5327.JPG",
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
     "file": "anhinga-1",
     "original": "IMG_5328.JPG",
     "crop": [
@@ -3481,13 +3488,6 @@
      200
     ],
     "brighten": 1.15,
-    "place": "Black Point Wildlife Drive",
-    "state": "Florida",
-    "date": "2026-12-13"
-   },
-   {
-    "file": "anhinga-4",
-    "original": "IMG_5327.JPG",
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
