@@ -3484,6 +3484,20 @@
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
+   },
+   {
+    "file": "anhinga-4",
+    "original": "IMG_5327.JPG",
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "anhinga-5",
+    "original": "IMG_5331.JPG",
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -3879,6 +3893,13 @@
      480
     ],
     "brighten": 1,
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "snowy-egret-2",
+    "original": "IMG_5483.JPG",
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
