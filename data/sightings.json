@@ -1069,14 +1069,18 @@
   "sightings": [],
   "photos": [
    {
-    "file": "hero",
+    "file": "hero-2",
     "original": "IMG_5264.JPG",
     "crop": [
      180,
      175,
      330
     ],
-    "brighten": 1
+    "brighten": 1,
+    "mark_at": [
+     0.78,
+     0.84
+    ]
    }
   ],
   "feature": false

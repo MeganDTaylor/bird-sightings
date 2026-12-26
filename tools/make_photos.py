@@ -5,6 +5,7 @@
 FOLDERs hold the original photos. Originals are only read, never changed.
 Each photo gets photos/<file>.jpg (up to 2048 px) and photos/<file>-small.jpg
 (800 px), both watermarked and without camera or location data.
+"mark_at" moves the watermark: [right edge, baseline] as fractions of the photo.
 "crop" is [centre x, centre y, width] on a 480 x 320 frame.
 """
 import json, os, sys
@@ -20,10 +21,10 @@ def font(px):
         except OSError: pass
     return ImageFont.load_default(px)
 
-def watermark(im):
+def watermark(im, spot=None):
     px = max(15, round(im.width * .022)); pad = round(px * .9); f = font(px)
     shade = Image.new("RGBA", im.size); text = Image.new("RGBA", im.size)
-    at = (im.width - pad, im.height - pad)
+    at = (round(im.width * spot[0]), round(im.height * spot[1])) if spot else (im.width - pad, im.height - pad)
     ImageDraw.Draw(shade).text(at, MARK, font=f, anchor="rs", fill=(0, 0, 0, 190))
     ImageDraw.Draw(text).text(at, MARK, font=f, anchor="rs", fill=(255, 255, 255, 190))
     out = Image.alpha_composite(im.convert("RGBA"), shade.filter(ImageFilter.GaussianBlur(px / 7)))
@@ -54,5 +55,5 @@ for s in data:
         if g != 1: im = im.point(lambda v: round(255 * (v / 255) ** (1 / g)))
         for suffix, size, q in (("", 2048, 85), ("-small", 800, 82)):
             c = im.copy(); c.thumbnail((size, size), Image.LANCZOS)
-            watermark(c).save(os.path.join(ROOT, "photos", p["file"] + suffix + ".jpg"), quality=q, progressive=True)
+            watermark(c, p.get("mark_at")).save(os.path.join(ROOT, "photos", p["file"] + suffix + ".jpg"), quality=q, progressive=True)
         print(p["file"], im.size)
