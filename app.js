@@ -1,37 +1,37 @@
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const day = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'});
-const last = s => s.sightings.reduce((a, b) => a.date > b.date ? a : b, {date: ''});
-const where = s => { const v = s.photos[0]?.at || last(s); return v.place ? `${esc(v.place)}, ${v.state}` : ''; };
+// The newest date for a bird, from its photos and its life list sightings
+const newest = s => [...s.photos, ...s.sightings].reduce((d, v) => v.date > d ? v.date : d, '');
+const spot = v => v?.place ? `${esc(v.place)}, ${v.state}` : '';
+const filters = () => ({q: $('find').value.trim().toLowerCase(), st: $('state').value, y: $('year').value});
+// Photos that fit the state, year and place being looked for. A bird with no photo uses its sightings.
+const fits = (v, {st, y}) => (!st || v.state === st) && (!y || (v.date || '').startsWith(y));
+const pick = s => {
+  const f = filters(), ok = s.photos.map((p, i) => i).filter(i => fits(s.photos[i], f));
+  const here = f.q ? ok.find(i => (s.photos[i].place || '').toLowerCase().includes(f.q)) : undefined;
+  return here ?? ok[0] ?? 0;
+};
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 let all = [], groups = {}, kind = 'bird', shown = null, at = 0, from = null;
 
 const tile = s => {
-  const p = s.photos[0], none = p ? '' : s.videos ? 'Watch the videos' : 'Seen, no photo yet. ';
-  return `<a class="tile${p ? '' : ' bare'}" href="#${s.id}">${p ? `<img src="photos/${p.file}-small.jpg" alt="" loading="lazy">` : ''}<span>${esc(s.name)}<em>${none}${where(s)}</em></span></a>`;
+  const p = s.photos[pick(s)], none = p ? '' : s.videos ? 'Watch the videos' : 'Seen, no photo yet. ';
+  return `<a class="tile${p ? '' : ' bare'}" href="#${s.id}">${p ? `<img src="photos/${p.file}-small.jpg" alt="" loading="lazy">` : ''}<span>${esc(s.name)}<em>${none}${spot(p || s.sightings.at(-1))}</em></span></a>`;
 };
 
-const heading = (key, common, n) => `<button type="button" class="tile head" data-type="${esc(key)}" aria-pressed="${$('type').value === key}"><span>${common
-  ? `<b>${esc(key.slice(2))}</b><em>${esc(common)}</em>` : `<b>${esc(key.slice(2))}</b>`}<em>${n}${$('type').value === key ? ', show all' : ''}</em></span></button>`;
-
 function draw() {
-  const q = $('find').value.trim().toLowerCase(), type = $('type').value, st = $('state').value, y = $('year').value, sort = $('sort').value;
-  const hits = t => t.toLowerCase().includes(q), pool = all.filter(s => !kind || s.kind === kind), named = pool.filter(s => hits(s.name));
-  const list = (named.length ? named : pool.filter(s => hits([s.order, groups.orders[s.order], s.family, groups.families[s.family], s.group, ...s.sightings.map(v => v.place)].join(' '))))
+  const f = filters(), type = $('type').value, sort = $('sort').value;
+  const hits = t => (t || '').toLowerCase().includes(f.q), pool = all.filter(s => !kind || s.kind === kind), named = pool.filter(s => hits(s.name));
+  const list = (named.length ? named : pool.filter(s => [s.order, groups.orders[s.order], s.family, groups.families[s.family], s.group].some(hits)
+      || (s.photos.length ? s.photos : s.sightings).some(v => hits(v.place) && fits(v, f))))
     .filter(s => (!type || [`o:${s.order}`, `f:${s.family}`, `g:${s.group}`].includes(type))
-      && (!st && !y || s.sightings.some(v => (!st || v.state === st) && (!y || v.date.startsWith(y)))));
+      && (!f.st && !f.y || (s.photos.length ? s.photos : s.sightings).some(v => fits(v, f))));
   const what = kind === 'bird' ? (list.length === 1 ? 'bird' : 'birds') : 'to see';
   $('count').textContent = list.length ? `${list.length} ${what}` : 'Nothing matches. Try a different name, place or filter.';
-  if (sort === 'new') list.sort((a, b) => last(b).date.localeCompare(last(a).date));
+  if (sort === 'new') list.sort((a, b) => !a.photos.length - !b.photos.length || newest(b).localeCompare(newest(a)));
   if (sort === 'name') list.sort((a, b) => a.name.localeCompare(b.name));
-  let now = '';
-  $('wall').innerHTML = list.map(s => {
-    const key = s.kind === 'bird' ? (type[0] === 'f' ? `f:${s.family}` : `o:${s.order}`) : `g:${s.group}`;
-    const top = sort === 'group' && key !== now, name = key.slice(2);
-    now = key;
-    const n = top && list.filter(x => [x.order, x.family, x.group].includes(name)).length;
-    return (top ? heading(key, groups.orders[name] || groups.families[name], n) : '') + tile(s);
-  }).join('');
+  $('wall').innerHTML = list.map(tile).join('');
 }
 
 // Orders and families, with scientific names first
@@ -53,16 +53,16 @@ function photo(i) {
   at = n ? (i + n) % n : 0;
   big.hidden = !n;
   if (n) { big.src = `photos/${shown.photos[at].file}.jpg`; big.alt = `${shown.name}, photo ${at + 1} of ${n}`; }
+  $('v-seen').innerHTML = (n ? [shown.photos[at]] : shown.sightings).map(v => [spot(v), v.date && day(v.date)].filter(Boolean).join(', ')).join('<br>');
   $('prev').hidden = $('next').hidden = $('thumbs').hidden = n < 2;
   $('thumbs').innerHTML = shown.photos.map((p, j) => `<button data-i="${j}" aria-label="Photo ${j + 1}" aria-current="${j === at}"><img src="photos/${p.file}-small.jpg" alt=""></button>`).join('');
   $('thumbs').children[at]?.scrollIntoView({block: 'nearest', inline: 'nearest'});
 }
 function open() {
   $('v-name').textContent = shown.name;
-  $('v-seen').innerHTML = shown.sightings.map(s => `${esc(s.place)}, ${s.state}, ${day(s.date)}`).join('<br>');
   $('v-kind').textContent = [shown.number && `Life list no. ${shown.number}`, shown.order, shown.family && `${shown.family} (${groups.families[shown.family]})`, shown.group, shown.photos.length || shown.videos ? '' : 'No photo yet'].filter(Boolean).join(' · ');
   $('v-video').innerHTML = (shown.videos || []).map((v, i, l) => `<a href="https://www.youtube.com/watch?v=${v}" target="_blank" rel="noopener">Watch ${l.length > 1 ? `video ${i + 1}` : 'the video'}</a>`).join('');
-  photo(0);
+  photo(pick(shown));
   if (!$('view').open) $('view').showModal();
 }
 function route() {
@@ -77,11 +77,6 @@ function route() {
   }).finished.finally(() => $('big').style.viewTransitionName = '');
 }
 const shut = () => { history.replaceState(null, '', location.pathname + location.search); shown = null; if ($('view').open) $('view').close(); };
-$('wall').addEventListener('click', e => {
-  const h = e.target.closest('.head'); if (!h) return;
-  $('type').value = $('type').value === h.dataset.type ? '' : h.dataset.type;
-  draw(); $('photos').scrollIntoView();
-});
 $('wall').addEventListener('click', e => from = e.target.closest('.tile')?.querySelector('img') || null);
 $('close').onclick = shut;
 $('view').addEventListener('cancel', e => { e.preventDefault(); shut(); });
@@ -106,11 +101,11 @@ const get = f => fetch(f, {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.st
 Promise.all([get('data/sightings.json'), get('data/groups.json')]).then(([d, g]) => {
   groups = g;
   all = d.filter(s => s.kind !== 'site');
-  const seen = all.flatMap(s => s.sightings);
+  const seen = all.flatMap(s => s.photos.length ? s.photos : s.sightings);
   const add = (id, v) => $(id).insertAdjacentHTML('beforeend', [...new Set(v)].map(o => `<option>${esc(o)}</option>`).join(''));
   types();
-  add('state', seen.map(s => s.state).sort());
-  add('year', seen.map(s => s.date.slice(0, 4)).sort().reverse());
+  add('state', seen.map(s => s.state).filter(Boolean).sort());
+  add('year', seen.map(s => (s.date || '').slice(0, 4)).filter(Boolean).sort().reverse());
   $('total').textContent = Math.max(...all.map(s => s.number || 0));
   draw(); route();
   if (location.hash && !shown) $(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});

@@ -30,7 +30,6 @@ h1{position:absolute;left:var(--pad);bottom:92px;margin:0;font-weight:700;font-s
 .tile em{display:block;font-style:normal;font-weight:500;font-size:15px;letter-spacing:0;margin-top:3px;opacity:0;max-height:0;transition:opacity .25s,max-height .25s}
 .tile:hover em,.tile:focus-visible em{opacity:1;max-height:3em}
 .tile.bare{background:var(--sky)}.tile.bare::after{display:none}.tile.bare em{opacity:1;max-height:3em}
-.head{border:0;padding:0;background:var(--sky);font:inherit;text-align:left;cursor:pointer;transition:background .2s}.head:hover,.head[aria-pressed=true]{background:var(--ink)}.head::after{display:none}.head span{top:14px;display:flex;flex-direction:column}.head b{font-size:clamp(17px,1.9vw,31px);line-height:1.05;letter-spacing:-.03em;margin-bottom:4px}.head em,.head:hover em{opacity:1;max-height:none;font-size:16px;line-height:1.25}.head em:last-child{margin-top:auto}
 .tile:focus-visible{outline-offset:-5px}
 footer{position:relative;min-height:62vh;display:flex;flex-direction:column;justify-content:flex-end;padding:var(--pad);color:#fff;background:linear-gradient(#0000 45%,#0d2c52cc),var(--sky) url(photos/american-white-pelican-1.jpg) 50% 30%/cover}
 footer p{margin:0 0 16px;font-size:clamp(40px,7vw,104px);font-weight:700;line-height:.95;letter-spacing:-.045em}
@@ -53,7 +52,7 @@ dialog>button:hover{background:#fff;color:var(--ink)}
 [hidden]{display:none!important}
 ::view-transition-group(photo){animation-duration:.35s}
 @media(min-width:1900px){#wall{grid-template-columns:repeat(5,1fr)}}
-@media(max-width:900px){.head span{top:9px}.head em,.head:hover em{font-size:14px}#wall{grid-template-columns:1fr 1fr;gap:4px;padding:0 4px 4px}.tile span{left:10px;right:10px;bottom:8px;font-size:16px}.tile:not(.bare):not(.head) em{display:none}
+@media(max-width:900px){#wall{grid-template-columns:1fr 1fr;gap:4px;padding:0 4px 4px}.tile span{left:10px;right:10px;bottom:8px;font-size:16px}.tile:not(.bare) em{display:none}
 .bar{position:static;gap:6px}.kinds{width:100%}.bar button{padding:0 14px}.bar select,.bar input{flex:1 1 40%;max-width:none;width:auto}
 h1{font-size:min(21vw,15svh);bottom:76px}.hero p{font-size:18px}.hero img{height:70svh;object-position:78% 40%;-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}#thumbs button{width:72px;height:48px}}
 @media(prefers-reduced-motion:reduce){*,::view-transition-group(*){transition:none!important;animation:none!important;scroll-behavior:auto!important}}
