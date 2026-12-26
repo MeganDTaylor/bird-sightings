@@ -3328,12 +3328,12 @@
   ],
   "photos": [
    {
-    "file": "wood-stork-1",
-    "original": "IMG_5264.JPG",
+    "file": "wood-stork-2",
+    "original": "IMG_5265.JPG",
     "crop": [
-     243,
-     162,
-     260
+     240,
+     182,
+     270
     ],
     "brighten": 1,
     "place": "Cape Canaveral",
@@ -3341,12 +3341,12 @@
     "date": "2026-12-11"
    },
    {
-    "file": "wood-stork-2",
-    "original": "IMG_5265.JPG",
+    "file": "wood-stork-1",
+    "original": "IMG_5264.JPG",
     "crop": [
-     240,
-     182,
-     270
+     243,
+     162,
+     260
     ],
     "brighten": 1,
     "place": "Cape Canaveral",
