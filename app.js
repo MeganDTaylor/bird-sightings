@@ -3,7 +3,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';'
 const day = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'});
 // The newest date for a bird, from its photos and its life list sightings
 const newest = s => [...s.photos, ...s.sightings].reduce((d, v) => v.date > d ? v.date : d, '');
-const spot = v => v?.place ? `${esc(v.place)}, ${v.state}` : '';
+const spot = v => v ? [v.place, v.state].filter(Boolean).map(esc).join(', ') : '';
 const filters = () => ({q: $('find').value.trim().toLowerCase(), st: $('state').value, y: $('year').value});
 // Photos that fit the state, year and place being looked for. A bird with no photo uses its sightings.
 const fits = (v, {st, y}) => (!st || v.state === st) && (!y || (v.date || '').startsWith(y));

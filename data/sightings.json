@@ -354,7 +354,10 @@
    },
    {
     "file": "northern-shoveler-g2",
-    "original": "northern-shoveler-2.jpg"
+    "original": "northern-shoveler-2.jpg",
+    "place": "Cape May",
+    "state": "New Jersey",
+    "date": "2019-01-19"
    },
    {
     "file": "northern-shoveler-g3",
@@ -1340,7 +1343,9 @@
    {
     "file": "wild-turkey-g3",
     "original": "turkey-3.jpg",
-    "date": "2019-06-25"
+    "date": "2019-06-25",
+    "place": "Fredericksburg",
+    "state": "Virginia"
    },
    {
     "file": "wild-turkey-g4",
@@ -2291,7 +2296,10 @@
   "photos": [
    {
     "file": "american-coot-g1",
-    "original": "american-coot-1.jpg"
+    "original": "american-coot-1.jpg",
+    "place": "Norco",
+    "state": "California",
+    "date": "2023-04-10"
    },
    {
     "file": "american-coot-g2",
@@ -2299,14 +2307,6 @@
     "place": "Cape May",
     "state": "New Jersey",
     "date": "2019-01-19"
-   },
-   {
-    "file": "american-coot-g3",
-    "original": "american-coot-3.jpg"
-   },
-   {
-    "file": "american-coot-g4",
-    "original": "american-coot-4.jpg"
    },
    {
     "file": "american-coot-g5",
@@ -3801,10 +3801,6 @@
     "date": "2019-08-05"
    },
    {
-    "file": "great-egret-g2",
-    "original": "great-egret-2.jpg"
-   },
-   {
     "file": "great-egret-g3",
     "original": "great-egret-3.jpg",
     "place": "Cape May",
@@ -3907,7 +3903,10 @@
    },
    {
     "file": "snowy-egret-g4",
-    "original": "snowy-egret-4.jpg"
+    "original": "snowy-egret-4.jpg",
+    "place": "False Cape State Park",
+    "state": "Virginia",
+    "date": "2021-06-06"
    },
    {
     "file": "snowy-egret-g5",
@@ -4766,12 +4765,16 @@
    {
     "file": "bald-eagle-g8",
     "original": "bald-eagle-8.jpg",
-    "date": "2019-05-14"
+    "date": "2019-05-14",
+    "place": "Widewater State Park",
+    "state": "Virginia"
    },
    {
     "file": "bald-eagle-g9",
     "original": "bald-eagle-9.jpg",
-    "date": "2019-05-14"
+    "date": "2019-05-14",
+    "place": "Widewater State Park",
+    "state": "Virginia"
    },
    {
     "file": "bald-eagle-g10",
@@ -4816,7 +4819,10 @@
   "photos": [
    {
     "file": "red-shouldered-hawk-g1",
-    "original": "red-shouldered-hawk-3.jpg"
+    "original": "red-shouldered-hawk-3.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2019-01-14"
    },
    {
     "file": "red-shouldered-hawk-g2",
@@ -4827,7 +4833,10 @@
    },
    {
     "file": "red-shouldered-hawk-g3",
-    "original": "red-shouldered-hawk-2.jpg"
+    "original": "red-shouldered-hawk-2.jpg",
+    "place": "Burke",
+    "state": "Virginia",
+    "date": "2019-11-03"
    },
    {
     "file": "red-shouldered-hawk-g4",
@@ -5555,7 +5564,9 @@
    {
     "file": "pileated-woodpecker-g2",
     "original": "pileated-woodpecker-2.jpg",
-    "date": "2019-11-28"
+    "date": "2019-11-28",
+    "place": "Fredericksburg",
+    "state": "Virginia"
    },
    {
     "file": "pileated-woodpecker-g3",
@@ -5649,7 +5660,9 @@
    {
     "file": "northern-flicker-g1",
     "original": "common-flicker-1.jpg",
-    "date": "2019-12-18"
+    "date": "2019-12-18",
+    "place": "Fredericksburg",
+    "state": "Virginia"
    },
    {
     "file": "northern-flicker-g2",
@@ -5807,7 +5820,8 @@
    {
     "file": "olive-sided-flycatcher-g3",
     "original": "olive-sided-flycatcher-3.jpg",
-    "date": "2022-09-06"
+    "date": "2022-09-06",
+    "state": "Arizona"
    },
    {
     "file": "olive-sided-flycatcher-g4",
@@ -6192,7 +6206,8 @@
    {
     "file": "western-kingbird-g2",
     "original": "western-kingbird-2.jpg",
-    "date": "2022-09-06"
+    "date": "2022-09-06",
+    "state": "Arizona"
    },
    {
     "file": "western-kingbird-g3",
@@ -6772,11 +6787,17 @@
   "photos": [
    {
     "file": "tree-swallow-g1",
-    "original": "tree-swallow-1.jpg"
+    "original": "tree-swallow-1.jpg",
+    "place": "George Mason University",
+    "state": "Virginia",
+    "date": "2019-05-09"
    },
    {
     "file": "tree-swallow-g2",
-    "original": "tree-swallow-2.jpg"
+    "original": "tree-swallow-2.jpg",
+    "place": "George Mason University",
+    "state": "Virginia",
+    "date": "2019-05-09"
    }
   ]
  },
@@ -7443,7 +7464,10 @@
   "photos": [
    {
     "file": "golden-crowned-kinglet-g1",
-    "original": "golden-crowned-kinglet-1.jpg"
+    "original": "golden-crowned-kinglet-1.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-01-26"
    },
    {
     "file": "golden-crowned-kinglet-g2",
@@ -7734,7 +7758,10 @@
    },
    {
     "file": "hermit-thrush-g2",
-    "original": "hermit-thrush-2.jpg"
+    "original": "hermit-thrush-2.jpg",
+    "place": "Widewater State Park",
+    "state": "Virginia",
+    "date": "2018-12-26"
    },
    {
     "file": "hermit-thrush-g3",
@@ -8662,11 +8689,15 @@
   "photos": [
    {
     "file": "white-throated-sparrow-g1",
-    "original": "white-throated-sparrow-1.jpg"
+    "original": "white-throated-sparrow-1.jpg",
+    "place": "Prince William County",
+    "state": "Virginia"
    },
    {
     "file": "white-throated-sparrow-g2",
-    "original": "white-throated-sparrow-2.jpg"
+    "original": "white-throated-sparrow-2.jpg",
+    "place": "Prince William County",
+    "state": "Virginia"
    },
    {
     "file": "white-throated-sparrow-g3",
@@ -8882,7 +8913,10 @@
    },
    {
     "file": "eastern-towhee-g3",
-    "original": "eastern-towhee-3.jpg"
+    "original": "eastern-towhee-3.jpg",
+    "place": "Prince William Forest Park",
+    "state": "Virginia",
+    "date": "2022-04-23"
    },
    {
     "file": "eastern-towhee-g4",
@@ -10158,7 +10192,10 @@
   "photos": [
    {
     "file": "summer-tanager-g1",
-    "original": "summer-tanager-1.jpg"
+    "original": "summer-tanager-1.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
    },
    {
     "file": "summer-tanager-g2",
@@ -10559,7 +10596,9 @@
    {
     "file": "indigo-bunting-g1",
     "original": "indigo-bunting-1.jpg",
-    "date": "2022-07-23"
+    "date": "2022-07-23",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia"
    },
    {
     "file": "indigo-bunting-g2",
