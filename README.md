@@ -8,4 +8,6 @@ A photo site published with GitHub Pages. No build step: the pages read `data/si
 2. Run `python3 tools/make_photos.py FOLDER` with the folder of originals. It needs Pillow (`pip install pillow`). It writes the web copies, adds the "© Megan Taylor" watermark and leaves out camera and location data.
 3. Commit and push.
 
+`feature: true` lets a photo appear as a large tile; use it only for sharp, high-resolution shots. The wall shows the newest sightings first, and the opening photo is the `site-hero` entry. If a bird is added from a new state, update "nine states" in `index.html`.
+
 `number` is the life list number, or `null` if it has not been filled in. Keep originals out of this repository, and don't add photos of people.

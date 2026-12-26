@@ -35,7 +35,8 @@
     ],
     "brighten": 1.15
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "cinnamon-teal",
@@ -83,7 +84,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "horned-grebe",
@@ -128,7 +130,8 @@
      396
     ]
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "eurasian-collared-dove",
@@ -166,7 +169,8 @@
     ],
     "brighten": 1.2
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "greater-roadrunner",
@@ -194,7 +198,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "costas-hummingbird",
@@ -232,7 +237,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "royal-tern",
@@ -260,7 +266,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "wood-stork",
@@ -308,7 +315,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "anhinga",
@@ -356,7 +364,8 @@
     ],
     "brighten": 1.15
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "american-white-pelican",
@@ -394,7 +403,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "snowy-egret",
@@ -422,7 +432,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "tricolored-heron",
@@ -460,7 +471,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "reddish-egret",
@@ -508,7 +520,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "white-ibis",
@@ -546,7 +559,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "glossy-ibis",
@@ -594,7 +608,8 @@
     ],
     "brighten": 1.2
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "ash-throated-flycatcher",
@@ -632,7 +647,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "loggerhead-shrike",
@@ -680,7 +696,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "winter-wren",
@@ -697,7 +714,8 @@
     "date": "2026-12-19"
    }
   ],
-  "photos": []
+  "photos": [],
+  "feature": false
  },
  {
   "id": "white-crowned-sparrow",
@@ -735,7 +753,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "aberts-towhee",
@@ -773,7 +792,8 @@
     ],
     "brighten": 1.1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "boat-tailed-grackle",
@@ -811,7 +831,8 @@
     ],
     "brighten": 1.3
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "palm-warbler",
@@ -849,7 +870,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "monarch-caterpillar",
@@ -887,7 +909,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "american-alligator",
@@ -925,7 +948,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "wild-hog",
@@ -963,7 +987,8 @@
     ],
     "brighten": 1.2
    }
-  ]
+  ],
+  "feature": false
  },
  {
   "id": "saguaros-and-mountains",
@@ -1001,7 +1026,8 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": true
  },
  {
   "id": "heart-on-the-rock",
@@ -1029,6 +1055,30 @@
     ],
     "brighten": 1
    }
-  ]
+  ],
+  "feature": false
+ },
+ {
+  "id": "site-hero",
+  "name": "Opening photo",
+  "number": null,
+  "kind": "site",
+  "order": "",
+  "group": "",
+  "family": "",
+  "sightings": [],
+  "photos": [
+   {
+    "file": "hero",
+    "original": "IMG_5264.JPG",
+    "crop": [
+     180,
+     175,
+     330
+    ],
+    "brighten": 1
+   }
+  ],
+  "feature": false
  }
 ]
