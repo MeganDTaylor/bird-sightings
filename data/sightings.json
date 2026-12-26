@@ -5,7 +5,6 @@
   "number": 34,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -45,7 +44,6 @@
     "original": "canada-goose-6.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "CaeJqJK0CWk"
   ]
@@ -56,7 +54,6 @@
   "number": 31,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -109,7 +106,6 @@
     "original": "mute-swan-8.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "4NfVombmWgs"
   ]
@@ -120,7 +116,6 @@
   "number": 184,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -138,8 +133,7 @@
     "file": "black-swan-g2",
     "original": "black-swan-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "tundra-swan",
@@ -147,7 +141,6 @@
   "number": 131,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -169,8 +162,7 @@
     "file": "tundra-swan-g3",
     "original": "tundra-swan-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-black-duck",
@@ -178,7 +170,6 @@
   "number": 130,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -200,8 +191,7 @@
     "file": "american-black-duck-g3",
     "original": "american-black-duck-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "wood-duck",
@@ -209,7 +199,6 @@
   "number": 51,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -253,8 +242,7 @@
     "file": "wood-duck-g6",
     "original": "wood-duck-6.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "northern-shoveler",
@@ -262,7 +250,6 @@
   "number": 36,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -309,8 +296,7 @@
     "file": "northern-shoveler-g8",
     "original": "northern-shoveler-8.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "gadwall",
@@ -318,7 +304,6 @@
   "number": 33,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -349,8 +334,7 @@
     "file": "gadwall-g4",
     "original": "gadwall-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-wigeon",
@@ -358,7 +342,6 @@
   "number": 35,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -385,8 +368,7 @@
     "file": "american-wigeon-g3",
     "original": "american-wigeon-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "mallard",
@@ -394,7 +376,6 @@
   "number": 32,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -434,7 +415,6 @@
     "original": "mallard-6.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "KXfeb2gVoOc"
   ]
@@ -445,7 +425,6 @@
   "number": 83,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -499,8 +478,7 @@
     "file": "northern-pintail-g11",
     "original": "northern-pintail-11.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "green-winged-teal",
@@ -508,7 +486,6 @@
   "number": 70,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -534,8 +511,7 @@
     "file": "green-winged-teal-g4",
     "original": "green-winged-teal-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "canvasback",
@@ -543,7 +519,6 @@
   "number": 44,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -574,7 +549,6 @@
     "original": "canvasback-5.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "xjNM_t5YsSc"
   ]
@@ -585,7 +559,6 @@
   "number": 22,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -624,8 +597,7 @@
     "file": "ring-necked-duck-g6",
     "original": "ring-necked-duck-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "lesser-scaup",
@@ -633,7 +605,6 @@
   "number": 52,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -669,8 +640,7 @@
     "file": "lesser-scaup-g4",
     "original": "lesser-scaup-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "bufflehead",
@@ -678,7 +648,6 @@
   "number": 23,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -736,7 +705,6 @@
     "original": "bufflehead-8.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "XRkARuHL3lk"
   ]
@@ -747,7 +715,6 @@
   "number": 30,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -791,8 +758,7 @@
     "file": "hooded-merganser-g6",
     "original": "hooded-merganser-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-merganser",
@@ -800,7 +766,6 @@
   "number": 50,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -818,8 +783,7 @@
     "file": "common-merganser-g2",
     "original": "common-merganser-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ruddy-duck",
@@ -827,7 +791,6 @@
   "number": 29,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -854,8 +817,7 @@
     "file": "ruddy-duck-g3",
     "original": "ruddy-duck-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-pekin",
@@ -863,7 +825,6 @@
   "number": 42,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -897,8 +858,7 @@
     "file": "american-pekin-g6",
     "original": "american-pekin-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "pacific-black-duck-x-mallard-hybrid",
@@ -906,7 +866,6 @@
   "number": 66,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -928,8 +887,7 @@
     "file": "pacific-black-duck-x-mallard-hybrid-g3",
     "original": "pacific-black-duck-x-mallard-hybrid-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "blue-winged-teal",
@@ -937,7 +895,6 @@
   "number": 207,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -967,8 +924,7 @@
     ],
     "brighten": 1.15
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "cinnamon-teal",
@@ -976,7 +932,6 @@
   "number": 199,
   "kind": "bird",
   "order": "Anseriformes",
-  "group": "Ducks, Geese, and Waterfowl",
   "family": "Anatidae",
   "sightings": [
    {
@@ -1016,8 +971,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "wild-turkey",
@@ -1025,7 +979,6 @@
   "number": 68,
   "kind": "bird",
   "order": "Galliformes",
-  "group": "Turkeys",
   "family": "Phasianidae",
   "sightings": [
    {
@@ -1056,8 +1009,7 @@
     "file": "wild-turkey-g4",
     "original": "turkey-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "gambels-quail",
@@ -1065,7 +1017,6 @@
   "number": 166,
   "kind": "bird",
   "order": "Galliformes",
-  "group": "Quail",
   "family": "Odontophoridae",
   "sightings": [
    {
@@ -1111,8 +1062,7 @@
     "file": "gambels-quail-g9",
     "original": "gambels-quail-9.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "pied-billed-grebe",
@@ -1120,7 +1070,6 @@
   "number": 129,
   "kind": "bird",
   "order": "Podicipediformes",
-  "group": "Grebes",
   "family": "Podicipedidae",
   "sightings": [
    {
@@ -1138,8 +1087,7 @@
     "file": "pied-billed-grebe-g2",
     "original": "pied-billed-grebe-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "horned-grebe",
@@ -1147,7 +1095,6 @@
   "number": 192,
   "kind": "bird",
   "order": "Podicipediformes",
-  "group": "Grebes",
   "family": "Podicipedidae",
   "sightings": [
    {
@@ -1169,8 +1116,7 @@
     "file": "horned-grebe-g3",
     "original": "horned-grebe-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "rock-pigeon",
@@ -1178,7 +1124,6 @@
   "number": 98,
   "kind": "bird",
   "order": "Columbiformes",
-  "group": "Pigeons and Doves",
   "family": "Columbidae",
   "sightings": [
    {
@@ -1209,8 +1154,7 @@
     "file": "rock-pigeon-g4",
     "original": "rock-pigeon-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-ground-dove",
@@ -1218,7 +1162,6 @@
   "number": 162,
   "kind": "bird",
   "order": "Columbiformes",
-  "group": "Pigeons and Doves",
   "family": "Columbidae",
   "sightings": [
    {
@@ -1240,8 +1183,7 @@
     "file": "common-ground-dove-g3",
     "original": "common-ground-dove-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "white-winged-dove",
@@ -1249,7 +1191,6 @@
   "number": 143,
   "kind": "bird",
   "order": "Columbiformes",
-  "group": "Pigeons and Doves",
   "family": "Columbidae",
   "sightings": [
    {
@@ -1267,8 +1208,7 @@
     "file": "white-winged-dove-g2",
     "original": "white-winged-dove-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "mourning-dove",
@@ -1276,7 +1216,6 @@
   "number": 3,
   "kind": "bird",
   "order": "Columbiformes",
-  "group": "Pigeons and Doves",
   "family": "Columbidae",
   "sightings": [
    {
@@ -1330,8 +1269,7 @@
     "file": "mourning-dove-g11",
     "original": "mourning-dove-11.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "eurasian-collared-dove",
@@ -1339,7 +1277,6 @@
   "number": 196,
   "kind": "bird",
   "order": "Columbiformes",
-  "group": "Pigeons and Doves",
   "family": "Columbidae",
   "sightings": [
    {
@@ -1369,8 +1306,7 @@
     ],
     "brighten": 1.2
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "greater-roadrunner",
@@ -1378,7 +1314,6 @@
   "number": 158,
   "kind": "bird",
   "order": "Cuculiformes",
-  "group": "Cuckoos and Roadrunner",
   "family": "Cuculidae",
   "sightings": [
    {
@@ -1456,8 +1391,7 @@
     "file": "greater-roadrunner-g5",
     "original": "greater-roadrunner-5.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "yellow-billed-cuckoo",
@@ -1465,7 +1399,6 @@
   "number": 78,
   "kind": "bird",
   "order": "Cuculiformes",
-  "group": "Cuckoos and Roadrunner",
   "family": "Cuculidae",
   "sightings": [
    {
@@ -1509,7 +1442,6 @@
     "original": "yellow-billed-cuckoo-7.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "Ma6zAl-H81Y"
   ]
@@ -1520,7 +1452,6 @@
   "number": 153,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1542,8 +1473,7 @@
     "file": "rivolis-hummingbird-g3",
     "original": "rivolis-hummingbird-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ruby-throated-hummingbird",
@@ -1551,7 +1481,6 @@
   "number": 1,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1582,7 +1511,6 @@
     "original": "ruby-throated-hummingbird-5.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "krlohMlpdsI"
   ]
@@ -1593,7 +1521,6 @@
   "number": 144,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1623,8 +1550,7 @@
     "file": "annas-hummingbird-g5",
     "original": "annas-hummingbird-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "rufous-hummingbird",
@@ -1632,7 +1558,6 @@
   "number": 154,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1650,8 +1575,7 @@
     "file": "rufous-hummingbird-g2",
     "original": "rufous-hummingbird-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "broad-billed-hummingbird",
@@ -1659,7 +1583,6 @@
   "number": 145,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1677,8 +1600,7 @@
     "file": "broad-billed-hummingbird-g2",
     "original": "broad-billed-hummingbird-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "costas-hummingbird",
@@ -1686,7 +1608,6 @@
   "number": 198,
   "kind": "bird",
   "order": "Caprimulgiformes",
-  "group": "Hummingbirds",
   "family": "Trochilidae",
   "sightings": [
    {
@@ -1716,8 +1637,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "clapper-rail",
@@ -1725,7 +1645,6 @@
   "number": 190,
   "kind": "bird",
   "order": "Gruiformes",
-  "group": "Rails, Gallinules, and Coots",
   "family": "Rallidae",
   "sightings": [
    {
@@ -1747,8 +1666,7 @@
     "file": "clapper-rail-g3",
     "original": "clapper-rail-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-gallinule",
@@ -1756,7 +1674,6 @@
   "number": 134,
   "kind": "bird",
   "order": "Gruiformes",
-  "group": "Rails, Gallinules, and Coots",
   "family": "Rallidae",
   "sightings": [
    {
@@ -1782,8 +1699,7 @@
     "file": "common-gallinule-g4",
     "original": "common-gallinule-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-coot",
@@ -1791,7 +1707,6 @@
   "number": 37,
   "kind": "bird",
   "order": "Gruiformes",
-  "group": "Rails, Gallinules, and Coots",
   "family": "Rallidae",
   "sightings": [
    {
@@ -1831,8 +1746,7 @@
     "file": "american-coot-g5",
     "original": "american-coot-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-necked-stilt",
@@ -1840,7 +1754,6 @@
   "number": 179,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Recurvirostridae",
   "sightings": [
    {
@@ -1870,8 +1783,7 @@
     "file": "black-necked-stilt-g5",
     "original": "black-necked-stilt-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-oystercatcher",
@@ -1879,7 +1791,6 @@
   "number": 113,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Haematopodidae",
   "sightings": [
    {
@@ -1901,8 +1812,7 @@
     "file": "american-oystercatcher-g3",
     "original": "american-oystercatcher-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "black-bellied-plover",
@@ -1910,7 +1820,6 @@
   "number": 183,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Charadriidae",
   "sightings": [
    {
@@ -1932,8 +1841,7 @@
     "file": "black-bellied-plover-g3",
     "original": "black-bellied-plover-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "semipalmated-plover",
@@ -1941,7 +1849,6 @@
   "number": 112,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Charadriidae",
   "sightings": [
    {
@@ -1963,8 +1870,7 @@
     "file": "semipalmated-plover-g3",
     "original": "semipalmated-plover-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "killdeer",
@@ -1972,7 +1878,6 @@
   "number": 46,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Charadriidae",
   "sightings": [
    {
@@ -1990,8 +1895,7 @@
     "file": "killdeer-g2",
     "original": "killdeer-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "whimbrel",
@@ -1999,7 +1903,6 @@
   "number": 114,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2017,8 +1920,7 @@
     "file": "whimbrel-g2",
     "original": "whimbrel-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ruddy-turnstone",
@@ -2026,7 +1928,6 @@
   "number": 111,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2056,8 +1957,7 @@
     "file": "ruddy-turnstone-g5",
     "original": "ruddy-turnstone-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "sanderling",
@@ -2065,7 +1965,6 @@
   "number": 101,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2092,7 +1991,6 @@
     "original": "sanderling-4.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "G7moPp6ibV8"
   ]
@@ -2103,7 +2001,6 @@
   "number": 177,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2129,8 +2026,7 @@
     "file": "dunlin-g4",
     "original": "dunlin-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "semipalmated-sandpiper",
@@ -2138,7 +2034,6 @@
   "number": 110,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2156,8 +2051,7 @@
     "file": "semipalmated-sandpiper-g2",
     "original": "semipalmated-sandpiper-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "short-billed-dowitcher",
@@ -2165,7 +2059,6 @@
   "number": 115,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2199,8 +2092,7 @@
     "file": "short-billed-dowitcher-g6",
     "original": "short-billed-dowitcher-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "spotted-sandpiper",
@@ -2208,7 +2100,6 @@
   "number": 56,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2242,8 +2133,7 @@
     "file": "spotted-sandpiper-g6",
     "original": "spotted-sandpiper-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "solitary-sandpiper",
@@ -2251,7 +2141,6 @@
   "number": 63,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2273,8 +2162,7 @@
     "file": "solitary-sandpiper-g3",
     "original": "solitary-sandpiper-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "greater-yellowlegs",
@@ -2282,7 +2170,6 @@
   "number": 185,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2300,8 +2187,7 @@
     "file": "greater-yellowlegs-g2",
     "original": "greater-yellowlegs-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "willet",
@@ -2309,7 +2195,6 @@
   "number": 182,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Scolopacidae",
   "sightings": [
    {
@@ -2331,8 +2216,7 @@
     "file": "willet-g3",
     "original": "willet-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "laughing-gull",
@@ -2340,7 +2224,6 @@
   "number": 92,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2366,8 +2249,7 @@
     "file": "laughing-gull-g4",
     "original": "laughing-gull-4.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "ring-billed-gull",
@@ -2375,7 +2257,6 @@
   "number": 71,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2435,8 +2316,7 @@
     "file": "ring-billed-gull-g10",
     "original": "ring-billed-gull-10.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "herring-gull",
@@ -2444,7 +2324,6 @@
   "number": 100,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2462,8 +2341,7 @@
     "file": "herring-gull-g2",
     "original": "herring-gull-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "great-black-backed-gull",
@@ -2471,7 +2349,6 @@
   "number": 107,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2489,8 +2366,7 @@
     "file": "great-black-backed-gull-g2",
     "original": "great-black-backed-gull-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-tern",
@@ -2498,7 +2374,6 @@
   "number": 102,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2520,8 +2395,7 @@
     "file": "common-tern-g3",
     "original": "common-tern-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "forsters-tern",
@@ -2529,7 +2403,6 @@
   "number": 180,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2551,8 +2424,7 @@
     "file": "forsters-tern-g3",
     "original": "forsters-tern-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-skimmer",
@@ -2560,7 +2432,6 @@
   "number": 178,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2582,8 +2453,7 @@
     "file": "black-skimmer-g3",
     "original": "black-skimmer-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "royal-tern",
@@ -2591,7 +2461,6 @@
   "number": 200,
   "kind": "bird",
   "order": "Charadriiformes",
-  "group": "Sandpipers, Plovers, and Gulls",
   "family": "Laridae",
   "sightings": [
    {
@@ -2611,8 +2480,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "wood-stork",
@@ -2620,7 +2488,6 @@
   "number": 201,
   "kind": "bird",
   "order": "Ciconiiformes",
-  "group": "Storks",
   "family": "Ciconiidae",
   "sightings": [
    {
@@ -2660,8 +2527,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "double-crested-cormorant",
@@ -2669,7 +2535,6 @@
   "number": 43,
   "kind": "bird",
   "order": "Suliformes",
-  "group": "Cormorants and Anhingas",
   "family": "Phalacrocoracidae",
   "sightings": [
    {
@@ -2716,8 +2581,7 @@
     "file": "double-crested-cormorant-g8",
     "original": "double-crested-cormorant-8.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "anhinga",
@@ -2725,7 +2589,6 @@
   "number": 204,
   "kind": "bird",
   "order": "Suliformes",
-  "group": "Cormorants and Anhingas",
   "family": "Anhingidae",
   "sightings": [
    {
@@ -2765,8 +2628,7 @@
     ],
     "brighten": 1.15
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "brown-pelican",
@@ -2774,7 +2636,6 @@
   "number": 99,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Pelecanidae",
   "sightings": [
    {
@@ -2821,9 +2682,45 @@
     "original": "brown-pelican-9.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "ZJQBTcLRYB8"
+  ]
+ },
+ {
+  "id": "american-white-pelican",
+  "name": "American White Pelican",
+  "number": 203,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "family": "Pelecanidae",
+  "sightings": [
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "american-white-pelican-1",
+    "original": "IMG_5299.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "american-white-pelican-2",
+    "original": "IMG_5301.JPG",
+    "crop": [
+     235,
+     100,
+     330
+    ],
+    "brighten": 1
+   }
   ]
  },
  {
@@ -2832,7 +2729,6 @@
   "number": 38,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -2929,8 +2825,7 @@
     "file": "great-blue-heron-g18",
     "original": "great-blue-heron-18.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "great-egret",
@@ -2938,7 +2833,6 @@
   "number": 39,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -2986,8 +2880,7 @@
     "file": "great-egret-g7",
     "original": "great-egret-7.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "snowy-egret",
@@ -2995,7 +2888,6 @@
   "number": 116,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3054,8 +2946,7 @@
     "file": "snowy-egret-g6",
     "original": "snowy-egret-6.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "little-blue-heron",
@@ -3063,7 +2954,6 @@
   "number": 135,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3081,8 +2971,7 @@
     "file": "little-blue-heron-g2",
     "original": "little-blue-heron-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "tricolored-heron",
@@ -3090,7 +2979,6 @@
   "number": 136,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3137,8 +3025,7 @@
     "file": "tricolored-heron-g3",
     "original": "tricolored-heron-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "green-heron",
@@ -3146,7 +3033,6 @@
   "number": 69,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3213,8 +3099,7 @@
     "file": "green-heron-g13",
     "original": "green-heron-13.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-crowned-night-heron",
@@ -3222,7 +3107,6 @@
   "number": 109,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3274,8 +3158,7 @@
     "file": "black-crowned-night-heron-g8",
     "original": "black-crowned-night-heron-8.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-crowned-night-heron",
@@ -3283,7 +3166,6 @@
   "number": 181,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Ardeidae",
   "sightings": [
    {
@@ -3301,8 +3183,54 @@
     "file": "yellow-crowned-night-heron-g2",
     "original": "yellow-crowned-night-heron-2.jpg"
    }
+  ]
+ },
+ {
+  "id": "reddish-egret",
+  "name": "Reddish Egret",
+  "number": 206,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
   ],
-  "feature": false
+  "photos": [
+   {
+    "file": "reddish-egret-1",
+    "original": "IMG_5405.JPG",
+    "crop": [
+     245,
+     163,
+     240
+    ],
+    "brighten": 1.1
+   },
+   {
+    "file": "reddish-egret-2",
+    "original": "IMG_5400.JPG",
+    "crop": [
+     230,
+     185,
+     260
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "reddish-egret-3",
+    "original": "IMG_5398.JPG",
+    "crop": [
+     250,
+     140,
+     330
+    ],
+    "brighten": 1
+   }
+  ]
  },
  {
   "id": "white-ibis",
@@ -3310,7 +3238,6 @@
   "number": 108,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Threskiornithidae",
   "sightings": [
    {
@@ -3357,8 +3284,7 @@
     "file": "white-ibis-g3",
     "original": "white-ibis-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "roseate-spoonbill",
@@ -3366,7 +3292,6 @@
   "number": 123,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Threskiornithidae",
   "sightings": [
    {
@@ -3408,96 +3333,7 @@
     "file": "roseate-spoonbill-g8",
     "original": "roseate-spoonbill-8.jpg"
    }
-  ],
-  "feature": false
- },
- {
-  "id": "american-white-pelican",
-  "name": "American White Pelican",
-  "number": 203,
-  "kind": "bird",
-  "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
-  "family": "Pelecanidae",
-  "sightings": [
-   {
-    "place": "Ulumay Wildlife Sanctuary",
-    "state": "Florida",
-    "date": "2026-12-11"
-   }
-  ],
-  "photos": [
-   {
-    "file": "american-white-pelican-1",
-    "original": "IMG_5299.JPG",
-    "crop": [
-     240,
-     160,
-     480
-    ],
-    "brighten": 1
-   },
-   {
-    "file": "american-white-pelican-2",
-    "original": "IMG_5301.JPG",
-    "crop": [
-     235,
-     100,
-     330
-    ],
-    "brighten": 1
-   }
-  ],
-  "feature": false
- },
- {
-  "id": "reddish-egret",
-  "name": "Reddish Egret",
-  "number": 206,
-  "kind": "bird",
-  "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
-  "family": "Ardeidae",
-  "sightings": [
-   {
-    "place": "Black Point Wildlife Drive",
-    "state": "Florida",
-    "date": "2026-12-13"
-   }
-  ],
-  "photos": [
-   {
-    "file": "reddish-egret-1",
-    "original": "IMG_5405.JPG",
-    "crop": [
-     245,
-     163,
-     240
-    ],
-    "brighten": 1.1
-   },
-   {
-    "file": "reddish-egret-2",
-    "original": "IMG_5400.JPG",
-    "crop": [
-     230,
-     185,
-     260
-    ],
-    "brighten": 1
-   },
-   {
-    "file": "reddish-egret-3",
-    "original": "IMG_5398.JPG",
-    "crop": [
-     250,
-     140,
-     330
-    ],
-    "brighten": 1
-   }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "glossy-ibis",
@@ -3505,7 +3341,6 @@
   "number": 205,
   "kind": "bird",
   "order": "Pelecaniformes",
-  "group": "Herons, Egrets, and Pelicans",
   "family": "Threskiornithidae",
   "sightings": [
    {
@@ -3545,8 +3380,7 @@
     ],
     "brighten": 1.2
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-vulture",
@@ -3554,7 +3388,6 @@
   "number": 77,
   "kind": "bird",
   "order": "Cathartiformes",
-  "group": "Vultures",
   "family": "Cathartidae",
   "sightings": [
    {
@@ -3572,8 +3405,7 @@
     "file": "black-vulture-g2",
     "original": "black-vulture-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "turkey-vulture",
@@ -3581,7 +3413,6 @@
   "number": 27,
   "kind": "bird",
   "order": "Cathartiformes",
-  "group": "Vultures",
   "family": "Cathartidae",
   "sightings": [
    {
@@ -3595,8 +3426,7 @@
     "file": "turkey-vulture-g1",
     "original": "turkey-vulture-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "osprey",
@@ -3604,7 +3434,6 @@
   "number": 49,
   "kind": "bird",
   "order": "Accipitriformes",
-  "group": "Birds of Prey",
   "family": "Pandionidae",
   "sightings": [
    {
@@ -3664,8 +3493,7 @@
     "file": "osprey-g10",
     "original": "osprey-10.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "coopers-hawk",
@@ -3673,7 +3501,6 @@
   "number": 171,
   "kind": "bird",
   "order": "Accipitriformes",
-  "group": "Birds of Prey",
   "family": "Accipitridae",
   "sightings": [
    {
@@ -3691,8 +3518,7 @@
     "file": "coopers-hawk-g2",
     "original": "coopers-hawk-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "bald-eagle",
@@ -3700,7 +3526,6 @@
   "number": 20,
   "kind": "bird",
   "order": "Accipitriformes",
-  "group": "Birds of Prey",
   "family": "Accipitridae",
   "sightings": [
    {
@@ -3764,8 +3589,7 @@
     "file": "bald-eagle-g11",
     "original": "bald-eagle-11.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "red-shouldered-hawk",
@@ -3773,7 +3597,6 @@
   "number": 28,
   "kind": "bird",
   "order": "Accipitriformes",
-  "group": "Birds of Prey",
   "family": "Accipitridae",
   "sightings": [
    {
@@ -3821,8 +3644,7 @@
     "file": "red-shouldered-hawk-g7",
     "original": "red-shouldered-hawk-7.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-screech-owl",
@@ -3830,7 +3652,6 @@
   "number": 81,
   "kind": "bird",
   "order": "Strigiformes",
-  "group": "Owls",
   "family": "Strigidae",
   "sightings": [
    {
@@ -3839,8 +3660,7 @@
     "date": "2020-09-06"
    }
   ],
-  "photos": [],
-  "feature": false
+  "photos": []
  },
  {
   "id": "barred-owl",
@@ -3848,7 +3668,6 @@
   "number": 80,
   "kind": "bird",
   "order": "Strigiformes",
-  "group": "Owls",
   "family": "Strigidae",
   "sightings": [
    {
@@ -3870,8 +3689,7 @@
     "file": "barred-owl-g3",
     "original": "barred-owl-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "belted-kingfisher",
@@ -3879,7 +3697,6 @@
   "number": 61,
   "kind": "bird",
   "order": "Coraciiformes",
-  "group": "Kingfishers",
   "family": "Alcedinidae",
   "sightings": [
    {
@@ -3910,8 +3727,7 @@
     "file": "belted-kingfisher-g4",
     "original": "belted-kingfisher-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-bellied-sapsucker",
@@ -3919,7 +3735,6 @@
   "number": 19,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -3997,8 +3812,7 @@
     "file": "yellow-bellied-sapsucker-g12",
     "original": "yellow-bellied-sapsucker-12.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "red-headed-woodpecker",
@@ -4006,7 +3820,6 @@
   "number": 17,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4071,7 +3884,6 @@
     "original": "red-headed-woodpecker-11.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "QAY1XKuwxmM"
   ]
@@ -4082,7 +3894,6 @@
   "number": 155,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4104,8 +3915,7 @@
     "file": "acorn-woodpecker-g3",
     "original": "acorn-woodpecker-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "gila-woodpecker",
@@ -4113,7 +3923,6 @@
   "number": 146,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4139,8 +3948,7 @@
     "file": "gila-woodpecker-g4",
     "original": "gila-woodpecker-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "red-bellied-woodpecker",
@@ -4148,7 +3956,6 @@
   "number": 10,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4190,8 +3997,7 @@
     "file": "red-bellied-woodpecker-g8",
     "original": "red-bellied-woodpecker-8.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "downy-woodpecker",
@@ -4199,7 +4005,6 @@
   "number": 9,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4221,8 +4026,7 @@
     "file": "downy-woodpecker-g3",
     "original": "downy-woodpecker-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ladder-backed-woodpecker",
@@ -4230,7 +4034,6 @@
   "number": 163,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4252,8 +4055,7 @@
     "file": "ladder-backed-woodpecker-g3",
     "original": "ladder-backed-woodpecker-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hairy-woodpecker",
@@ -4261,7 +4063,6 @@
   "number": 97,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4300,8 +4101,7 @@
     "file": "hairy-woodpecker-g6",
     "original": "hairy-woodpecker-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "arizona-woodpecker",
@@ -4309,7 +4109,6 @@
   "number": 167,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4331,8 +4130,7 @@
     "file": "arizona-woodpecker-g3",
     "original": "arizona-woodpecker-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "pileated-woodpecker",
@@ -4340,7 +4138,6 @@
   "number": 11,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4400,7 +4197,6 @@
     "original": "pileated-woodpecker-11.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "2dae1ibR1P4",
    "P2M87xyxEHk"
@@ -4412,7 +4208,6 @@
   "number": 12,
   "kind": "bird",
   "order": "Piciformes",
-  "group": "Woodpeckers",
   "family": "Picidae",
   "sightings": [
    {
@@ -4467,8 +4262,7 @@
     "file": "northern-flicker-g10",
     "original": "common-flicker-10.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-kestrel",
@@ -4476,7 +4270,6 @@
   "number": 127,
   "kind": "bird",
   "order": "Falconiformes",
-  "group": "Falcons",
   "family": "Falconidae",
   "sightings": [
    {
@@ -4510,8 +4303,7 @@
     "file": "american-kestrel-g6",
     "original": "american-kestrel-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "olive-sided-flycatcher",
@@ -4519,7 +4311,6 @@
   "number": 156,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4545,8 +4336,7 @@
     "file": "olive-sided-flycatcher-g4",
     "original": "olive-sided-flycatcher-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-wood-pewee",
@@ -4554,7 +4344,6 @@
   "number": 89,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4593,8 +4382,7 @@
     "file": "eastern-wood-pewee-g6",
     "original": "eastern-wood-pewee-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "acadian-flycatcher",
@@ -4602,7 +4390,6 @@
   "number": 79,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4637,8 +4424,7 @@
     "file": "acadian-flycatcher-g5",
     "original": "acadian-flycatcher-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hammonds-flycatcher",
@@ -4646,7 +4432,6 @@
   "number": 168,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4672,8 +4457,7 @@
     "file": "hammonds-flycatcher-g4",
     "original": "hammonds-flycatcher-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-phoebe",
@@ -4681,7 +4465,6 @@
   "number": 174,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4699,8 +4482,7 @@
     "file": "black-phoebe-g2",
     "original": "black-phoebe-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-phoebe",
@@ -4708,7 +4490,6 @@
   "number": 95,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4730,8 +4511,7 @@
     "file": "eastern-phoebe-g3",
     "original": "eastern-phoebe-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "great-crested-flycatcher",
@@ -4739,7 +4519,6 @@
   "number": 74,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4808,7 +4587,6 @@
     "original": "great-crested-flycatcher-12.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "X2x9RTB944U"
   ]
@@ -4819,7 +4597,6 @@
   "number": 147,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4841,8 +4618,7 @@
     "file": "western-kingbird-g3",
     "original": "western-kingbird-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-kingbird",
@@ -4850,7 +4626,6 @@
   "number": 59,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4873,8 +4648,7 @@
     "file": "eastern-kingbird-g2",
     "original": "eastern-kingbird-2.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "scissor-tailed-flycatcher",
@@ -4882,7 +4656,6 @@
   "number": 176,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4908,8 +4681,7 @@
     "file": "scissor-tailed-flycatcher-g4",
     "original": "scissor-tailed-flycatcher-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ash-throated-flycatcher",
@@ -4917,7 +4689,6 @@
   "number": 193,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Flycatchers",
   "family": "Tyrannidae",
   "sightings": [
    {
@@ -4947,8 +4718,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "loggerhead-shrike",
@@ -4956,7 +4726,6 @@
   "number": 197,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Shrikes",
   "family": "Laniidae",
   "sightings": [
    {
@@ -4996,8 +4765,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "white-eyed-vireo",
@@ -5005,7 +4773,6 @@
   "number": 119,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Vireos",
   "family": "Vireonidae",
   "sightings": [
    {
@@ -5023,8 +4790,7 @@
     "file": "white-eyed-vireo-g2",
     "original": "white-eyed-vireo-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-throated-vireo",
@@ -5032,7 +4798,6 @@
   "number": 120,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Vireos",
   "family": "Vireonidae",
   "sightings": [
    {
@@ -5058,8 +4823,7 @@
     "file": "yellow-throated-vireo-g4",
     "original": "yellow-throated-vireo-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "blue-headed-vireo",
@@ -5067,7 +4831,6 @@
   "number": 133,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Vireos",
   "family": "Vireonidae",
   "sightings": [
    {
@@ -5093,8 +4856,7 @@
     "file": "blue-headed-vireo-g4",
     "original": "blue-headed-vireo-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "red-eyed-vireo",
@@ -5102,7 +4864,6 @@
   "number": 94,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Vireos",
   "family": "Vireonidae",
   "sightings": [
    {
@@ -5134,7 +4895,6 @@
     "original": "red-eyed-vireo-4.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "P_mFr8SzdEo"
   ]
@@ -5145,7 +4905,6 @@
   "number": 15,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Crows and Jays",
   "family": "Corvidae",
   "sightings": [
    {
@@ -5171,8 +4930,7 @@
     "file": "blue-jay-g4",
     "original": "blue-jay-4.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "mexican-jay",
@@ -5180,7 +4938,6 @@
   "number": 149,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Crows and Jays",
   "family": "Corvidae",
   "sightings": [
    {
@@ -5202,8 +4959,7 @@
     "file": "mexican-jay-g3",
     "original": "mexican-jay-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-crow",
@@ -5211,7 +4967,6 @@
   "number": 62,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Crows and Jays",
   "family": "Corvidae",
   "sightings": [
    {
@@ -5225,8 +4980,7 @@
     "file": "american-crow-g1",
     "original": "american-crow-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-raven",
@@ -5234,7 +4988,6 @@
   "number": 137,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Crows and Jays",
   "family": "Corvidae",
   "sightings": [
    {
@@ -5252,8 +5005,7 @@
     "file": "common-raven-g2",
     "original": "common-raven-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "horned-lark",
@@ -5261,7 +5013,6 @@
   "number": 188,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Larks",
   "family": "Alaudidae",
   "sightings": [
    {
@@ -5279,8 +5030,7 @@
     "file": "horned-lark-g2",
     "original": "horned-lark-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "purple-martin",
@@ -5288,7 +5038,6 @@
   "number": 58,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Swallows",
   "family": "Hirundinidae",
   "sightings": [
    {
@@ -5302,8 +5051,7 @@
     "file": "purple-martin-g1",
     "original": "purple-martin-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "tree-swallow",
@@ -5311,7 +5059,6 @@
   "number": 57,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Swallows",
   "family": "Hirundinidae",
   "sightings": [
    {
@@ -5334,8 +5081,7 @@
     "file": "tree-swallow-g2",
     "original": "tree-swallow-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "barn-swallow",
@@ -5343,7 +5089,6 @@
   "number": 64,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Swallows",
   "family": "Hirundinidae",
   "sightings": [
    {
@@ -5382,8 +5127,7 @@
     "file": "barn-swallow-g6",
     "original": "barn-swallow-6.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "carolina-chickadee",
@@ -5391,7 +5135,6 @@
   "number": 5,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Chickadees and Titmice",
   "family": "Paridae",
   "sightings": [
    {
@@ -5438,8 +5181,7 @@
     "file": "carolina-chickadee-g8",
     "original": "carolina-chickadee-8.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "bridled-titmouse",
@@ -5447,7 +5189,6 @@
   "number": 164,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Chickadees and Titmice",
   "family": "Paridae",
   "sightings": [
    {
@@ -5473,8 +5214,7 @@
     "file": "bridled-titmouse-g4",
     "original": "bridled-titmouse-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "tufted-titmouse",
@@ -5482,7 +5222,6 @@
   "number": 7,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Chickadees and Titmice",
   "family": "Paridae",
   "sightings": [
    {
@@ -5505,7 +5244,6 @@
     "original": "tufted-titmouse-3.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "jb5s1Gyxypg"
   ]
@@ -5516,7 +5254,6 @@
   "number": 169,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Verdin",
   "family": "Remizidae",
   "sightings": [
    {
@@ -5542,8 +5279,7 @@
     "file": "verdin-g4",
     "original": "verdin-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "bushtit",
@@ -5551,7 +5287,6 @@
   "number": 172,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Bushtit",
   "family": "Aegithalidae",
   "sightings": [
    {
@@ -5577,8 +5312,7 @@
     "file": "bushtit-g4",
     "original": "bushtit-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "white-breasted-nuthatch",
@@ -5586,7 +5320,6 @@
   "number": 4,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Nuthatches",
   "family": "Sittidae",
   "sightings": [
    {
@@ -5624,8 +5357,7 @@
     "file": "white-breasted-nuthatch-g7",
     "original": "white-breasted-nuthatch-7.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "brown-creeper",
@@ -5633,7 +5365,6 @@
   "number": 128,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Treecreepers",
   "family": "Certhiidae",
   "sightings": [
    {
@@ -5651,8 +5382,7 @@
     "file": "brown-creeper-g2",
     "original": "brown-creeper-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "rock-wren",
@@ -5660,7 +5390,6 @@
   "number": 148,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Wrens",
   "family": "Troglodytidae",
   "sightings": [
    {
@@ -5678,8 +5407,7 @@
     "file": "rock-wren-g2",
     "original": "rock-wren-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "marsh-wren",
@@ -5687,7 +5415,6 @@
   "number": 186,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Wrens",
   "family": "Troglodytidae",
   "sightings": [
    {
@@ -5705,8 +5432,7 @@
     "file": "marsh-wren-g2",
     "original": "marsh-wren-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "carolina-wren",
@@ -5714,7 +5440,6 @@
   "number": 13,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Wrens",
   "family": "Troglodytidae",
   "sightings": [
    {
@@ -5750,7 +5475,6 @@
     "original": "carolina-wren-5.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "7SyhKfDb-Tg"
   ]
@@ -5761,7 +5485,6 @@
   "number": 170,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Wrens",
   "family": "Troglodytidae",
   "sightings": [
    {
@@ -5783,8 +5506,7 @@
     "file": "cactus-wren-g3",
     "original": "cactus-wren-3.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "winter-wren",
@@ -5792,7 +5514,6 @@
   "number": 209,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Wrens",
   "family": "Troglodytidae",
   "sightings": [
    {
@@ -5801,8 +5522,7 @@
     "date": "2026-12-19"
    }
   ],
-  "photos": [],
-  "feature": false
+  "photos": []
  },
  {
   "id": "blue-gray-gnatcatcher",
@@ -5810,7 +5530,6 @@
   "number": 65,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Gnatcatchers",
   "family": "Polioptilidae",
   "sightings": [
    {
@@ -5841,8 +5560,7 @@
     "file": "blue-gray-gnatcatcher-g4",
     "original": "blue-gray-gnatcatcher-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "golden-crowned-kinglet",
@@ -5850,7 +5568,6 @@
   "number": 41,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Kinglets",
   "family": "Regulidae",
   "sightings": [
    {
@@ -5893,8 +5610,7 @@
     "file": "golden-crowned-kinglet-g7",
     "original": "golden-crowned-kinglet-7.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ruby-crowned-kinglet",
@@ -5902,7 +5618,6 @@
   "number": 40,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Kinglets",
   "family": "Regulidae",
   "sightings": [
    {
@@ -5928,8 +5643,7 @@
     "file": "ruby-crowned-kinglet-g4",
     "original": "ruby-crowned-kinglet-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-bluebird",
@@ -5937,7 +5651,6 @@
   "number": 2,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -5989,7 +5702,6 @@
     "original": "eastern-bluebird-9.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "rLpsFoMnP94"
   ]
@@ -6000,7 +5712,6 @@
   "number": 173,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -6026,8 +5737,7 @@
     "file": "western-bluebird-g4",
     "original": "western-bluebird-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "gray-cheeked-thrush",
@@ -6035,7 +5745,6 @@
   "number": 93,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -6057,8 +5766,7 @@
     "file": "gray-cheeked-thrush-g3",
     "original": "gray-cheeked-thrush-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hermit-thrush",
@@ -6066,7 +5774,6 @@
   "number": 16,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -6098,7 +5805,6 @@
     "original": "hermit-thrush-4.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "Rd3KNRcXCVM"
   ]
@@ -6109,7 +5815,6 @@
   "number": 117,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -6132,7 +5837,6 @@
     "original": "wood-thrush-3.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "NPShc-dEJ-0"
   ]
@@ -6143,7 +5847,6 @@
   "number": 45,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Thrushes and Bluebirds",
   "family": "Turdidae",
   "sightings": [
    {
@@ -6161,8 +5864,7 @@
     "file": "american-robin-g2",
     "original": "american-robin-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "gray-catbird",
@@ -6170,7 +5872,6 @@
   "number": 55,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Mockingbirds and Thrashers",
   "family": "Mimidae",
   "sightings": [
    {
@@ -6200,8 +5901,7 @@
     "file": "gray-catbird-g5",
     "original": "gray-catbird-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "curve-billed-thrasher",
@@ -6209,7 +5909,6 @@
   "number": 138,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Mockingbirds and Thrashers",
   "family": "Mimidae",
   "sightings": [
    {
@@ -6231,8 +5930,7 @@
     "file": "curve-billed-thrasher-g3",
     "original": "curve-billed-thrasher-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "brown-thrasher",
@@ -6240,7 +5938,6 @@
   "number": 73,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Mockingbirds and Thrashers",
   "family": "Mimidae",
   "sightings": [
    {
@@ -6262,8 +5959,7 @@
     "file": "brown-thrasher-g3",
     "original": "brown-thrasher-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "northern-mockingbird",
@@ -6271,7 +5967,6 @@
   "number": 26,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Mockingbirds and Thrashers",
   "family": "Mimidae",
   "sightings": [
    {
@@ -6302,8 +5997,7 @@
     "file": "northern-mockingbird-g4",
     "original": "northern-mockingbird-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "european-starling",
@@ -6311,7 +6005,6 @@
   "number": 86,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Starlings",
   "family": "Sturnidae",
   "sightings": [
    {
@@ -6361,8 +6054,7 @@
     "file": "european-starling-g10",
     "original": "european-starling-10.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "cedar-waxwing",
@@ -6370,7 +6062,6 @@
   "number": 67,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Waxwings",
   "family": "Bombycillidae",
   "sightings": [
    {
@@ -6422,8 +6113,7 @@
     "file": "cedar-waxwing-g8",
     "original": "cedar-waxwing-8.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "phainopepla",
@@ -6431,7 +6121,6 @@
   "number": 187,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Phainopepla",
   "family": "Ptiliogonatidae",
   "sightings": [
    {
@@ -6449,8 +6138,7 @@
     "file": "phainopepla-g2",
     "original": "phainopepla-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "olive-warbler",
@@ -6458,7 +6146,6 @@
   "number": 150,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Olive Warbler",
   "family": "Peucedramidae",
   "sightings": [
    {
@@ -6476,8 +6163,7 @@
     "file": "olive-warbler-g2",
     "original": "olive-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "house-finch",
@@ -6485,7 +6171,6 @@
   "number": 14,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Finches",
   "family": "Fringillidae",
   "sightings": [
    {
@@ -6528,8 +6213,7 @@
     "file": "house-finch-g7",
     "original": "house-finch-7.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "pine-siskin",
@@ -6537,7 +6221,6 @@
   "number": 85,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Finches",
   "family": "Fringillidae",
   "sightings": [
    {
@@ -6567,8 +6250,7 @@
     "file": "pine-siskin-g5",
     "original": "pine-siskin-5.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "lesser-goldfinch",
@@ -6576,7 +6258,6 @@
   "number": 139,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Finches",
   "family": "Fringillidae",
   "sightings": [
    {
@@ -6594,8 +6275,7 @@
     "file": "lesser-goldfinch-g2",
     "original": "lesser-goldfinch-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-goldfinch",
@@ -6603,7 +6283,6 @@
   "number": 6,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Finches",
   "family": "Fringillidae",
   "sightings": [
    {
@@ -6621,8 +6300,7 @@
     "file": "american-goldfinch-g2",
     "original": "american-gold-finch-1.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "chipping-sparrow",
@@ -6630,7 +6308,6 @@
   "number": 21,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6669,8 +6346,7 @@
     "file": "chipping-sparrow-g6",
     "original": "chipping-sparrow-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "field-sparrow",
@@ -6678,7 +6354,6 @@
   "number": 105,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6704,8 +6379,7 @@
     "file": "field-sparrow-g4",
     "original": "field-sparrow-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "five-striped-sparrow",
@@ -6713,7 +6387,6 @@
   "number": 159,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6731,8 +6404,7 @@
     "file": "five-striped-sparrow-g2",
     "original": "five-striped-sparrow-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "dark-eyed-junco",
@@ -6740,7 +6412,6 @@
   "number": 8,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6762,8 +6433,7 @@
     "file": "dark-eyed-junco-g3",
     "original": "dark-eyed-slate-colored-junco-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-eyed-junco",
@@ -6771,7 +6441,6 @@
   "number": 151,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6793,8 +6462,7 @@
     "file": "yellow-eyed-junco-g3",
     "original": "yellow-eyed-junco-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "white-throated-sparrow",
@@ -6802,7 +6470,6 @@
   "number": 24,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6842,8 +6509,7 @@
     "file": "white-throated-sparrow-g5",
     "original": "white-throated-sparrow-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "song-sparrow",
@@ -6851,7 +6517,6 @@
   "number": 84,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6895,8 +6560,7 @@
     "file": "song-sparrow-g6",
     "original": "song-sparrow-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "seaside-sparrow",
@@ -6904,7 +6568,6 @@
   "number": 191,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6922,8 +6585,7 @@
     "file": "seaside-sparrow-g2",
     "original": "seaside-sparrow-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "swamp-sparrow",
@@ -6931,7 +6593,6 @@
   "number": 82,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6945,8 +6606,7 @@
     "file": "swamp-sparrow-g1",
     "original": "swamp-sparrow-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "spotted-towhee",
@@ -6954,7 +6614,6 @@
   "number": 152,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -6972,8 +6631,7 @@
     "file": "spotted-towhee-g2",
     "original": "spotted-towhee-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "eastern-towhee",
@@ -6981,7 +6639,6 @@
   "number": 47,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -7012,8 +6669,7 @@
     "file": "eastern-towhee-g4",
     "original": "eastern-towhee-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "white-crowned-sparrow",
@@ -7021,7 +6677,6 @@
   "number": 195,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -7051,8 +6706,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "aberts-towhee",
@@ -7060,7 +6714,6 @@
   "number": 194,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Sparrows, Towhees, and Juncos",
   "family": "Passerellidae",
   "sightings": [
    {
@@ -7090,8 +6743,7 @@
     ],
     "brighten": 1.1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-breasted-chat",
@@ -7099,7 +6751,6 @@
   "number": 189,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Yellow-breasted Chat",
   "family": "Icteriidae",
   "sightings": [
    {
@@ -7108,8 +6759,7 @@
     "date": "2025-05-25"
    }
   ],
-  "photos": [],
-  "feature": false
+  "photos": []
  },
  {
   "id": "eastern-meadowlark",
@@ -7117,7 +6767,6 @@
   "number": 90,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7160,8 +6809,7 @@
     "file": "eastern-meadowlark-g7",
     "original": "eastern-meadowlark-7.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "orchard-oriole",
@@ -7169,7 +6817,6 @@
   "number": 91,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7213,7 +6860,6 @@
     "original": "orchard-oriole-7.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "uN7wCflODJY"
   ]
@@ -7224,7 +6870,6 @@
   "number": 25,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7281,8 +6926,7 @@
     "file": "red-winged-blackbird-g8",
     "original": "redwinged-blackbird-8.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "brown-headed-cowbird",
@@ -7290,7 +6934,6 @@
   "number": 48,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7304,8 +6947,7 @@
     "file": "brown-headed-cowbird-g1",
     "original": "brown-headed-cow-bird-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-grackle",
@@ -7313,7 +6955,6 @@
   "number": 60,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7339,8 +6980,7 @@
     "file": "common-grackle-g4",
     "original": "common-grackle-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "great-tailed-grackle",
@@ -7348,7 +6988,6 @@
   "number": 160,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7366,8 +7005,7 @@
     "file": "great-tailed-grackle-g2",
     "original": "great-tailed-grackle-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "boat-tailed-grackle",
@@ -7375,7 +7013,6 @@
   "number": 208,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Blackbirds and Orioles",
   "family": "Icteridae",
   "sightings": [
    {
@@ -7405,8 +7042,7 @@
     ],
     "brighten": 1.3
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "ovenbird",
@@ -7414,7 +7050,6 @@
   "number": 75,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7450,7 +7085,6 @@
     "original": "ovenbird-5.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "d0AMvH5E3bc"
   ]
@@ -7461,7 +7095,6 @@
   "number": 122,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7487,8 +7120,7 @@
     "file": "louisiana-waterthrush-g4",
     "original": "louisiana-waterthrush-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-and-white-warbler",
@@ -7496,7 +7128,6 @@
   "number": 121,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7526,8 +7157,7 @@
     "file": "black-and-white-warbler-g5",
     "original": "black-and-white-warbler-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "prothonotary-warbler",
@@ -7535,7 +7165,6 @@
   "number": 118,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7557,8 +7186,7 @@
     "file": "prothonotary-warbler-g3",
     "original": "prothonotary-warbler-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "macgillivrays-warbler",
@@ -7566,7 +7194,6 @@
   "number": 140,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7584,8 +7211,7 @@
     "file": "macgillivrays-warbler-g2",
     "original": "macgillivrays-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "common-yellowthroat",
@@ -7593,7 +7219,6 @@
   "number": 104,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7619,8 +7244,7 @@
     "file": "common-yellowthroat-g4",
     "original": "common-yellowthroat-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hooded-warbler",
@@ -7628,7 +7252,6 @@
   "number": 132,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7650,8 +7273,7 @@
     "file": "hooded-warbler-g3",
     "original": "hooded-warbler-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-redstart",
@@ -7659,7 +7281,6 @@
   "number": 88,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7685,8 +7306,7 @@
     "file": "american-redstart-g4",
     "original": "american-redstart-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "cape-may-warbler",
@@ -7694,7 +7314,6 @@
   "number": 126,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7712,8 +7331,7 @@
     "file": "cape-may-warbler-g2",
     "original": "cape-may-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "northern-parula",
@@ -7721,7 +7339,6 @@
   "number": 175,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7751,8 +7368,7 @@
     "file": "northern-parula-g5",
     "original": "northern-parula-5.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "magnolia-warbler",
@@ -7760,7 +7376,6 @@
   "number": 124,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7778,8 +7393,7 @@
     "file": "magnolia-warbler-g2",
     "original": "magnolia-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "black-throated-blue-warbler",
@@ -7787,7 +7401,6 @@
   "number": 125,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7809,8 +7422,7 @@
     "file": "black-throated-blue-warbler-g3",
     "original": "black-throated-blue-warbler-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "pine-warbler",
@@ -7818,7 +7430,6 @@
   "number": 106,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7836,8 +7447,7 @@
     "file": "pine-warbler-g2",
     "original": "pine-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "yellow-rumped-warbler",
@@ -7845,7 +7455,6 @@
   "number": 87,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7896,8 +7505,7 @@
     "file": "yellow-rumped-warbler-g9",
     "original": "yellow-rumped-warbler-9.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hermit-warbler",
@@ -7905,7 +7513,6 @@
   "number": 165,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7923,8 +7530,7 @@
     "file": "hermit-warbler-g2",
     "original": "hermit-warbler-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "wilsons-warbler",
@@ -7932,7 +7538,6 @@
   "number": 141,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7954,8 +7559,7 @@
     "file": "wilsons-warbler-g3",
     "original": "wilsons-warbler-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "painted-redstart",
@@ -7963,7 +7567,6 @@
   "number": 157,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -7981,8 +7584,7 @@
     "file": "painted-redstart-g2",
     "original": "painted-redstart-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "palm-warbler",
@@ -7990,7 +7592,6 @@
   "number": 202,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Warblers",
   "family": "Parulidae",
   "sightings": [
    {
@@ -8020,8 +7621,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "summer-tanager",
@@ -8029,7 +7629,6 @@
   "number": 54,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8077,7 +7676,6 @@
     "original": "summer-tanager-8.jpg"
    }
   ],
-  "feature": false,
   "videos": [
    "05m3cQZXVNc"
   ]
@@ -8088,7 +7686,6 @@
   "number": 76,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8119,8 +7716,7 @@
     "file": "scarlet-tanager-g4",
     "original": "scarlet-tanager-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "western-tanager",
@@ -8128,7 +7724,6 @@
   "number": 161,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8146,8 +7741,7 @@
     "file": "western-tanager-g2",
     "original": "western-tanager-2.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "northern-cardinal",
@@ -8155,7 +7749,6 @@
   "number": 18,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8214,8 +7807,7 @@
     "file": "northern-cardinal-g11",
     "original": "northern-cardinal-11.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "rose-breasted-grosbeak",
@@ -8223,7 +7815,6 @@
   "number": 72,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8249,8 +7840,7 @@
     "file": "rose-breasted-grosbeak-g4",
     "original": "rose-breasted-grosbeak-4.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "blue-grosbeak",
@@ -8258,7 +7848,6 @@
   "number": 103,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8292,8 +7881,7 @@
     "file": "blue-grosbeak-g6",
     "original": "blue-grosbeak-6.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "lazuli-bunting",
@@ -8301,7 +7889,6 @@
   "number": 142,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8323,8 +7910,7 @@
     "file": "lazuli-bunting-g3",
     "original": "lazuli-bunting-3.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "indigo-bunting",
@@ -8332,7 +7918,6 @@
   "number": 96,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Cardinals, Tanagers, and Buntings",
   "family": "Cardinalidae",
   "sightings": [
    {
@@ -8380,7 +7965,6 @@
     "original": "indigo-bunting-8.jpg"
    }
   ],
-  "feature": true,
   "videos": [
    "CR8C5-Fttq0"
   ]
@@ -8391,7 +7975,6 @@
   "number": 53,
   "kind": "bird",
   "order": "Passeriformes",
-  "group": "Old World Sparrows",
   "family": "Passeridae",
   "sightings": [
    {
@@ -8417,8 +8000,7 @@
     "file": "house-sparrow-g4",
     "original": "house-sparrow-4.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "monarch-caterpillar",
@@ -8456,8 +8038,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "american-alligator",
@@ -8495,8 +8076,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "wild-hog",
@@ -8534,8 +8114,7 @@
     ],
     "brighten": 1.2
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "saguaros-and-mountains",
@@ -8573,8 +8152,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "heart-on-the-rock",
@@ -8602,8 +8180,7 @@
     ],
     "brighten": 1
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "hydrangea",
@@ -8619,8 +8196,7 @@
     "file": "hydrangea-g1",
     "original": "flowers-2.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "iris",
@@ -8644,8 +8220,7 @@
     "file": "iris-g3",
     "original": "flowers-9.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "peony",
@@ -8669,8 +8244,7 @@
     "file": "peony-g3",
     "original": "flowers-6.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "rose",
@@ -8690,8 +8264,7 @@
     "file": "rose-g2",
     "original": "flowers-10.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "allium",
@@ -8707,8 +8280,7 @@
     "file": "allium-g1",
     "original": "flowers-11.jpg"
    }
-  ],
-  "feature": true
+  ]
  },
  {
   "id": "rhododendron",
@@ -8724,8 +8296,7 @@
     "file": "rhododendron-g1",
     "original": "flowers-12.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "orchid",
@@ -8741,8 +8312,7 @@
     "file": "orchid-g1",
     "original": "flowers-14.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "holiday-cactus",
@@ -8758,8 +8328,7 @@
     "file": "holiday-cactus-g1",
     "original": "flowers-13.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "canna",
@@ -8775,8 +8344,7 @@
     "file": "canna-g1",
     "original": "flowers-1.jpg"
    }
-  ],
-  "feature": false
+  ]
  },
  {
   "id": "insects-on-video",
@@ -8788,7 +8356,6 @@
   "family": "",
   "sightings": [],
   "photos": [],
-  "feature": false,
   "videos": [
    "1yP4QOrfV8g",
    "z_ZezVN7KrE",
@@ -8819,7 +8386,6 @@
      0.84
     ]
    }
-  ],
-  "feature": false
+  ]
  }
 ]

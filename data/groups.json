@@ -1,0 +1,35 @@
+{
+ "orders": {
+  "Anseriformes": "Ducks, Geese, and Waterfowl",
+  "Galliformes": "Turkeys and Quail",
+  "Podicipediformes": "Grebes",
+  "Columbiformes": "Pigeons and Doves",
+  "Cuculiformes": "Cuckoos and Roadrunner",
+  "Caprimulgiformes": "Hummingbirds",
+  "Gruiformes": "Rails, Gallinules, and Coots",
+  "Charadriiformes": "Sandpipers, Plovers, and Gulls",
+  "Ciconiiformes": "Storks",
+  "Suliformes": "Cormorants and Anhingas",
+  "Pelecaniformes": "Herons, Egrets, and Pelicans",
+  "Cathartiformes": "Vultures",
+  "Accipitriformes": "Birds of Prey",
+  "Strigiformes": "Owls",
+  "Coraciiformes": "Kingfishers",
+  "Piciformes": "Woodpeckers",
+  "Falconiformes": "Falcons",
+  "Passeriformes": "Perching Birds"
+ },
+ "families": {
+  "Anatidae": "Ducks, Geese, and Waterfowl", "Phasianidae": "Turkeys", "Odontophoridae": "Quail", "Podicipedidae": "Grebes",
+  "Columbidae": "Pigeons and Doves", "Cuculidae": "Cuckoos and Roadrunner", "Trochilidae": "Hummingbirds", "Rallidae": "Rails, Gallinules, and Coots",
+  "Recurvirostridae": "Stilts", "Haematopodidae": "Oystercatchers", "Charadriidae": "Plovers", "Scolopacidae": "Sandpipers", "Laridae": "Gulls, Terns, and Skimmers",
+  "Ciconiidae": "Storks", "Phalacrocoracidae": "Cormorants", "Anhingidae": "Anhingas",
+  "Pelecanidae": "Pelicans", "Ardeidae": "Herons and Egrets", "Threskiornithidae": "Ibises and Spoonbills",
+  "Cathartidae": "Vultures", "Pandionidae": "Osprey", "Accipitridae": "Hawks and Eagles", "Strigidae": "Owls", "Alcedinidae": "Kingfishers", "Picidae": "Woodpeckers", "Falconidae": "Falcons",
+  "Tyrannidae": "Flycatchers", "Laniidae": "Shrikes", "Vireonidae": "Vireos", "Corvidae": "Crows and Jays", "Alaudidae": "Larks", "Hirundinidae": "Swallows",
+  "Paridae": "Chickadees and Titmice", "Remizidae": "Verdin", "Aegithalidae": "Bushtit", "Sittidae": "Nuthatches", "Certhiidae": "Treecreepers", "Troglodytidae": "Wrens",
+  "Polioptilidae": "Gnatcatchers", "Regulidae": "Kinglets", "Turdidae": "Thrushes and Bluebirds", "Mimidae": "Mockingbirds and Thrashers", "Sturnidae": "Starlings",
+  "Bombycillidae": "Waxwings", "Ptiliogonatidae": "Silky-flycatchers", "Peucedramidae": "Olive Warbler", "Fringillidae": "Finches", "Passerellidae": "Sparrows, Towhees, and Juncos",
+  "Icteriidae": "Yellow-breasted Chat", "Icteridae": "Blackbirds and Orioles", "Parulidae": "Warblers", "Cardinalidae": "Cardinals, Tanagers, and Buntings", "Passeridae": "Old World Sparrows"
+ }
+}

@@ -8,10 +8,10 @@ A photo site published with GitHub Pages. No build step: the pages read `data/si
 2. Run `python3 tools/make_photos.py FOLDER` with the folder of originals. It needs Pillow (`pip install pillow`). It writes the web copies, adds the "© Megan Taylor" watermark and leaves out camera and location data.
 3. Commit and push.
 
-`feature: true` lets a photo appear as a large tile; use it only for sharp, high-resolution shots. The wall shows the newest sightings first, and the opening photo is the `site-hero` entry. If a bird is added from a new state, update "nine states" in `index.html`.
+Every photo on the wall is the same size. Birds are arranged by `order` and `family`; the common names and their sequence are in `data/groups.json`, so add any new order or family there. The opening photo is the `site-hero` entry. If a bird is added from a new state, update "nine states" in `index.html`.
 
 `number` is the life list number, or `null` if it has not been filled in. Keep originals out of this repository, and don't add photos of people.
 
-Each bird's `photos` are shown in order, so the first one is its picture on the wall. Files ending in `-g1`, `-g2` and so on came from the earlier Google Site. A photo can carry `at` (place and state) when the first photo is not from the latest sighting. `videos` holds YouTube IDs. Songbirds use their family as the `group`.
+Each bird's `photos` are shown in order, so the first one is its picture on the wall. Files ending in `-g1`, `-g2` and so on came from the earlier Google Site. A photo can carry `at` (place and state) when the first photo is not from the latest sighting. `videos` holds YouTube IDs. Only `nature` entries use `group`.
 
 Browsers keep old files for a while. When `style.css` or `app.js` changes, raise the `?v=` number on both in `index.html`. When replacing a photo, give it a new file name.
