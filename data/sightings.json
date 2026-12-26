@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "blue-winged-teal",
+  "name": "Blue-winged Teal",
+  "number": 207,
+  "kind": "bird",
+  "order": "Anseriformes",
+  "group": "Ducks, Geese, and Waterfowl",
+  "family": "Anatidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "blue-winged-teal-1",
+    "original": "IMG_5559.JPG",
+    "crop": [
+     240,
+     130,
+     230
+    ],
+    "brighten": 1.15
+   },
+   {
+    "file": "blue-winged-teal-2",
+    "original": "IMG_5563.JPG",
+    "crop": [
+     200,
+     120,
+     330
+    ],
+    "brighten": 1.15
+   }
+  ]
+ },
+ {
+  "id": "cinnamon-teal",
+  "name": "Cinnamon Teal",
+  "number": 199,
+  "kind": "bird",
+  "order": "Anseriformes",
+  "group": "Ducks, Geese, and Waterfowl",
+  "family": "Anatidae",
+  "sightings": [
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   }
+  ],
+  "photos": [
+   {
+    "file": "cinnamon-teal-1",
+    "original": "IMG_5202.JPG",
+    "crop": [
+     251,
+     137,
+     150
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "cinnamon-teal-2",
+    "original": "IMG_5195.JPG",
+    "crop": [
+     240,
+     120,
+     200
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "cinnamon-teal-3",
+    "original": "IMG_5201.JPG",
+    "crop": [
+     235,
+     175,
+     170
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "horned-grebe",
+  "name": "Horned Grebe",
+  "number": 192,
+  "kind": "bird",
+  "order": "Podicipediformes",
+  "group": "Grebes",
+  "family": "Podicipedidae",
+  "sightings": [
+   {
+    "place": "Occoquan Bay National Wildlife Refuge",
+    "state": "Virginia",
+    "date": "2026-03-07"
+   }
+  ],
+  "photos": [
+   {
+    "file": "horned-grebe-1",
+    "original": "grebe1.png",
+    "crop": [
+     250,
+     136,
+     407
+    ]
+   },
+   {
+    "file": "horned-grebe-2",
+    "original": "grebe2.png",
+    "crop": [
+     200,
+     133,
+     399
+    ]
+   },
+   {
+    "file": "horned-grebe-3",
+    "original": "grebe3.png",
+    "crop": [
+     215,
+     132,
+     396
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eurasian-collared-dove",
+  "name": "Eurasian Collared-Dove",
+  "number": 196,
+  "kind": "bird",
+  "order": "Columbiformes",
+  "group": "Pigeons and Doves",
+  "family": "Columbidae",
+  "sightings": [
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   }
+  ],
+  "photos": [
+   {
+    "file": "eurasian-collared-dove-1",
+    "original": "IMG_4899.JPG",
+    "crop": [
+     235,
+     163,
+     150
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "eurasian-collared-dove-2",
+    "original": "IMG_4895.JPG",
+    "crop": [
+     235,
+     140,
+     170
+    ],
+    "brighten": 1.2
+   }
+  ]
+ },
+ {
+  "id": "greater-roadrunner",
+  "name": "Greater Roadrunner",
+  "number": null,
+  "kind": "bird",
+  "order": "Cuculiformes",
+  "group": "Cuckoos and Roadrunner",
+  "family": "Cuculidae",
+  "sightings": [
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   }
+  ],
+  "photos": [
+   {
+    "file": "greater-roadrunner-1",
+    "original": "IMG_5066.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "costas-hummingbird",
+  "name": "Costa's Hummingbird",
+  "number": 198,
+  "kind": "bird",
+  "order": "Caprimulgiformes",
+  "group": "Hummingbirds",
+  "family": "Trochilidae",
+  "sightings": [
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
+   }
+  ],
+  "photos": [
+   {
+    "file": "costas-hummingbird-1",
+    "original": "IMG_4979.JPG",
+    "crop": [
+     238,
+     161,
+     100
+    ],
+    "brighten": 1.2
+   },
+   {
+    "file": "costas-hummingbird-2",
+    "original": "IMG_4980.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "royal-tern",
+  "name": "Royal Tern",
+  "number": 200,
+  "kind": "bird",
+  "order": "Charadriiformes",
+  "group": "Sandpipers, Plovers, and Gulls",
+  "family": "Laridae",
+  "sightings": [
+   {
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "royal-tern-1",
+    "original": "IMG_5236.JPG",
+    "crop": [
+     265,
+     150,
+     150
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "wood-stork",
+  "name": "Wood Stork",
+  "number": 201,
+  "kind": "bird",
+  "order": "Ciconiiformes",
+  "group": "Storks",
+  "family": "Ciconiidae",
+  "sightings": [
+   {
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "wood-stork-1",
+    "original": "IMG_5264.JPG",
+    "crop": [
+     243,
+     162,
+     260
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "wood-stork-2",
+    "original": "IMG_5265.JPG",
+    "crop": [
+     240,
+     182,
+     270
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "wood-stork-3",
+    "original": "IMG_5267.JPG",
+    "crop": [
+     255,
+     170,
+     240
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "anhinga",
+  "name": "Anhinga",
+  "number": 204,
+  "kind": "bird",
+  "order": "Suliformes",
+  "group": "Cormorants and Anhingas",
+  "family": "Anhingidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "anhinga-1",
+    "original": "IMG_5328.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "anhinga-2",
+    "original": "IMG_5569.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "anhinga-3",
+    "original": "IMG_5479.JPG",
+    "crop": [
+     233,
+     158,
+     200
+    ],
+    "brighten": 1.15
+   }
+  ]
+ },
+ {
+  "id": "american-white-pelican",
+  "name": "American White Pelican",
+  "number": 203,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Pelecanidae",
+  "sightings": [
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "american-white-pelican-1",
+    "original": "IMG_5299.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "american-white-pelican-2",
+    "original": "IMG_5301.JPG",
+    "crop": [
+     235,
+     100,
+     330
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "snowy-egret",
+  "name": "Snowy Egret",
+  "number": null,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Ardeidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "snowy-egret-1",
+    "original": "IMG_5493.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "tricolored-heron",
+  "name": "Tricolored Heron",
+  "number": null,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Ardeidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "tricolored-heron-1",
+    "original": "IMG_5474.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "tricolored-heron-2",
+    "original": "IMG_5421.JPG",
+    "crop": [
+     225,
+     180,
+     300
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "reddish-egret",
+  "name": "Reddish Egret",
+  "number": 206,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Ardeidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "reddish-egret-1",
+    "original": "IMG_5405.JPG",
+    "crop": [
+     245,
+     163,
+     240
+    ],
+    "brighten": 1.1
+   },
+   {
+    "file": "reddish-egret-2",
+    "original": "IMG_5400.JPG",
+    "crop": [
+     230,
+     185,
+     260
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "reddish-egret-3",
+    "original": "IMG_5398.JPG",
+    "crop": [
+     250,
+     140,
+     330
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "white-ibis",
+  "name": "White Ibis",
+  "number": null,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Threskiornithidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "white-ibis-1",
+    "original": "IMG_5357.JPG",
+    "crop": [
+     250,
+     180,
+     280
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "white-ibis-2",
+    "original": "IMG_5355.JPG",
+    "crop": [
+     240,
+     165,
+     280
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "glossy-ibis",
+  "name": "Glossy Ibis",
+  "number": 205,
+  "kind": "bird",
+  "order": "Pelecaniformes",
+  "group": "Herons, Egrets, and Pelicans",
+  "family": "Threskiornithidae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "glossy-ibis-1",
+    "original": "IMG_5368.JPG",
+    "crop": [
+     260,
+     165,
+     300
+    ],
+    "brighten": 1.35
+   },
+   {
+    "file": "glossy-ibis-2",
+    "original": "IMG_5365.JPG",
+    "crop": [
+     240,
+     155,
+     260
+    ],
+    "brighten": 1.2
+   },
+   {
+    "file": "glossy-ibis-3",
+    "original": "IMG_5371.JPG",
+    "crop": [
+     240,
+     150,
+     260
+    ],
+    "brighten": 1.2
+   }
+  ]
+ },
+ {
+  "id": "ash-throated-flycatcher",
+  "name": "Ash-throated Flycatcher",
+  "number": 193,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Tyrannidae",
+  "sightings": [
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   }
+  ],
+  "photos": [
+   {
+    "file": "ash-throated-flycatcher-1",
+    "original": "IMG_4825.JPG",
+    "crop": [
+     254,
+     170,
+     150
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "ash-throated-flycatcher-2",
+    "original": "IMG_4827.JPG",
+    "crop": [
+     242,
+     172,
+     330
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "loggerhead-shrike",
+  "name": "Loggerhead Shrike",
+  "number": 197,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Laniidae",
+  "sightings": [
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
+   }
+  ],
+  "photos": [
+   {
+    "file": "loggerhead-shrike-1",
+    "original": "IMG_4970.JPG",
+    "crop": [
+     250,
+     150,
+     150
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "loggerhead-shrike-2",
+    "original": "IMG_4972.JPG",
+    "crop": [
+     245,
+     165,
+     260
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "loggerhead-shrike-3",
+    "original": "IMG_4967.JPG",
+    "crop": [
+     223,
+     125,
+     200
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "winter-wren",
+  "name": "Winter Wren",
+  "number": 209,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Troglodytidae",
+  "sightings": [
+   {
+    "place": "Mason Neck State Park",
+    "state": "Virginia",
+    "date": "2026-12-19"
+   }
+  ],
+  "photos": []
+ },
+ {
+  "id": "white-crowned-sparrow",
+  "name": "White-crowned Sparrow",
+  "number": 195,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Passerellidae",
+  "sightings": [
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   }
+  ],
+  "photos": [
+   {
+    "file": "white-crowned-sparrow-1",
+    "original": "IMG_4868.JPG",
+    "crop": [
+     241,
+     150,
+     110
+    ],
+    "brighten": 1.2
+   },
+   {
+    "file": "white-crowned-sparrow-2",
+    "original": "IMG_4872.JPG",
+    "crop": [
+     225,
+     165,
+     130
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "aberts-towhee",
+  "name": "Abert's Towhee",
+  "number": 194,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Passerellidae",
+  "sightings": [
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   }
+  ],
+  "photos": [
+   {
+    "file": "aberts-towhee-1",
+    "original": "IMG_4857.JPG",
+    "crop": [
+     230,
+     158,
+     150
+    ],
+    "brighten": 1.1
+   },
+   {
+    "file": "aberts-towhee-2",
+    "original": "IMG_4853.JPG",
+    "crop": [
+     235,
+     160,
+     170
+    ],
+    "brighten": 1.1
+   }
+  ]
+ },
+ {
+  "id": "boat-tailed-grackle",
+  "name": "Boat-tailed Grackle",
+  "number": 208,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Icteridae",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "boat-tailed-grackle-1",
+    "original": "IMG_5573.JPG",
+    "crop": [
+     240,
+     150,
+     210
+    ],
+    "brighten": 1.3
+   },
+   {
+    "file": "boat-tailed-grackle-2",
+    "original": "IMG_5574.JPG",
+    "crop": [
+     225,
+     155,
+     150
+    ],
+    "brighten": 1.3
+   }
+  ]
+ },
+ {
+  "id": "palm-warbler",
+  "name": "Palm Warbler",
+  "number": 202,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "group": "Perching Birds",
+  "family": "Parulidae",
+  "sightings": [
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "palm-warbler-1",
+    "original": "IMG_5276.JPG",
+    "crop": [
+     236,
+     144,
+     110
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "palm-warbler-2",
+    "original": "IMG_5273.JPG",
+    "crop": [
+     238,
+     160,
+     200
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "monarch-caterpillar",
+  "name": "Monarch caterpillar",
+  "number": null,
+  "kind": "nature",
+  "order": "Insects",
+  "group": "Insects",
+  "family": "",
+  "sightings": [
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   }
+  ],
+  "photos": [
+   {
+    "file": "monarch-caterpillar-1",
+    "original": "IMG_5288.JPG",
+    "crop": [
+     240,
+     165,
+     360
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "monarch-caterpillar-2",
+    "original": "IMG_5282.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "american-alligator",
+  "name": "American alligator",
+  "number": null,
+  "kind": "nature",
+  "order": "Reptiles and Mammals",
+  "group": "Reptiles and Mammals",
+  "family": "",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "american-alligator-1",
+    "original": "IMG_5577.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "american-alligator-2",
+    "original": "IMG_5407.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "wild-hog",
+  "name": "Wild hog",
+  "number": null,
+  "kind": "nature",
+  "order": "Reptiles and Mammals",
+  "group": "Reptiles and Mammals",
+  "family": "",
+  "sightings": [
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   }
+  ],
+  "photos": [
+   {
+    "file": "wild-hog-1",
+    "original": "IMG_5413.JPG",
+    "crop": [
+     237,
+     165,
+     320
+    ],
+    "brighten": 1.2
+   },
+   {
+    "file": "wild-hog-2",
+    "original": "IMG_5411.JPG",
+    "crop": [
+     245,
+     165,
+     300
+    ],
+    "brighten": 1.2
+   }
+  ]
+ },
+ {
+  "id": "saguaros-and-mountains",
+  "name": "Saguaros and mountains",
+  "number": null,
+  "kind": "nature",
+  "order": "Landscapes",
+  "group": "Landscapes",
+  "family": "",
+  "sightings": [
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
+   }
+  ],
+  "photos": [
+   {
+    "file": "saguaros-and-mountains-1",
+    "original": "IMG_4990.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   },
+   {
+    "file": "saguaros-and-mountains-2",
+    "original": "IMG_4988.JPG",
+    "crop": [
+     240,
+     160,
+     480
+    ],
+    "brighten": 1
+   }
+  ]
+ },
+ {
+  "id": "heart-on-the-rock",
+  "name": "Heart on the rock",
+  "number": null,
+  "kind": "nature",
+  "order": "Landscapes",
+  "group": "Landscapes",
+  "family": "",
+  "sightings": [
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
+   }
+  ],
+  "photos": [
+   {
+    "file": "heart-on-the-rock-1",
+    "original": "IMG_4989.JPG",
+    "crop": [
+     238,
+     165,
+     300
+    ],
+    "brighten": 1
+   }
+  ]
+ }
+]

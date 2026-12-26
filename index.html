@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Megan's Bird Sightings</title>
+<meta name="description" content="Bird and nature photos by Megan Taylor, sorted by order and family, with where and when each bird was seen.">
+<meta property="og:title" content="Megan's Bird Sightings">
+<meta property="og:description" content="Bird and nature photos by Megan Taylor.">
+<meta property="og:image" content="https://megandtaylor.github.io/bird-sightings/photos/snowy-egret-1.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="name" href="#top">Megan's Bird Sightings</a>
+  <nav aria-label="Main"><a href="#birds">Birds</a><a href="#other-nature">Other nature</a><a href="https://docs.google.com/spreadsheets/d/121wesZB7186Y0wHEOVmyyXp9UXu3mU06U3CSkvvpw4o/edit">Life list</a></nav>
+</header>
+<main id="top">
+  <a class="hero" href="#snowy-egret"><img src="photos/snowy-egret-1.jpg" alt="Snowy egret standing on a concrete ledge above dark, rippled water" fetchpriority="high"><span>Snowy Egret, Black Point Wildlife Drive, Florida</span></a>
+  <section class="intro"><h1>Birds I've met, and where I met them</h1><p id="summary"></p></section>
+  <section id="birds" aria-label="Birds">
+    <form class="tools" role="search">
+      <label>Find a bird<input id="find" type="search" placeholder="Try egret" autocomplete="off"></label>
+      <label>State<select id="state"><option value="">All states</option></select></label>
+      <label>Year<select id="year"><option value="">All years</option></select></label>
+      <label>Sort by<select id="sort"><option value="order">Bird order</option><option value="new">Newest sighting</option><option value="name">Name</option></select></label>
+    </form>
+    <p id="count" role="status"></p>
+    <div id="list"></div>
+  </section>
+  <section id="other-nature"><h2>Other nature</h2><div id="nature"></div></section>
+</main>
+<footer>Photos © Megan Taylor. Please ask before using them.</footer>
+<dialog id="view" aria-labelledby="v-name">
+  <button class="close" id="close" aria-label="Close">×</button>
+  <div class="stage"><button id="prev" aria-label="Previous photo">‹</button><img id="big" alt=""><button id="next" aria-label="Next photo">›</button></div>
+  <div class="about"><h2 id="v-name"></h2><p id="v-kind"></p><ul id="v-seen"></ul><div id="thumbs"></div></div>
+</dialog>
+<noscript><p>This site needs JavaScript to show the photos.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
