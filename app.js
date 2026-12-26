@@ -2,7 +2,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const day = d => new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'long', day: 'numeric', year: 'numeric'});
 const last = s => s.sightings.reduce((a, b) => a.date > b.date ? a : b, {date: ''});
-const where = s => s.sightings.length ? `${esc(last(s).place)}, ${last(s).state}` : '';
+const where = s => { const v = s.photos[0]?.at || last(s); return v.place ? `${esc(v.place)}, ${v.state}` : ''; };
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 let all = [], kind = '', shown = null, at = 0, from = null;
 

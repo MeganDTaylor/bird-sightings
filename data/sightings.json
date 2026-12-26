@@ -1387,12 +1387,45 @@
     "date": "2022-09-06"
    },
    {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   },
+   {
     "place": "Gilbert Regional Park, Gilbert",
     "state": "Arizona",
     "date": "2026-03-23"
    }
   ],
   "photos": [
+   {
+    "file": "greater-roadrunner-lizard-1",
+    "original": "IMG_4955.JPG",
+    "crop": [
+     247,
+     166,
+     130
+    ],
+    "brighten": 1.15,
+    "at": {
+     "place": "Rio Salado Audubon Center, Phoenix",
+     "state": "Arizona"
+    }
+   },
+   {
+    "file": "greater-roadrunner-lizard-2",
+    "original": "IMG_4952.JPG",
+    "crop": [
+     240,
+     150,
+     130
+    ],
+    "brighten": 1.15,
+    "at": {
+     "place": "Rio Salado Audubon Center, Phoenix",
+     "state": "Arizona"
+    }
+   },
    {
     "file": "greater-roadrunner-1",
     "original": "IMG_5066.JPG",

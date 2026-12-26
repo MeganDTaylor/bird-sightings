@@ -12,6 +12,6 @@ A photo site published with GitHub Pages. No build step: the pages read `data/si
 
 `number` is the life list number, or `null` if it has not been filled in. Keep originals out of this repository, and don't add photos of people.
 
-Each bird's `photos` are shown in order, so the first one is its picture on the wall. Files ending in `-g1`, `-g2` and so on came from the earlier Google Site. `videos` holds YouTube IDs. Songbirds use their family as the `group`.
+Each bird's `photos` are shown in order, so the first one is its picture on the wall. Files ending in `-g1`, `-g2` and so on came from the earlier Google Site. A photo can carry `at` (place and state) when the first photo is not from the latest sighting. `videos` holds YouTube IDs. Songbirds use their family as the `group`.
 
 Browsers keep old files for a while. When `style.css` or `app.js` changes, raise the `?v=` number on both in `index.html`. When replacing a photo, give it a new file name.
