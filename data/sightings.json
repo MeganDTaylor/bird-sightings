@@ -349,6 +349,13 @@
   ],
   "photos": [
    {
+    "file": "northern-shoveler-g7",
+    "original": "northern-shoveler-7.jpg",
+    "place": "Huntley Meadows Park",
+    "state": "Virginia",
+    "date": "2021-01-12"
+   },
+   {
     "file": "northern-shoveler-g1",
     "original": "northern-shoveler-1.jpg",
     "place": "Huntley Meadows Park",
@@ -386,13 +393,6 @@
    {
     "file": "northern-shoveler-g6",
     "original": "northern-shoveler-6.jpg",
-    "place": "Huntley Meadows Park",
-    "state": "Virginia",
-    "date": "2021-01-12"
-   },
-   {
-    "file": "northern-shoveler-g7",
-    "original": "northern-shoveler-7.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2021-01-12"
@@ -676,6 +676,13 @@
   ],
   "photos": [
    {
+    "file": "green-winged-teal-g3",
+    "original": "green-winged-teal-3.jpg",
+    "place": "Huntley Meadows Park",
+    "state": "Virginia",
+    "date": "2020-03-07"
+   },
+   {
     "file": "green-winged-teal-g1",
     "original": "green-winged-teal-1.jpg",
     "place": "Huntley Meadows Park",
@@ -685,13 +692,6 @@
    {
     "file": "green-winged-teal-g2",
     "original": "green-winged-teal-2.jpg",
-    "place": "Huntley Meadows Park",
-    "state": "Virginia",
-    "date": "2020-03-07"
-   },
-   {
-    "file": "green-winged-teal-g3",
-    "original": "green-winged-teal-3.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2020-03-07"
@@ -850,6 +850,13 @@
   ],
   "photos": [
    {
+    "file": "lesser-scaup-g3",
+    "original": "lesser-scaup-3.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-03-29"
+   },
+   {
     "file": "lesser-scaup-g1",
     "original": "lesser-scaup-1.jpg",
     "place": "Burke Lake Park",
@@ -859,13 +866,6 @@
    {
     "file": "lesser-scaup-g2",
     "original": "lesser-scaup-2.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-03-29"
-   },
-   {
-    "file": "lesser-scaup-g3",
-    "original": "lesser-scaup-3.jpg",
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-03-29"
@@ -910,6 +910,13 @@
   ],
   "photos": [
    {
+    "file": "bufflehead-g6",
+    "original": "bufflehead-6.jpg",
+    "place": "Cape May",
+    "state": "New Jersey",
+    "date": "2019-01-19"
+   },
+   {
     "file": "bufflehead-g1",
     "original": "bufflehead-1.jpg",
     "place": "Cape May",
@@ -940,13 +947,6 @@
    {
     "file": "bufflehead-g5",
     "original": "bufflehead-5.jpg",
-    "place": "Cape May",
-    "state": "New Jersey",
-    "date": "2019-01-19"
-   },
-   {
-    "file": "bufflehead-g6",
-    "original": "bufflehead-6.jpg",
     "place": "Cape May",
     "state": "New Jersey",
     "date": "2019-01-19"
@@ -1129,6 +1129,13 @@
   ],
   "photos": [
    {
+    "file": "american-pekin-g6",
+    "original": "american-pekin-6.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-02-15"
+   },
+   {
     "file": "american-pekin-g1",
     "original": "american-pekin-1.jpg",
     "place": "Burke Lake Park",
@@ -1159,13 +1166,6 @@
    {
     "file": "american-pekin-g5",
     "original": "american-pekin-5.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-02-15"
-   },
-   {
-    "file": "american-pekin-g6",
-    "original": "american-pekin-6.jpg",
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-02-15"
@@ -1375,6 +1375,13 @@
   ],
   "photos": [
    {
+    "file": "gambels-quail-g3",
+    "original": "gambels-quail-3.jpg",
+    "place": "Sierra Vista",
+    "state": "Arizona",
+    "date": "2022-09-10"
+   },
+   {
     "file": "gambels-quail-g1",
     "original": "gambels-quail-1.jpg",
     "place": "Sierra Vista",
@@ -1384,13 +1391,6 @@
    {
     "file": "gambels-quail-g2",
     "original": "gambels-quail-2.jpg",
-    "place": "Sierra Vista",
-    "state": "Arizona",
-    "date": "2022-09-10"
-   },
-   {
-    "file": "gambels-quail-g3",
-    "original": "gambels-quail-3.jpg",
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
@@ -1455,15 +1455,15 @@
   ],
   "photos": [
    {
-    "file": "pied-billed-grebe-g1",
-    "original": "pied-billed-grebe-1.jpg",
+    "file": "pied-billed-grebe-g2",
+    "original": "pied-billed-grebe-2.jpg",
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
    },
    {
-    "file": "pied-billed-grebe-g2",
-    "original": "pied-billed-grebe-2.jpg",
+    "file": "pied-billed-grebe-g1",
+    "original": "pied-billed-grebe-1.jpg",
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
@@ -1486,15 +1486,15 @@
   ],
   "photos": [
    {
-    "file": "horned-grebe-g1",
-    "original": "horned-grebe-1.jpg",
+    "file": "horned-grebe-g2",
+    "original": "horned-grebe-2.jpg",
     "place": "Occoquan Bay National Wildlife Refuge",
     "state": "Virginia",
     "date": "2026-03-07"
    },
    {
-    "file": "horned-grebe-g2",
-    "original": "horned-grebe-2.jpg",
+    "file": "horned-grebe-g1",
+    "original": "horned-grebe-1.jpg",
     "place": "Occoquan Bay National Wildlife Refuge",
     "state": "Virginia",
     "date": "2026-03-07"
@@ -1529,18 +1529,18 @@
   ],
   "photos": [
    {
-    "file": "rock-pigeon-g1",
-    "original": "rock-pigeon-1.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-25"
-   },
-   {
     "file": "rock-pigeon-g2",
     "original": "rock-pigeon-2.jpg",
     "place": "Bull Run Regional Park",
     "state": "Virginia",
     "date": "2021-05-19"
+   },
+   {
+    "file": "rock-pigeon-g1",
+    "original": "rock-pigeon-1.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-25"
    },
    {
     "file": "rock-pigeon-g3",
@@ -1643,6 +1643,13 @@
   ],
   "photos": [
    {
+    "file": "mourning-dove-g4",
+    "original": "mourning-dove-4.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2019-01-07"
+   },
+   {
     "file": "mourning-dove-g1",
     "original": "mourning-dove-1.jpg",
     "place": "Fredericksburg",
@@ -1659,13 +1666,6 @@
    {
     "file": "mourning-dove-g3",
     "original": "mourning-dove-3.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2019-01-07"
-   },
-   {
-    "file": "mourning-dove-g4",
-    "original": "mourning-dove-4.jpg",
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2019-01-07"
@@ -1993,6 +1993,13 @@
   ],
   "photos": [
    {
+    "file": "ruby-throated-hummingbird-g4",
+    "original": "ruby-throated-hummingbird-4.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2019-06-02"
+   },
+   {
     "file": "ruby-throated-hummingbird-g1",
     "original": "ruby-throated-hummingbird-3.jpg",
     "place": "Fredericksburg",
@@ -2012,13 +2019,6 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2019-06-30"
-   },
-   {
-    "file": "ruby-throated-hummingbird-g4",
-    "original": "ruby-throated-hummingbird-4.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2019-06-02"
    },
    {
     "file": "ruby-throated-hummingbird-g5",
@@ -2388,6 +2388,13 @@
   ],
   "photos": [
    {
+    "file": "american-oystercatcher-g3",
+    "original": "american-oystercatcher-3.jpg",
+    "place": "Mockhorn Island Wildlife Management Area",
+    "state": "Virginia",
+    "date": "2021-05-27"
+   },
+   {
     "file": "american-oystercatcher-g1",
     "original": "american-oystercatcher-1.jpg",
     "place": "Mockhorn Island Wildlife Management Area",
@@ -2397,13 +2404,6 @@
    {
     "file": "american-oystercatcher-g2",
     "original": "american-oystercatcher-2.jpg",
-    "place": "Mockhorn Island Wildlife Management Area",
-    "state": "Virginia",
-    "date": "2021-05-27"
-   },
-   {
-    "file": "american-oystercatcher-g3",
-    "original": "american-oystercatcher-3.jpg",
     "place": "Mockhorn Island Wildlife Management Area",
     "state": "Virginia",
     "date": "2021-05-27"
@@ -2616,15 +2616,15 @@
   ],
   "photos": [
    {
-    "file": "sanderling-g1",
-    "original": "sanderling-1.jpg",
+    "file": "sanderling-g2",
+    "original": "sanderling-2.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
    },
    {
-    "file": "sanderling-g2",
-    "original": "sanderling-2.jpg",
+    "file": "sanderling-g1",
+    "original": "sanderling-1.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
@@ -2740,15 +2740,15 @@
   ],
   "photos": [
    {
-    "file": "short-billed-dowitcher-g1",
-    "original": "short-billed-dowitcher-1.jpg",
+    "file": "short-billed-dowitcher-g2",
+    "original": "short-billed-dowitcher-2.jpg",
     "place": "Mockhorn Island Wildlife Management Area",
     "state": "Virginia",
     "date": "2021-05-27"
    },
    {
-    "file": "short-billed-dowitcher-g2",
-    "original": "short-billed-dowitcher-2.jpg",
+    "file": "short-billed-dowitcher-g1",
+    "original": "short-billed-dowitcher-1.jpg",
     "place": "Mockhorn Island Wildlife Management Area",
     "state": "Virginia",
     "date": "2021-05-27"
@@ -2799,15 +2799,15 @@
   ],
   "photos": [
    {
-    "file": "spotted-sandpiper-g1",
-    "original": "spotted-sandpiper-1.jpg",
+    "file": "spotted-sandpiper-g2",
+    "original": "spotted-sandpiper-2.jpg",
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-05-09"
    },
    {
-    "file": "spotted-sandpiper-g2",
-    "original": "spotted-sandpiper-2.jpg",
+    "file": "spotted-sandpiper-g1",
+    "original": "spotted-sandpiper-1.jpg",
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-05-09"
@@ -3138,15 +3138,15 @@
   ],
   "photos": [
    {
-    "file": "great-black-backed-gull-g1",
-    "original": "great-black-backed-gull-1.jpg",
+    "file": "great-black-backed-gull-g2",
+    "original": "great-black-backed-gull-2.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-25"
    },
    {
-    "file": "great-black-backed-gull-g2",
-    "original": "great-black-backed-gull-2.jpg",
+    "file": "great-black-backed-gull-g1",
+    "original": "great-black-backed-gull-1.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-25"
@@ -3374,6 +3374,13 @@
   ],
   "photos": [
    {
+    "file": "double-crested-cormorant-g4",
+    "original": "double-crested-cormorant-4.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-03-29"
+   },
+   {
     "file": "double-crested-cormorant-g1",
     "original": "double-crested-cormorant-1.jpg",
     "place": "Burke Lake Park",
@@ -3390,13 +3397,6 @@
    {
     "file": "double-crested-cormorant-g3",
     "original": "double-crested-cormorant-3.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-03-29"
-   },
-   {
-    "file": "double-crested-cormorant-g4",
-    "original": "double-crested-cormorant-4.jpg",
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-03-29"
@@ -3600,12 +3600,12 @@
   ],
   "photos": [
    {
-    "file": "american-white-pelican-1",
-    "original": "IMG_5299.JPG",
+    "file": "american-white-pelican-2",
+    "original": "IMG_5301.JPG",
     "crop": [
-     240,
-     160,
-     480
+     235,
+     100,
+     330
     ],
     "brighten": 1,
     "place": "Ulumay Wildlife Sanctuary",
@@ -3613,12 +3613,12 @@
     "date": "2026-12-11"
    },
    {
-    "file": "american-white-pelican-2",
-    "original": "IMG_5301.JPG",
+    "file": "american-white-pelican-1",
+    "original": "IMG_5299.JPG",
     "crop": [
-     235,
-     100,
-     330
+     240,
+     160,
+     480
     ],
     "brighten": 1,
     "place": "Ulumay Wildlife Sanctuary",
@@ -3658,6 +3658,13 @@
   ],
   "photos": [
    {
+    "file": "great-blue-heron-g3",
+    "original": "great-blue-heron-3.jpg",
+    "place": "Crow's Nest",
+    "state": "Virginia",
+    "date": "2019-06-23"
+   },
+   {
     "file": "great-blue-heron-g1",
     "original": "great-blue-heron-1.jpg",
     "place": "Huntley Meadows Park",
@@ -3667,13 +3674,6 @@
    {
     "file": "great-blue-heron-g2",
     "original": "great-blue-heron-2.jpg",
-    "place": "Crow's Nest",
-    "state": "Virginia",
-    "date": "2019-06-23"
-   },
-   {
-    "file": "great-blue-heron-g3",
-    "original": "great-blue-heron-3.jpg",
     "place": "Crow's Nest",
     "state": "Virginia",
     "date": "2019-06-23"
@@ -4000,12 +4000,12 @@
   ],
   "photos": [
    {
-    "file": "tricolored-heron-1",
-    "original": "IMG_5474.JPG",
+    "file": "tricolored-heron-2",
+    "original": "IMG_5421.JPG",
     "crop": [
-     240,
-     160,
-     480
+     225,
+     180,
+     300
     ],
     "brighten": 1,
     "place": "Black Point Wildlife Drive",
@@ -4013,12 +4013,12 @@
     "date": "2026-12-13"
    },
    {
-    "file": "tricolored-heron-2",
-    "original": "IMG_5421.JPG",
+    "file": "tricolored-heron-1",
+    "original": "IMG_5474.JPG",
     "crop": [
-     225,
-     180,
-     300
+     240,
+     160,
+     480
     ],
     "brighten": 1,
     "place": "Black Point Wildlife Drive",
@@ -4291,19 +4291,6 @@
   ],
   "photos": [
    {
-    "file": "reddish-egret-1",
-    "original": "IMG_5405.JPG",
-    "crop": [
-     245,
-     163,
-     240
-    ],
-    "brighten": 1.1,
-    "place": "Black Point Wildlife Drive",
-    "state": "Florida",
-    "date": "2026-12-13"
-   },
-   {
     "file": "reddish-egret-2",
     "original": "IMG_5400.JPG",
     "crop": [
@@ -4312,6 +4299,19 @@
      260
     ],
     "brighten": 1,
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "reddish-egret-1",
+    "original": "IMG_5405.JPG",
+    "crop": [
+     245,
+     163,
+     240
+    ],
+    "brighten": 1.1,
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
@@ -4352,6 +4352,13 @@
   ],
   "photos": [
    {
+    "file": "white-ibis-g1",
+    "original": "white-ibis-1.jpg",
+    "place": "Cape Charles",
+    "state": "Virginia",
+    "date": "2021-05-25"
+   },
+   {
     "file": "white-ibis-1",
     "original": "IMG_5357.JPG",
     "crop": [
@@ -4376,13 +4383,6 @@
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
-   },
-   {
-    "file": "white-ibis-g1",
-    "original": "white-ibis-1.jpg",
-    "place": "Cape Charles",
-    "state": "Virginia",
-    "date": "2021-05-25"
    },
    {
     "file": "white-ibis-g2",
@@ -4416,6 +4416,13 @@
   ],
   "photos": [
    {
+    "file": "roseate-spoonbill-g3",
+    "original": "roseate-spoonbill-3.jpg",
+    "place": "Huntley Meadows Park",
+    "state": "Virginia",
+    "date": "2021-06-29"
+   },
+   {
     "file": "roseate-spoonbill-g1",
     "original": "roseate-spoonbill-1.jpg",
     "place": "Huntley Meadows Park",
@@ -4425,13 +4432,6 @@
    {
     "file": "roseate-spoonbill-g2",
     "original": "roseate-spoonbill-2.jpg",
-    "place": "Huntley Meadows Park",
-    "state": "Virginia",
-    "date": "2021-06-29"
-   },
-   {
-    "file": "roseate-spoonbill-g3",
-    "original": "roseate-spoonbill-3.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2021-06-29"
@@ -4489,19 +4489,6 @@
   ],
   "photos": [
    {
-    "file": "glossy-ibis-1",
-    "original": "IMG_5368.JPG",
-    "crop": [
-     260,
-     165,
-     300
-    ],
-    "brighten": 1.35,
-    "place": "Black Point Wildlife Drive",
-    "state": "Florida",
-    "date": "2026-12-13"
-   },
-   {
     "file": "glossy-ibis-2",
     "original": "IMG_5365.JPG",
     "crop": [
@@ -4510,6 +4497,19 @@
      260
     ],
     "brighten": 1.2,
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "glossy-ibis-1",
+    "original": "IMG_5368.JPG",
+    "crop": [
+     260,
+     165,
+     300
+    ],
+    "brighten": 1.35,
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
@@ -4610,18 +4610,18 @@
   ],
   "photos": [
    {
-    "file": "osprey-g1",
-    "original": "osprey-3.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-03-29"
-   },
-   {
     "file": "osprey-g2",
     "original": "osprey-1.jpg",
     "place": "Crow's Nest",
     "state": "Virginia",
     "date": "2021-09-11"
+   },
+   {
+    "file": "osprey-g1",
+    "original": "osprey-3.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-03-29"
    },
    {
     "file": "osprey-g3",
@@ -4924,6 +4924,13 @@
   ],
   "photos": [
    {
+    "file": "barred-owl-g3",
+    "original": "barred-owl-3.jpg",
+    "place": "Austin Mountain",
+    "state": "Virginia",
+    "date": "2020-08-06"
+   },
+   {
     "file": "barred-owl-g1",
     "original": "barred-owl-1.jpg",
     "place": "Austin Mountain",
@@ -4933,13 +4940,6 @@
    {
     "file": "barred-owl-g2",
     "original": "barred-owl-2.jpg",
-    "place": "Austin Mountain",
-    "state": "Virginia",
-    "date": "2020-08-06"
-   },
-   {
-    "file": "barred-owl-g3",
-    "original": "barred-owl-3.jpg",
     "place": "Austin Mountain",
     "state": "Virginia",
     "date": "2020-08-06"
@@ -5032,15 +5032,15 @@
   ],
   "photos": [
    {
-    "file": "yellow-bellied-sapsucker-g1",
-    "original": "yellow-bellied-sapsucker-1.jpg",
+    "file": "yellow-bellied-sapsucker-g2",
+    "original": "yellow-bellied-sapsucker-2.jpg",
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
    },
    {
-    "file": "yellow-bellied-sapsucker-g2",
-    "original": "yellow-bellied-sapsucker-2.jpg",
+    "file": "yellow-bellied-sapsucker-g1",
+    "original": "yellow-bellied-sapsucker-1.jpg",
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
@@ -5396,6 +5396,13 @@
   ],
   "photos": [
    {
+    "file": "downy-woodpecker-g3",
+    "original": "downy-woodpecker-3.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2018-12-24"
+   },
+   {
     "file": "downy-woodpecker-g1",
     "original": "downy-woodpecker-1.jpg",
     "place": "Fredericksburg",
@@ -5408,13 +5415,6 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-26"
-   },
-   {
-    "file": "downy-woodpecker-g3",
-    "original": "downy-woodpecker-3.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2018-12-24"
    }
   ]
  },
@@ -5434,15 +5434,15 @@
   ],
   "photos": [
    {
-    "file": "ladder-backed-woodpecker-g1",
-    "original": "ladder-backed-woodpecker-1.jpg",
+    "file": "ladder-backed-woodpecker-g2",
+    "original": "ladder-backed-woodpecker-2.jpg",
     "place": "Patagonia Lake State Park",
     "state": "Arizona",
     "date": "2022-09-08"
    },
    {
-    "file": "ladder-backed-woodpecker-g2",
-    "original": "ladder-backed-woodpecker-2.jpg",
+    "file": "ladder-backed-woodpecker-g1",
+    "original": "ladder-backed-woodpecker-1.jpg",
     "place": "Patagonia Lake State Park",
     "state": "Arizona",
     "date": "2022-09-08"
@@ -5536,15 +5536,15 @@
   ],
   "photos": [
    {
-    "file": "arizona-woodpecker-g1",
-    "original": "arizona-woodpecker-1.jpg",
+    "file": "arizona-woodpecker-g2",
+    "original": "arizona-woodpecker-2.jpg",
     "place": "Ramsey Canyon Preserve",
     "state": "Arizona",
     "date": "2022-09-09"
    },
    {
-    "file": "arizona-woodpecker-g2",
-    "original": "arizona-woodpecker-2.jpg",
+    "file": "arizona-woodpecker-g1",
+    "original": "arizona-woodpecker-1.jpg",
     "place": "Ramsey Canyon Preserve",
     "state": "Arizona",
     "date": "2022-09-09"
@@ -5682,6 +5682,13 @@
   ],
   "photos": [
    {
+    "file": "northern-flicker-g9",
+    "original": "common-flicker-9.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2018-12-29"
+   },
+   {
     "file": "northern-flicker-g1",
     "original": "common-flicker-1.jpg",
     "date": "2019-12-18",
@@ -5738,13 +5745,6 @@
     "date": "2018-12-29"
    },
    {
-    "file": "northern-flicker-g9",
-    "original": "common-flicker-9.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2018-12-29"
-   },
-   {
     "file": "northern-flicker-g10",
     "original": "common-flicker-10.jpg",
     "place": "Fredericksburg",
@@ -5769,6 +5769,13 @@
   ],
   "photos": [
    {
+    "file": "american-kestrel-g3",
+    "original": "american-kestrel-3.jpg",
+    "place": "Huntley Meadows Park",
+    "state": "Virginia",
+    "date": "2021-09-18"
+   },
+   {
     "file": "american-kestrel-g1",
     "original": "american-kestrel-1.jpg",
     "place": "Huntley Meadows Park",
@@ -5778,13 +5785,6 @@
    {
     "file": "american-kestrel-g2",
     "original": "american-kestrel-2.jpg",
-    "place": "Huntley Meadows Park",
-    "state": "Virginia",
-    "date": "2021-09-18"
-   },
-   {
-    "file": "american-kestrel-g3",
-    "original": "american-kestrel-3.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2021-09-18"
@@ -5877,15 +5877,15 @@
   ],
   "photos": [
    {
-    "file": "eastern-wood-pewee-g1",
-    "original": "eastern-wood-pewee-1.jpg",
+    "file": "eastern-wood-pewee-g2",
+    "original": "eastern-wood-pewee-2.jpg",
     "place": "Prince William Forest Park",
     "state": "Virginia",
     "date": "2021-06-24"
    },
    {
-    "file": "eastern-wood-pewee-g2",
-    "original": "eastern-wood-pewee-2.jpg",
+    "file": "eastern-wood-pewee-g1",
+    "original": "eastern-wood-pewee-1.jpg",
     "place": "Prince William Forest Park",
     "state": "Virginia",
     "date": "2021-06-24"
@@ -6117,6 +6117,13 @@
   ],
   "photos": [
    {
+    "file": "great-crested-flycatcher-g3",
+    "original": "great-crested-flycatcher-3.jpg",
+    "place": "Varina",
+    "state": "Virginia",
+    "date": "2021-05-08"
+   },
+   {
     "file": "great-crested-flycatcher-g1",
     "original": "great-crested-flycatcher-1.jpg",
     "place": "Varina",
@@ -6126,13 +6133,6 @@
    {
     "file": "great-crested-flycatcher-g2",
     "original": "great-crested-flycatcher-2.jpg",
-    "place": "Varina",
-    "state": "Virginia",
-    "date": "2021-05-08"
-   },
-   {
-    "file": "great-crested-flycatcher-g3",
-    "original": "great-crested-flycatcher-3.jpg",
     "place": "Varina",
     "state": "Virginia",
     "date": "2021-05-08"
@@ -6719,15 +6719,15 @@
   ],
   "photos": [
    {
-    "file": "common-raven-g1",
-    "original": "common-raven-1.jpg",
+    "file": "common-raven-g2",
+    "original": "common-raven-2.jpg",
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
    },
    {
-    "file": "common-raven-g2",
-    "original": "common-raven-2.jpg",
+    "file": "common-raven-g1",
+    "original": "common-raven-1.jpg",
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
@@ -6983,6 +6983,13 @@
   ],
   "photos": [
    {
+    "file": "bridled-titmouse-g4",
+    "original": "bridled-titmouse-4.jpg",
+    "place": "Ramsey Canyon Preserve",
+    "state": "Arizona",
+    "date": "2022-09-09"
+   },
+   {
     "file": "bridled-titmouse-g1",
     "original": "bridled-titmouse-1.jpg",
     "place": "Ramsey Canyon Preserve",
@@ -6999,13 +7006,6 @@
    {
     "file": "bridled-titmouse-g3",
     "original": "bridled-titmouse-3.jpg",
-    "place": "Ramsey Canyon Preserve",
-    "state": "Arizona",
-    "date": "2022-09-09"
-   },
-   {
-    "file": "bridled-titmouse-g4",
-    "original": "bridled-titmouse-4.jpg",
     "place": "Ramsey Canyon Preserve",
     "state": "Arizona",
     "date": "2022-09-09"
@@ -7069,15 +7069,15 @@
   ],
   "photos": [
    {
-    "file": "verdin-g1",
-    "original": "verdin-1.jpg",
+    "file": "verdin-g2",
+    "original": "verdin-2.jpg",
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
    },
    {
-    "file": "verdin-g2",
-    "original": "verdin-2.jpg",
+    "file": "verdin-g1",
+    "original": "verdin-1.jpg",
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
@@ -7378,15 +7378,15 @@
   ],
   "photos": [
    {
-    "file": "cactus-wren-g1",
-    "original": "cactus-wren-1.jpg",
+    "file": "cactus-wren-g2",
+    "original": "cactus-wren-2.jpg",
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
    },
    {
-    "file": "cactus-wren-g2",
-    "original": "cactus-wren-2.jpg",
+    "file": "cactus-wren-g1",
+    "original": "cactus-wren-1.jpg",
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
@@ -7437,15 +7437,15 @@
   ],
   "photos": [
    {
-    "file": "blue-gray-gnatcatcher-g1",
-    "original": "blue-gray-gnatcatcher-1.jpg",
+    "file": "blue-gray-gnatcatcher-g2",
+    "original": "blue-gray-gnatcatcher-2.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
    },
    {
-    "file": "blue-gray-gnatcatcher-g2",
-    "original": "blue-gray-gnatcatcher-2.jpg",
+    "file": "blue-gray-gnatcatcher-g1",
+    "original": "blue-gray-gnatcatcher-1.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
@@ -7487,18 +7487,18 @@
   ],
   "photos": [
    {
-    "file": "golden-crowned-kinglet-g1",
-    "original": "golden-crowned-kinglet-1.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-01-26"
-   },
-   {
     "file": "golden-crowned-kinglet-g2",
     "original": "golden-crowned-kinglet-2.jpg",
     "place": "Fountainhead Regional Park",
     "state": "Virginia",
     "date": "2021-01-14"
+   },
+   {
+    "file": "golden-crowned-kinglet-g1",
+    "original": "golden-crowned-kinglet-1.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-01-26"
    },
    {
     "file": "golden-crowned-kinglet-g3",
@@ -7603,6 +7603,13 @@
   ],
   "photos": [
    {
+    "file": "eastern-bluebird-g8",
+    "original": "eastern-bluebird-8.jpg",
+    "place": "Burke Lake Park",
+    "state": "Virginia",
+    "date": "2019-01-26"
+   },
+   {
     "file": "eastern-bluebird-g1",
     "original": "eastern-bluebird-1.jpg",
     "place": "Fredericksburg",
@@ -7650,13 +7657,6 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-27"
-   },
-   {
-    "file": "eastern-bluebird-g8",
-    "original": "eastern-bluebird-8.jpg",
-    "place": "Burke Lake Park",
-    "state": "Virginia",
-    "date": "2019-01-26"
    },
    {
     "file": "eastern-bluebird-g9",
@@ -7822,6 +7822,13 @@
   ],
   "photos": [
    {
+    "file": "wood-thrush-g3",
+    "original": "wood-thrush-3.jpg",
+    "place": "Fountainhead Regional Park",
+    "state": "Virginia",
+    "date": "2021-06-03"
+   },
+   {
     "file": "wood-thrush-g1",
     "original": "wood-thrush-1.jpg",
     "place": "Fountainhead Regional Park",
@@ -7831,13 +7838,6 @@
    {
     "file": "wood-thrush-g2",
     "original": "wood-thrush-2.jpg",
-    "place": "Fountainhead Regional Park",
-    "state": "Virginia",
-    "date": "2021-06-03"
-   },
-   {
-    "file": "wood-thrush-g3",
-    "original": "wood-thrush-3.jpg",
     "place": "Fountainhead Regional Park",
     "state": "Virginia",
     "date": "2021-06-03"
@@ -7894,15 +7894,15 @@
   ],
   "photos": [
    {
-    "file": "gray-catbird-g1",
-    "original": "gray-catbird-1.jpg",
+    "file": "gray-catbird-g2",
+    "original": "gray-catbird-2.jpg",
     "place": "Burke",
     "state": "Virginia",
     "date": "2021-05-17"
    },
    {
-    "file": "gray-catbird-g2",
-    "original": "gray-catbird-2.jpg",
+    "file": "gray-catbird-g1",
+    "original": "gray-catbird-1.jpg",
     "place": "Burke",
     "state": "Virginia",
     "date": "2021-05-17"
@@ -8494,6 +8494,12 @@
   ],
   "photos": [
    {
+    "file": "chipping-sparrow-g4",
+    "original": "chipping-sparrow-4.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia"
+   },
+   {
     "file": "chipping-sparrow-g1",
     "original": "chipping-sparrow-1.jpg",
     "place": "Fredericksburg",
@@ -8509,12 +8515,6 @@
    {
     "file": "chipping-sparrow-g3",
     "original": "chipping-sparrow-3.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia"
-   },
-   {
-    "file": "chipping-sparrow-g4",
-    "original": "chipping-sparrow-4.jpg",
     "place": "Fredericksburg",
     "state": "Virginia"
    },
@@ -8626,18 +8626,18 @@
   ],
   "photos": [
    {
-    "file": "dark-eyed-junco-g1",
-    "original": "dark-eyed-slate-colored-junco-1.jpg",
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2018-12-23"
-   },
-   {
     "file": "dark-eyed-junco-g2",
     "original": "dark-eyed-slate-colored-junco-2.jpg",
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-26"
+   },
+   {
+    "file": "dark-eyed-junco-g1",
+    "original": "dark-eyed-slate-colored-junco-1.jpg",
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2018-12-23"
    },
    {
     "file": "dark-eyed-junco-g3",
@@ -9074,18 +9074,18 @@
   ],
   "photos": [
    {
-    "file": "eastern-meadowlark-g1",
-    "original": "eastern-meadowlark-1.jpg",
-    "place": "Sky Meadows State Park",
-    "state": "Virginia",
-    "date": "2021-10-30"
-   },
-   {
     "file": "eastern-meadowlark-g2",
     "original": "eastern-meadowlark-2.jpg",
     "place": "Machicomoco State Park",
     "state": "Virginia",
     "date": "2021-05-14"
+   },
+   {
+    "file": "eastern-meadowlark-g1",
+    "original": "eastern-meadowlark-1.jpg",
+    "place": "Sky Meadows State Park",
+    "state": "Virginia",
+    "date": "2021-10-30"
    },
    {
     "file": "eastern-meadowlark-g3",
@@ -9229,15 +9229,15 @@
   ],
   "photos": [
    {
-    "file": "red-winged-blackbird-g1",
-    "original": "redwinged-blackbird-1.jpg",
+    "file": "red-winged-blackbird-g2",
+    "original": "redwinged-blackbird-2.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2020-03-07"
    },
    {
-    "file": "red-winged-blackbird-g2",
-    "original": "redwinged-blackbird-2.jpg",
+    "file": "red-winged-blackbird-g1",
+    "original": "redwinged-blackbird-1.jpg",
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2020-03-07"
@@ -9671,15 +9671,15 @@
   ],
   "photos": [
    {
-    "file": "common-yellowthroat-g1",
-    "original": "common-yellowthroat-1.jpg",
+    "file": "common-yellowthroat-g2",
+    "original": "common-yellowthroat-2.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
    },
    {
-    "file": "common-yellowthroat-g2",
-    "original": "common-yellowthroat-2.jpg",
+    "file": "common-yellowthroat-g1",
+    "original": "common-yellowthroat-1.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
@@ -9799,15 +9799,15 @@
   ],
   "photos": [
    {
-    "file": "cape-may-warbler-g1",
-    "original": "cape-may-warbler-1.jpg",
+    "file": "cape-may-warbler-g2",
+    "original": "cape-may-warbler-2.jpg",
     "place": "Prince William Forest Park",
     "state": "Virginia",
     "date": "2021-09-25"
    },
    {
-    "file": "cape-may-warbler-g2",
-    "original": "cape-may-warbler-2.jpg",
+    "file": "cape-may-warbler-g1",
+    "original": "cape-may-warbler-1.jpg",
     "place": "Prince William Forest Park",
     "state": "Virginia",
     "date": "2021-09-25"
@@ -10067,15 +10067,15 @@
   ],
   "photos": [
    {
-    "file": "hermit-warbler-g1",
-    "original": "hermit-warbler-1.jpg",
+    "file": "hermit-warbler-g2",
+    "original": "hermit-warbler-2.jpg",
     "place": "Ramsey Canyon Preserve",
     "state": "Arizona",
     "date": "2022-09-09"
    },
    {
-    "file": "hermit-warbler-g2",
-    "original": "hermit-warbler-2.jpg",
+    "file": "hermit-warbler-g1",
+    "original": "hermit-warbler-1.jpg",
     "place": "Ramsey Canyon Preserve",
     "state": "Arizona",
     "date": "2022-09-09"
@@ -10694,6 +10694,13 @@
   ],
   "photos": [
    {
+    "file": "house-sparrow-g3",
+    "original": "house-sparrow-3.jpg",
+    "place": "George Mason University",
+    "state": "Virginia",
+    "date": "2019-04-06"
+   },
+   {
     "file": "house-sparrow-g1",
     "original": "house-sparrow-1.jpg",
     "place": "George Mason University",
@@ -10703,13 +10710,6 @@
    {
     "file": "house-sparrow-g2",
     "original": "house-sparrow-2.jpg",
-    "place": "George Mason University",
-    "state": "Virginia",
-    "date": "2019-04-06"
-   },
-   {
-    "file": "house-sparrow-g3",
-    "original": "house-sparrow-3.jpg",
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-04-06"
