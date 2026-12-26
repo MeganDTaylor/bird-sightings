@@ -2043,13 +2043,6 @@
     "date": "2022-09-10"
    },
    {
-    "file": "annas-hummingbird-g2",
-    "original": "annas-hummingbird-2.jpg",
-    "place": "San Pedro",
-    "state": "Arizona",
-    "date": "2022-09-01"
-   },
-   {
     "file": "annas-hummingbird-g3",
     "original": "annas-hummingbird-3.jpg",
     "place": "San Pedro",
@@ -2066,6 +2059,30 @@
    {
     "file": "annas-hummingbird-g5",
     "original": "annas-hummingbird-5.jpg",
+    "place": "San Pedro",
+    "state": "Arizona",
+    "date": "2022-09-01"
+   }
+  ]
+ },
+ {
+  "id": "black-chinned-hummingbird",
+  "name": "Black-chinned Hummingbird",
+  "number": 210,
+  "kind": "bird",
+  "order": "Caprimulgiformes",
+  "family": "Trochilidae",
+  "sightings": [
+   {
+    "place": "San Pedro",
+    "state": "Arizona",
+    "date": "2022-09-01"
+   }
+  ],
+  "photos": [
+   {
+    "file": "black-chinned-hummingbird-g1",
+    "original": "annas-hummingbird-2.jpg",
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
