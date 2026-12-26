@@ -155,7 +155,7 @@
  {
   "id": "black-swan",
   "name": "Black Swan",
-  "number": 184,
+  "number": 183,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -186,7 +186,7 @@
  {
   "id": "tundra-swan",
   "name": "Tundra Swan",
-  "number": 131,
+  "number": 130,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -224,7 +224,7 @@
  {
   "id": "american-black-duck",
   "name": "American Black Duck",
-  "number": 130,
+  "number": 129,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -516,6 +516,11 @@
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-02-15"
+   },
+   {
+    "place": "Hungry Mother State Park",
+    "state": "Virginia",
+    "date": "2019-08-13"
    }
   ],
   "photos": [
@@ -560,6 +565,27 @@
     "place": "Cape May",
     "state": "New Jersey",
     "date": "2019-01-19"
+   },
+   {
+    "file": "mallard-g7",
+    "original": "pacific-black-duck-x-mallard-hybrid-1.jpg",
+    "place": "Hungry Mother State Park",
+    "state": "Virginia",
+    "date": "2019-08-13"
+   },
+   {
+    "file": "mallard-g8",
+    "original": "pacific-black-duck-x-mallard-hybrid-2.jpg",
+    "place": "Hungry Mother State Park",
+    "state": "Virginia",
+    "date": "2019-08-13"
+   },
+   {
+    "file": "mallard-g9",
+    "original": "pacific-black-duck-x-mallard-hybrid-3.jpg",
+    "place": "Hungry Mother State Park",
+    "state": "Virginia",
+    "date": "2019-08-13"
    }
   ],
   "videos": [
@@ -569,7 +595,7 @@
  {
   "id": "northern-pintail",
   "name": "Northern Pintail",
-  "number": 83,
+  "number": 82,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -663,7 +689,7 @@
  {
   "id": "green-winged-teal",
   "name": "Green-winged Teal",
-  "number": 70,
+  "number": 69,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1173,47 +1199,9 @@
   ]
  },
  {
-  "id": "pacific-black-duck-x-mallard-hybrid",
-  "name": "Pacific Black Duck x Mallard Hybrid",
-  "number": 66,
-  "kind": "bird",
-  "order": "Anseriformes",
-  "family": "Anatidae",
-  "sightings": [
-   {
-    "place": "Hungry Mother State Park",
-    "state": "Virginia",
-    "date": "2019-08-13"
-   }
-  ],
-  "photos": [
-   {
-    "file": "pacific-black-duck-x-mallard-hybrid-g1",
-    "original": "pacific-black-duck-x-mallard-hybrid-1.jpg",
-    "place": "Hungry Mother State Park",
-    "state": "Virginia",
-    "date": "2019-08-13"
-   },
-   {
-    "file": "pacific-black-duck-x-mallard-hybrid-g2",
-    "original": "pacific-black-duck-x-mallard-hybrid-2.jpg",
-    "place": "Hungry Mother State Park",
-    "state": "Virginia",
-    "date": "2019-08-13"
-   },
-   {
-    "file": "pacific-black-duck-x-mallard-hybrid-g3",
-    "original": "pacific-black-duck-x-mallard-hybrid-3.jpg",
-    "place": "Hungry Mother State Park",
-    "state": "Virginia",
-    "date": "2019-08-13"
-   }
-  ]
- },
- {
   "id": "blue-winged-teal",
   "name": "Blue-winged Teal",
-  "number": 207,
+  "number": 206,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1256,7 +1244,7 @@
  {
   "id": "cinnamon-teal",
   "name": "Cinnamon Teal",
-  "number": 199,
+  "number": 198,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1312,7 +1300,7 @@
  {
   "id": "wild-turkey",
   "name": "Wild Turkey",
-  "number": 68,
+  "number": 67,
   "kind": "bird",
   "order": "Galliformes",
   "family": "Phasianidae",
@@ -1362,7 +1350,7 @@
  {
   "id": "gambels-quail",
   "name": "Gambel's Quail",
-  "number": 166,
+  "number": 165,
   "kind": "bird",
   "order": "Galliformes",
   "family": "Odontophoridae",
@@ -1442,7 +1430,7 @@
  {
   "id": "pied-billed-grebe",
   "name": "Pied-billed Grebe",
-  "number": 129,
+  "number": 128,
   "kind": "bird",
   "order": "Podicipediformes",
   "family": "Podicipedidae",
@@ -1473,7 +1461,7 @@
  {
   "id": "horned-grebe",
   "name": "Horned Grebe",
-  "number": 192,
+  "number": 191,
   "kind": "bird",
   "order": "Podicipediformes",
   "family": "Podicipedidae",
@@ -1511,7 +1499,7 @@
  {
   "id": "rock-pigeon",
   "name": "Rock Pigeon",
-  "number": 98,
+  "number": 97,
   "kind": "bird",
   "order": "Columbiformes",
   "family": "Columbidae",
@@ -1561,7 +1549,7 @@
  {
   "id": "common-ground-dove",
   "name": "Common Ground-Dove",
-  "number": 162,
+  "number": 161,
   "kind": "bird",
   "order": "Columbiformes",
   "family": "Columbidae",
@@ -1599,7 +1587,7 @@
  {
   "id": "white-winged-dove",
   "name": "White-winged Dove",
-  "number": 143,
+  "number": 142,
   "kind": "bird",
   "order": "Columbiformes",
   "family": "Columbidae",
@@ -1724,7 +1712,7 @@
  {
   "id": "eurasian-collared-dove",
   "name": "Eurasian Collared-Dove",
-  "number": 196,
+  "number": 195,
   "kind": "bird",
   "order": "Columbiformes",
   "family": "Columbidae",
@@ -1767,7 +1755,7 @@
  {
   "id": "greater-roadrunner",
   "name": "Greater Roadrunner",
-  "number": 158,
+  "number": 157,
   "kind": "bird",
   "order": "Cuculiformes",
   "family": "Cuculidae",
@@ -1868,7 +1856,7 @@
  {
   "id": "yellow-billed-cuckoo",
   "name": "Yellow-billed Cuckoo",
-  "number": 78,
+  "number": 77,
   "kind": "bird",
   "order": "Cuculiformes",
   "family": "Cuculidae",
@@ -1942,7 +1930,7 @@
  {
   "id": "rivolis-hummingbird",
   "name": "Rivoli's Hummingbird",
-  "number": 153,
+  "number": 152,
   "kind": "bird",
   "order": "Caprimulgiformes",
   "family": "Trochilidae",
@@ -2035,7 +2023,7 @@
  {
   "id": "annas-hummingbird",
   "name": "Anna's Hummingbird",
-  "number": 144,
+  "number": 143,
   "kind": "bird",
   "order": "Caprimulgiformes",
   "family": "Trochilidae",
@@ -2087,7 +2075,7 @@
  {
   "id": "rufous-hummingbird",
   "name": "Rufous Hummingbird",
-  "number": 154,
+  "number": 153,
   "kind": "bird",
   "order": "Caprimulgiformes",
   "family": "Trochilidae",
@@ -2118,7 +2106,7 @@
  {
   "id": "broad-billed-hummingbird",
   "name": "Broad-billed Hummingbird",
-  "number": 145,
+  "number": 144,
   "kind": "bird",
   "order": "Caprimulgiformes",
   "family": "Trochilidae",
@@ -2149,7 +2137,7 @@
  {
   "id": "costas-hummingbird",
   "name": "Costa's Hummingbird",
-  "number": 198,
+  "number": 197,
   "kind": "bird",
   "order": "Caprimulgiformes",
   "family": "Trochilidae",
@@ -2192,7 +2180,7 @@
  {
   "id": "clapper-rail",
   "name": "Clapper Rail",
-  "number": 190,
+  "number": 189,
   "kind": "bird",
   "order": "Gruiformes",
   "family": "Rallidae",
@@ -2223,7 +2211,7 @@
  {
   "id": "common-gallinule",
   "name": "Common Gallinule",
-  "number": 134,
+  "number": 133,
   "kind": "bird",
   "order": "Gruiformes",
   "family": "Rallidae",
@@ -2316,7 +2304,7 @@
  {
   "id": "black-necked-stilt",
   "name": "Black-necked Stilt",
-  "number": 179,
+  "number": 178,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Recurvirostridae",
@@ -2368,7 +2356,7 @@
  {
   "id": "american-oystercatcher",
   "name": "American Oystercatcher",
-  "number": 113,
+  "number": 112,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Haematopodidae",
@@ -2406,7 +2394,7 @@
  {
   "id": "black-bellied-plover",
   "name": "Black-bellied Plover",
-  "number": 183,
+  "number": 182,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Charadriidae",
@@ -2444,7 +2432,7 @@
  {
   "id": "semipalmated-plover",
   "name": "Semipalmated Plover",
-  "number": 112,
+  "number": 111,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Charadriidae",
@@ -2513,7 +2501,7 @@
  {
   "id": "whimbrel",
   "name": "Whimbrel",
-  "number": 114,
+  "number": 113,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2544,7 +2532,7 @@
  {
   "id": "ruddy-turnstone",
   "name": "Ruddy Turnstone",
-  "number": 111,
+  "number": 110,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2596,7 +2584,7 @@
  {
   "id": "sanderling",
   "name": "Sanderling",
-  "number": 101,
+  "number": 100,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2611,13 +2599,6 @@
    {
     "file": "sanderling-g2",
     "original": "sanderling-2.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-23"
-   },
-   {
-    "file": "sanderling-g1",
-    "original": "sanderling-1.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
@@ -2644,7 +2625,7 @@
  {
   "id": "dunlin",
   "name": "Dunlin",
-  "number": 177,
+  "number": 176,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2689,11 +2670,16 @@
  {
   "id": "semipalmated-sandpiper",
   "name": "Semipalmated Sandpiper",
-  "number": 110,
+  "number": 109,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
   "sightings": [
+   {
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   },
    {
     "place": "Mockhorn Island Wildlife Management Area",
     "state": "Virginia",
@@ -2714,13 +2700,20 @@
     "place": "Mockhorn Island Wildlife Management Area",
     "state": "Virginia",
     "date": "2021-05-27"
+   },
+   {
+    "file": "semipalmated-sandpiper-g3",
+    "original": "sanderling-1.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
    }
   ]
  },
  {
   "id": "short-billed-dowitcher",
   "name": "Short-billed Dowitcher",
-  "number": 115,
+  "number": 114,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2876,7 +2869,7 @@
  {
   "id": "greater-yellowlegs",
   "name": "Greater Yellowlegs",
-  "number": 185,
+  "number": 184,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2907,7 +2900,7 @@
  {
   "id": "willet",
   "name": "Willet",
-  "number": 182,
+  "number": 181,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2957,7 +2950,7 @@
  {
   "id": "laughing-gull",
   "name": "Laughing Gull",
-  "number": 92,
+  "number": 91,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3002,7 +2995,7 @@
  {
   "id": "ring-billed-gull",
   "name": "Ring-billed Gull",
-  "number": 71,
+  "number": 70,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3099,7 +3092,7 @@
  {
   "id": "herring-gull",
   "name": "Herring Gull",
-  "number": 100,
+  "number": 99,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3130,7 +3123,7 @@
  {
   "id": "great-black-backed-gull",
   "name": "Great Black-backed Gull",
-  "number": 107,
+  "number": 106,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3161,7 +3154,7 @@
  {
   "id": "common-tern",
   "name": "Common Tern",
-  "number": 102,
+  "number": 101,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3199,7 +3192,7 @@
  {
   "id": "forsters-tern",
   "name": "Forster's Tern",
-  "number": 180,
+  "number": 179,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3237,7 +3230,7 @@
  {
   "id": "black-skimmer",
   "name": "Black Skimmer",
-  "number": 178,
+  "number": 177,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3275,7 +3268,7 @@
  {
   "id": "royal-tern",
   "name": "Royal Tern",
-  "number": 200,
+  "number": 199,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Laridae",
@@ -3305,7 +3298,7 @@
  {
   "id": "wood-stork",
   "name": "Wood Stork",
-  "number": 201,
+  "number": 200,
   "kind": "bird",
   "order": "Ciconiiformes",
   "family": "Ciconiidae",
@@ -3439,7 +3432,7 @@
  {
   "id": "anhinga",
   "name": "Anhinga",
-  "number": 204,
+  "number": 203,
   "kind": "bird",
   "order": "Suliformes",
   "family": "Anhingidae",
@@ -3509,7 +3502,7 @@
  {
   "id": "brown-pelican",
   "name": "Brown Pelican",
-  "number": 99,
+  "number": 98,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Pelecanidae",
@@ -3592,7 +3585,7 @@
  {
   "id": "american-white-pelican",
   "name": "American White Pelican",
-  "number": 203,
+  "number": 202,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Pelecanidae",
@@ -3862,7 +3855,7 @@
  {
   "id": "snowy-egret",
   "name": "Snowy Egret",
-  "number": 116,
+  "number": 115,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -3956,7 +3949,7 @@
  {
   "id": "little-blue-heron",
   "name": "Little Blue Heron",
-  "number": 135,
+  "number": 134,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -3987,7 +3980,7 @@
  {
   "id": "tricolored-heron",
   "name": "Tricolored Heron",
-  "number": 136,
+  "number": 135,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4056,7 +4049,7 @@
  {
   "id": "green-heron",
   "name": "Green Heron",
-  "number": 69,
+  "number": 68,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4169,7 +4162,7 @@
  {
   "id": "black-crowned-night-heron",
   "name": "Black-crowned Night-Heron",
-  "number": 109,
+  "number": 108,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4252,7 +4245,7 @@
  {
   "id": "yellow-crowned-night-heron",
   "name": "Yellow-crowned Night-Heron",
-  "number": 181,
+  "number": 180,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4283,7 +4276,7 @@
  {
   "id": "reddish-egret",
   "name": "Reddish Egret",
-  "number": 206,
+  "number": 205,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4339,7 +4332,7 @@
  {
   "id": "white-ibis",
   "name": "White Ibis",
-  "number": 108,
+  "number": 107,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Threskiornithidae",
@@ -4408,7 +4401,7 @@
  {
   "id": "roseate-spoonbill",
   "name": "Roseate Spoonbill",
-  "number": 123,
+  "number": 122,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Threskiornithidae",
@@ -4481,7 +4474,7 @@
  {
   "id": "glossy-ibis",
   "name": "Glossy Ibis",
-  "number": 205,
+  "number": 204,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Threskiornithidae",
@@ -4537,7 +4530,7 @@
  {
   "id": "black-vulture",
   "name": "Black Vulture",
-  "number": 77,
+  "number": 76,
   "kind": "bird",
   "order": "Cathartiformes",
   "family": "Cathartidae",
@@ -4689,7 +4682,7 @@
  {
   "id": "coopers-hawk",
   "name": "Cooper's Hawk",
-  "number": 171,
+  "number": 170,
   "kind": "bird",
   "order": "Accipitriformes",
   "family": "Accipitridae",
@@ -4900,7 +4893,7 @@
  {
   "id": "eastern-screech-owl",
   "name": "Eastern Screech-Owl",
-  "number": 81,
+  "number": 80,
   "kind": "bird",
   "order": "Strigiformes",
   "family": "Strigidae",
@@ -4916,7 +4909,7 @@
  {
   "id": "barred-owl",
   "name": "Barred Owl",
-  "number": 80,
+  "number": 79,
   "kind": "bird",
   "order": "Strigiformes",
   "family": "Strigidae",
@@ -5232,7 +5225,7 @@
  {
   "id": "acorn-woodpecker",
   "name": "Acorn Woodpecker",
-  "number": 155,
+  "number": 154,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5270,7 +5263,7 @@
  {
   "id": "gila-woodpecker",
   "name": "Gila Woodpecker",
-  "number": 146,
+  "number": 145,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5397,6 +5390,11 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-24"
+   },
+   {
+    "place": "Bull Run Regional Park",
+    "state": "Virginia",
+    "date": "2021-05-17"
    }
   ],
   "photos": [
@@ -5420,13 +5418,34 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-26"
+   },
+   {
+    "file": "downy-woodpecker-g4",
+    "original": "hairy-woodpecker-4.jpg",
+    "place": "Bull Run Regional Park",
+    "state": "Virginia",
+    "date": "2021-05-17"
+   },
+   {
+    "file": "downy-woodpecker-g5",
+    "original": "hairy-woodpecker-5.jpg",
+    "place": "Bull Run Regional Park",
+    "state": "Virginia",
+    "date": "2021-05-17"
+   },
+   {
+    "file": "downy-woodpecker-g6",
+    "original": "hairy-woodpecker-6.jpg",
+    "place": "Bull Run Regional Park",
+    "state": "Virginia",
+    "date": "2021-05-17"
    }
   ]
  },
  {
   "id": "ladder-backed-woodpecker",
   "name": "Ladder-backed Woodpecker",
-  "number": 163,
+  "number": 162,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5464,15 +5483,15 @@
  {
   "id": "hairy-woodpecker",
   "name": "Hairy Woodpecker",
-  "number": 97,
+  "number": 96,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
   "sightings": [
    {
-    "place": "Bull Run Regional Park",
+    "place": "Fountainhead Regional Park",
     "state": "Virginia",
-    "date": "2021-05-17"
+    "date": "2021-06-03"
    },
    {
     "place": "Fountainhead Regional Park",
@@ -5501,34 +5520,13 @@
     "place": "Fountainhead Regional Park",
     "state": "Virginia",
     "date": "2021-06-03"
-   },
-   {
-    "file": "hairy-woodpecker-g4",
-    "original": "hairy-woodpecker-4.jpg",
-    "place": "Bull Run Regional Park",
-    "state": "Virginia",
-    "date": "2021-05-17"
-   },
-   {
-    "file": "hairy-woodpecker-g5",
-    "original": "hairy-woodpecker-5.jpg",
-    "place": "Bull Run Regional Park",
-    "state": "Virginia",
-    "date": "2021-05-17"
-   },
-   {
-    "file": "hairy-woodpecker-g6",
-    "original": "hairy-woodpecker-6.jpg",
-    "place": "Bull Run Regional Park",
-    "state": "Virginia",
-    "date": "2021-05-17"
    }
   ]
  },
  {
   "id": "arizona-woodpecker",
   "name": "Arizona Woodpecker",
-  "number": 167,
+  "number": 166,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5761,7 +5759,7 @@
  {
   "id": "american-kestrel",
   "name": "American Kestrel",
-  "number": 127,
+  "number": 126,
   "kind": "bird",
   "order": "Falconiformes",
   "family": "Falconidae",
@@ -5820,7 +5818,7 @@
  {
   "id": "olive-sided-flycatcher",
   "name": "Olive-sided Flycatcher",
-  "number": 156,
+  "number": 155,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -5864,7 +5862,7 @@
  {
   "id": "eastern-wood-pewee",
   "name": "Eastern Wood-Pewee",
-  "number": 89,
+  "number": 88,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -5928,7 +5926,7 @@
  {
   "id": "acadian-flycatcher",
   "name": "Acadian Flycatcher",
-  "number": 79,
+  "number": 78,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -5985,7 +5983,7 @@
  {
   "id": "hammonds-flycatcher",
   "name": "Hammond's Flycatcher",
-  "number": 168,
+  "number": 167,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6030,7 +6028,7 @@
  {
   "id": "black-phoebe",
   "name": "Black Phoebe",
-  "number": 174,
+  "number": 173,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6061,7 +6059,7 @@
  {
   "id": "eastern-phoebe",
   "name": "Eastern Phoebe",
-  "number": 95,
+  "number": 94,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6099,7 +6097,7 @@
  {
   "id": "great-crested-flycatcher",
   "name": "Great Crested Flycatcher",
-  "number": 74,
+  "number": 73,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6213,7 +6211,7 @@
  {
   "id": "western-kingbird",
   "name": "Western Kingbird",
-  "number": 147,
+  "number": 146,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6286,7 +6284,7 @@
  {
   "id": "scissor-tailed-flycatcher",
   "name": "Scissor-tailed Flycatcher",
-  "number": 176,
+  "number": 175,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6331,7 +6329,7 @@
  {
   "id": "ash-throated-flycatcher",
   "name": "Ash-throated Flycatcher",
-  "number": 193,
+  "number": 192,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6374,7 +6372,7 @@
  {
   "id": "loggerhead-shrike",
   "name": "Loggerhead Shrike",
-  "number": 197,
+  "number": 196,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Laniidae",
@@ -6430,7 +6428,7 @@
  {
   "id": "white-eyed-vireo",
   "name": "White-eyed Vireo",
-  "number": 119,
+  "number": 118,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Vireonidae",
@@ -6461,7 +6459,7 @@
  {
   "id": "yellow-throated-vireo",
   "name": "Yellow-throated Vireo",
-  "number": 120,
+  "number": 119,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Vireonidae",
@@ -6506,7 +6504,7 @@
  {
   "id": "blue-headed-vireo",
   "name": "Blue-headed Vireo",
-  "number": 133,
+  "number": 132,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Vireonidae",
@@ -6551,7 +6549,7 @@
  {
   "id": "red-eyed-vireo",
   "name": "Red-eyed Vireo",
-  "number": 94,
+  "number": 93,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Vireonidae",
@@ -6649,7 +6647,7 @@
  {
   "id": "mexican-jay",
   "name": "Mexican Jay",
-  "number": 149,
+  "number": 148,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Corvidae",
@@ -6711,7 +6709,7 @@
  {
   "id": "common-raven",
   "name": "Common Raven",
-  "number": 137,
+  "number": 136,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Corvidae",
@@ -6742,7 +6740,7 @@
  {
   "id": "horned-lark",
   "name": "Horned Lark",
-  "number": 188,
+  "number": 187,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Alaudidae",
@@ -6975,7 +6973,7 @@
  {
   "id": "bridled-titmouse",
   "name": "Bridled Titmouse",
-  "number": 164,
+  "number": 163,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Paridae",
@@ -7061,7 +7059,7 @@
  {
   "id": "verdin",
   "name": "Verdin",
-  "number": 169,
+  "number": 168,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Remizidae",
@@ -7106,7 +7104,7 @@
  {
   "id": "bushtit",
   "name": "Bushtit",
-  "number": 172,
+  "number": 171,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Aegithalidae",
@@ -7217,7 +7215,7 @@
  {
   "id": "brown-creeper",
   "name": "Brown Creeper",
-  "number": 128,
+  "number": 127,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Certhiidae",
@@ -7248,7 +7246,7 @@
  {
   "id": "rock-wren",
   "name": "Rock Wren",
-  "number": 148,
+  "number": 147,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Troglodytidae",
@@ -7279,7 +7277,7 @@
  {
   "id": "marsh-wren",
   "name": "Marsh Wren",
-  "number": 186,
+  "number": 185,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Troglodytidae",
@@ -7370,7 +7368,7 @@
  {
   "id": "cactus-wren",
   "name": "Cactus Wren",
-  "number": 170,
+  "number": 169,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Troglodytidae",
@@ -7408,7 +7406,7 @@
  {
   "id": "winter-wren",
   "name": "Winter Wren",
-  "number": 209,
+  "number": 208,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Troglodytidae",
@@ -7678,7 +7676,7 @@
  {
   "id": "western-bluebird",
   "name": "Western Bluebird",
-  "number": 173,
+  "number": 172,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Turdidae",
@@ -7723,7 +7721,7 @@
  {
   "id": "gray-cheeked-thrush",
   "name": "Gray-cheeked Thrush",
-  "number": 93,
+  "number": 92,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Turdidae",
@@ -7814,7 +7812,7 @@
  {
   "id": "wood-thrush",
   "name": "Wood Thrush",
-  "number": 117,
+  "number": 116,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Turdidae",
@@ -7945,7 +7943,7 @@
  {
   "id": "curve-billed-thrasher",
   "name": "Curve-billed Thrasher",
-  "number": 138,
+  "number": 137,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Mimidae",
@@ -7983,7 +7981,7 @@
  {
   "id": "brown-thrasher",
   "name": "Brown Thrasher",
-  "number": 73,
+  "number": 72,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Mimidae",
@@ -8071,7 +8069,7 @@
  {
   "id": "european-starling",
   "name": "European Starling",
-  "number": 86,
+  "number": 85,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Sturnidae",
@@ -8158,7 +8156,7 @@
  {
   "id": "cedar-waxwing",
   "name": "Cedar Waxwing",
-  "number": 67,
+  "number": 66,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Bombycillidae",
@@ -8241,7 +8239,7 @@
  {
   "id": "phainopepla",
   "name": "Phainopepla",
-  "number": 187,
+  "number": 186,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Ptiliogonatidae",
@@ -8272,7 +8270,7 @@
  {
   "id": "olive-warbler",
   "name": "Olive Warbler",
-  "number": 150,
+  "number": 149,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Peucedramidae",
@@ -8374,7 +8372,7 @@
  {
   "id": "pine-siskin",
   "name": "Pine Siskin",
-  "number": 85,
+  "number": 84,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Fringillidae",
@@ -8426,7 +8424,7 @@
  {
   "id": "lesser-goldfinch",
   "name": "Lesser Goldfinch",
-  "number": 139,
+  "number": 138,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Fringillidae",
@@ -8549,7 +8547,7 @@
  {
   "id": "field-sparrow",
   "name": "Field Sparrow",
-  "number": 105,
+  "number": 104,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8594,7 +8592,7 @@
  {
   "id": "black-throated-sparrow",
   "name": "Black-throated Sparrow",
-  "number": 159,
+  "number": 158,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8663,7 +8661,7 @@
  {
   "id": "yellow-eyed-junco",
   "name": "Yellow-eyed Junco",
-  "number": 151,
+  "number": 150,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8761,7 +8759,7 @@
  {
   "id": "song-sparrow",
   "name": "Song Sparrow",
-  "number": 84,
+  "number": 83,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8830,7 +8828,7 @@
  {
   "id": "seaside-sparrow",
   "name": "Seaside Sparrow",
-  "number": 191,
+  "number": 190,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8861,7 +8859,7 @@
  {
   "id": "swamp-sparrow",
   "name": "Swamp Sparrow",
-  "number": 82,
+  "number": 81,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8885,7 +8883,7 @@
  {
   "id": "spotted-towhee",
   "name": "Spotted Towhee",
-  "number": 152,
+  "number": 151,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8966,7 +8964,7 @@
  {
   "id": "white-crowned-sparrow",
   "name": "White-crowned Sparrow",
-  "number": 195,
+  "number": 194,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -9009,7 +9007,7 @@
  {
   "id": "aberts-towhee",
   "name": "Abert's Towhee",
-  "number": 194,
+  "number": 193,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -9052,7 +9050,7 @@
  {
   "id": "yellow-breasted-chat",
   "name": "Yellow-breasted Chat",
-  "number": 189,
+  "number": 188,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteriidae",
@@ -9068,7 +9066,7 @@
  {
   "id": "eastern-meadowlark",
   "name": "Eastern Meadowlark",
-  "number": 90,
+  "number": 89,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9139,7 +9137,7 @@
  {
   "id": "orchard-oriole",
   "name": "Orchard Oriole",
-  "number": 91,
+  "number": 90,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9213,7 +9211,7 @@
  {
   "id": "baltimore-oriole",
   "name": "Baltimore Oriole",
-  "number": 210,
+  "number": 209,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9415,7 +9413,7 @@
  {
   "id": "great-tailed-grackle",
   "name": "Great-tailed Grackle",
-  "number": 160,
+  "number": 159,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9446,7 +9444,7 @@
  {
   "id": "boat-tailed-grackle",
   "name": "Boat-tailed Grackle",
-  "number": 208,
+  "number": 207,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9489,7 +9487,7 @@
  {
   "id": "ovenbird",
   "name": "Ovenbird",
-  "number": 75,
+  "number": 74,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9542,7 +9540,7 @@
  {
   "id": "louisiana-waterthrush",
   "name": "Louisiana Waterthrush",
-  "number": 122,
+  "number": 121,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9587,7 +9585,7 @@
  {
   "id": "black-and-white-warbler",
   "name": "Black-and-white Warbler",
-  "number": 121,
+  "number": 120,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9639,7 +9637,7 @@
  {
   "id": "prothonotary-warbler",
   "name": "Prothonotary Warbler",
-  "number": 118,
+  "number": 117,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9677,7 +9675,7 @@
  {
   "id": "macgillivrays-warbler",
   "name": "MacGillivray's Warbler",
-  "number": 140,
+  "number": 139,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9708,7 +9706,7 @@
  {
   "id": "common-yellowthroat",
   "name": "Common Yellowthroat",
-  "number": 104,
+  "number": 103,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9753,7 +9751,7 @@
  {
   "id": "hooded-warbler",
   "name": "Hooded Warbler",
-  "number": 132,
+  "number": 131,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9791,7 +9789,7 @@
  {
   "id": "american-redstart",
   "name": "American Redstart",
-  "number": 88,
+  "number": 87,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9836,7 +9834,7 @@
  {
   "id": "cape-may-warbler",
   "name": "Cape May Warbler",
-  "number": 126,
+  "number": 125,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9867,7 +9865,7 @@
  {
   "id": "northern-parula",
   "name": "Northern Parula",
-  "number": 175,
+  "number": 174,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9919,7 +9917,7 @@
  {
   "id": "magnolia-warbler",
   "name": "Magnolia Warbler",
-  "number": 124,
+  "number": 123,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9950,7 +9948,7 @@
  {
   "id": "black-throated-blue-warbler",
   "name": "Black-throated Blue Warbler",
-  "number": 125,
+  "number": 124,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -9988,7 +9986,7 @@
  {
   "id": "pine-warbler",
   "name": "Pine Warbler",
-  "number": 106,
+  "number": 105,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10019,7 +10017,7 @@
  {
   "id": "yellow-rumped-warbler",
   "name": "Yellow-rumped Warbler",
-  "number": 87,
+  "number": 86,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10104,7 +10102,7 @@
  {
   "id": "hermit-warbler",
   "name": "Hermit Warbler",
-  "number": 165,
+  "number": 164,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10135,7 +10133,7 @@
  {
   "id": "wilsons-warbler",
   "name": "Wilson's Warbler",
-  "number": 141,
+  "number": 140,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10173,7 +10171,7 @@
  {
   "id": "painted-redstart",
   "name": "Painted Redstart",
-  "number": 157,
+  "number": 156,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10204,7 +10202,7 @@
  {
   "id": "palm-warbler",
   "name": "Palm Warbler",
-  "number": 202,
+  "number": 201,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Parulidae",
@@ -10300,7 +10298,7 @@
  {
   "id": "scarlet-tanager",
   "name": "Scarlet Tanager",
-  "number": 76,
+  "number": 75,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10350,7 +10348,7 @@
  {
   "id": "western-tanager",
   "name": "Western Tanager",
-  "number": 161,
+  "number": 160,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10480,7 +10478,7 @@
  {
   "id": "rose-breasted-grosbeak",
   "name": "Rose-breasted Grosbeak",
-  "number": 72,
+  "number": 71,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10525,7 +10523,7 @@
  {
   "id": "blue-grosbeak",
   "name": "Blue Grosbeak",
-  "number": 103,
+  "number": 102,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10534,6 +10532,11 @@
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
+   },
+   {
+    "place": "San Pedro",
+    "state": "Arizona",
+    "date": "2022-09-01"
    }
   ],
   "photos": [
@@ -10578,13 +10581,20 @@
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
+   },
+   {
+    "file": "blue-grosbeak-g7",
+    "original": "lazuli-bunting-2.jpg",
+    "place": "San Pedro",
+    "state": "Arizona",
+    "date": "2022-09-01"
    }
   ]
  },
  {
   "id": "lazuli-bunting",
   "name": "Lazuli Bunting",
-  "number": 142,
+  "number": 141,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10604,13 +10614,6 @@
     "date": "2022-09-01"
    },
    {
-    "file": "lazuli-bunting-g2",
-    "original": "lazuli-bunting-2.jpg",
-    "place": "San Pedro",
-    "state": "Arizona",
-    "date": "2022-09-01"
-   },
-   {
     "file": "lazuli-bunting-g3",
     "original": "lazuli-bunting-3.jpg",
     "place": "San Pedro",
@@ -10622,7 +10625,7 @@
  {
   "id": "indigo-bunting",
   "name": "Indigo Bunting",
-  "number": 96,
+  "number": 95,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
