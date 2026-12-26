@@ -42,8 +42,9 @@ dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
 .about{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:end;padding:18px var(--pad) 22px}
 .about h2{margin:0;font-size:clamp(30px,4vw,54px);font-weight:700;line-height:1;letter-spacing:-.035em}
 .about p{margin:8px 0 0;font-size:17px}.about #v-kind{margin-top:2px;color:#a9b8ca;font-size:15px}
-#thumbs{display:flex;gap:6px}
-#thumbs button{width:96px;height:64px;padding:0;border:0;background:none;cursor:pointer;opacity:.5;transition:opacity .2s}
+#thumbs{display:flex;gap:6px;max-width:min(100%,640px);overflow-x:auto;padding-bottom:5px;scrollbar-width:thin;scrollbar-color:#56657a #0000}
+#v-video{display:flex;flex-wrap:wrap;gap:6px 18px}#v-video:empty{display:none}
+#thumbs button{flex:none;width:96px;height:64px;padding:0;border:0;background:none;cursor:pointer;opacity:.5;transition:opacity .2s}
 #thumbs button:hover,#thumbs button[aria-current=true]{opacity:1}
 #thumbs button[aria-current=true]{box-shadow:0 5px 0 -1px #fff}
 #thumbs img{width:100%;height:100%;object-fit:cover;display:block}
