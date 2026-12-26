@@ -2212,13 +2212,6 @@
     "date": "2025-06-28"
    },
    {
-    "file": "clapper-rail-g2",
-    "original": "clapper-rail-2.jpg",
-    "place": "Janes Island State Park",
-    "state": "Maryland",
-    "date": "2025-06-28"
-   },
-   {
     "file": "clapper-rail-g3",
     "original": "clapper-rail-3.jpg",
     "place": "Janes Island State Park",
@@ -2923,6 +2916,11 @@
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
     "date": "2024-05-18"
+   },
+   {
+    "place": "Janes Island State Park",
+    "state": "Maryland",
+    "date": "2025-06-28"
    }
   ],
   "photos": [
@@ -2946,6 +2944,13 @@
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
     "date": "2024-05-18"
+   },
+   {
+    "file": "willet-g4",
+    "original": "clapper-rail-2.jpg",
+    "place": "Janes Island State Park",
+    "state": "Maryland",
+    "date": "2025-06-28"
    }
   ]
  },
@@ -7841,6 +7846,13 @@
     "place": "Fountainhead Regional Park",
     "state": "Virginia",
     "date": "2021-06-03"
+   },
+   {
+    "file": "wood-thrush-g4",
+    "original": "ovenbird-3.jpg",
+    "place": "Fountainhead Regional Park",
+    "state": "Virginia",
+    "date": "2021-06-03"
    }
   ],
   "videos": [
@@ -8580,8 +8592,8 @@
   ]
  },
  {
-  "id": "five-striped-sparrow",
-  "name": "Five-striped Sparrow",
+  "id": "black-throated-sparrow",
+  "name": "Black-throated Sparrow",
   "number": 159,
   "kind": "bird",
   "order": "Passeriformes",
@@ -8595,14 +8607,14 @@
   ],
   "photos": [
    {
-    "file": "five-striped-sparrow-g1",
+    "file": "black-throated-sparrow-g1",
     "original": "five-striped-sparrow-1.jpg",
     "place": "Saguaro National Park",
     "state": "Arizona",
     "date": "2022-09-07"
    },
    {
-    "file": "five-striped-sparrow-g2",
+    "file": "black-throated-sparrow-g2",
     "original": "five-striped-sparrow-2.jpg",
     "place": "Saguaro National Park",
     "state": "Arizona",
@@ -9199,6 +9211,51 @@
   ]
  },
  {
+  "id": "baltimore-oriole",
+  "name": "Baltimore Oriole",
+  "number": 210,
+  "kind": "bird",
+  "order": "Passeriformes",
+  "family": "Icteridae",
+  "sightings": [
+   {
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   }
+  ],
+  "photos": [
+   {
+    "file": "baltimore-oriole-g1",
+    "original": "summer-tanager-7.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   },
+   {
+    "file": "baltimore-oriole-g2",
+    "original": "summer-tanager-4.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   },
+   {
+    "file": "baltimore-oriole-g3",
+    "original": "summer-tanager-8.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   },
+   {
+    "file": "baltimore-oriole-g4",
+    "original": "summer-tanager-6.jpg",
+    "place": "Kiptopeke State Park",
+    "state": "Virginia",
+    "date": "2021-05-23"
+   }
+  ]
+ },
+ {
   "id": "red-winged-blackbird",
   "name": "Red-winged Blackbird",
   "number": 25,
@@ -9459,13 +9516,6 @@
    {
     "file": "ovenbird-g2",
     "original": "ovenbird-2.jpg",
-    "place": "Fountainhead Regional Park",
-    "state": "Virginia",
-    "date": "2021-06-03"
-   },
-   {
-    "file": "ovenbird-g3",
-    "original": "ovenbird-3.jpg",
     "place": "Fountainhead Regional Park",
     "state": "Virginia",
     "date": "2021-06-03"
@@ -10236,36 +10286,8 @@
     "date": "2021-05-25"
    },
    {
-    "file": "summer-tanager-g4",
-    "original": "summer-tanager-4.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-23"
-   },
-   {
     "file": "summer-tanager-g5",
     "original": "summer-tanager-5.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-23"
-   },
-   {
-    "file": "summer-tanager-g6",
-    "original": "summer-tanager-6.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-23"
-   },
-   {
-    "file": "summer-tanager-g7",
-    "original": "summer-tanager-7.jpg",
-    "place": "Kiptopeke State Park",
-    "state": "Virginia",
-    "date": "2021-05-23"
-   },
-   {
-    "file": "summer-tanager-g8",
-    "original": "summer-tanager-8.jpg",
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-23"
