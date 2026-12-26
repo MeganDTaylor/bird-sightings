@@ -86,7 +86,7 @@ document.querySelector('.kinds').onclick = e => {
 };
 for (const id of ['find', 'group', 'state', 'year']) $(id).addEventListener('input', draw);
 
-fetch('data/sightings.json').then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
+fetch('data/sightings.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(d => {
   all = d.filter(s => s.kind !== 'site');
   const seen = all.flatMap(s => s.sightings);
   const add = (id, v) => $(id).insertAdjacentHTML('beforeend', [...new Set(v)].map(o => `<option>${esc(o)}</option>`).join(''));
