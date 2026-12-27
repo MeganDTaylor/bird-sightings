@@ -345,6 +345,11 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2021-01-12"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -403,6 +408,30 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2021-01-12"
+   },
+   {
+    "file": "northern-shoveler-5530",
+    "original": "IMG_5530.JPG",
+    "crop": [
+     205,
+     163,
+     130
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "northern-shoveler-5538",
+    "original": "IMG_5538.JPG",
+    "crop": [
+     80,
+     142,
+     140
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -473,6 +502,16 @@
     "place": "Newport News Park",
     "state": "Virginia",
     "date": "2021-02-14"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -496,6 +535,54 @@
     "place": "Cape May",
     "state": "New Jersey",
     "date": "2019-01-19"
+   },
+   {
+    "file": "american-wigeon-5446",
+    "original": "IMG_5446.JPG",
+    "crop": [
+     238,
+     165,
+     110
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "american-wigeon-5442",
+    "original": "IMG_5442.JPG",
+    "crop": [
+     255,
+     175,
+     170
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "american-wigeon-5012",
+    "original": "IMG_5012.JPG",
+    "crop": [
+     232,
+     148,
+     140
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
+   {
+    "file": "american-wigeon-5015",
+    "original": "IMG_5015.JPG",
+    "crop": [
+     230,
+     155,
+     140
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -521,6 +608,11 @@
     "place": "Hungry Mother State Park",
     "state": "Virginia",
     "date": "2019-08-13"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -586,6 +678,25 @@
     "place": "Hungry Mother State Park",
     "state": "Virginia",
     "date": "2019-08-13"
+   },
+   {
+    "file": "mallard-5155",
+    "original": "IMG_5155.JPG",
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
+   {
+    "file": "mallard-5217",
+    "original": "IMG_5217.JPG",
+    "crop": [
+     235,
+     150,
+     360
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "videos": [
@@ -698,6 +809,11 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2020-03-07"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -728,6 +844,18 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2020-03-07"
+   },
+   {
+    "file": "green-winged-teal-5211",
+    "original": "IMG_5211.JPG",
+    "crop": [
+     95,
+     172,
+     120
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -1359,6 +1487,11 @@
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-09"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -1424,6 +1557,18 @@
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-09"
+   },
+   {
+    "file": "gambels-quail-4911",
+    "original": "IMG_4911.JPG",
+    "crop": [
+     220,
+     152,
+     120
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
@@ -1439,9 +1584,26 @@
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
+   {
+    "file": "pied-billed-grebe-5526",
+    "original": "IMG_5526.JPG",
+    "crop": [
+     230,
+     155,
+     220
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
    {
     "file": "pied-billed-grebe-g2",
     "original": "pied-billed-grebe-2.jpg",
@@ -1455,6 +1617,18 @@
     "place": "Sky Meadows State Park",
     "state": "Virginia",
     "date": "2021-10-30"
+   },
+   {
+    "file": "pied-billed-grebe-5533",
+    "original": "IMG_5533.JPG",
+    "crop": [
+     225,
+     130,
+     280
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -1627,6 +1801,11 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-10-05"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -1706,6 +1885,18 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-10-05"
+   },
+   {
+    "file": "mourning-dove-5019",
+    "original": "IMG_5019.JPG",
+    "crop": [
+     240,
+     160,
+     240
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -1721,6 +1912,11 @@
     "place": "Rio Salado Audubon Center, Phoenix",
     "state": "Arizona",
     "date": "2026-03-18"
+   },
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -1749,6 +1945,25 @@
     "place": "Rio Salado Audubon Center, Phoenix",
     "state": "Arizona",
     "date": "2026-03-18"
+   },
+   {
+    "file": "eurasian-collared-dove-5304",
+    "original": "IMG_5304.JPG",
+    "crop": [
+     300,
+     130,
+     240
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "eurasian-collared-dove-5307",
+    "original": "IMG_5307.JPG",
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -2032,6 +2247,16 @@
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -2062,6 +2287,30 @@
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
+   },
+   {
+    "file": "annas-hummingbird-4906",
+    "original": "IMG_4906.JPG",
+    "crop": [
+     225,
+     165,
+     110
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   },
+   {
+    "file": "annas-hummingbird-5003",
+    "original": "IMG_5003.JPG",
+    "crop": [
+     240,
+     165,
+     170
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -2237,9 +2486,26 @@
     "place": "Beaufort",
     "state": "South Carolina",
     "date": "2022-08-17"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
+   {
+    "file": "common-gallinule-5553",
+    "original": "IMG_5553.JPG",
+    "crop": [
+     245,
+     155,
+     190
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
    {
     "file": "common-gallinule-g1",
     "original": "common-gallinule-1.jpg",
@@ -2267,6 +2533,30 @@
     "place": "Beaufort",
     "state": "South Carolina",
     "date": "2022-08-17"
+   },
+   {
+    "file": "common-gallinule-5547",
+    "original": "IMG_5547.JPG",
+    "crop": [
+     175,
+     150,
+     340
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "common-gallinule-5550",
+    "original": "IMG_5550.JPG",
+    "crop": [
+     260,
+     150,
+     300
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -2292,6 +2582,21 @@
     "place": "Norco",
     "state": "California",
     "date": "2023-04-10"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -2315,6 +2620,42 @@
     "place": "Cape May",
     "state": "New Jersey",
     "date": "2019-01-19"
+   },
+   {
+    "file": "american-coot-5517",
+    "original": "IMG_5517.JPG",
+    "crop": [
+     185,
+     165,
+     340
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "american-coot-5309",
+    "original": "IMG_5309.JPG",
+    "crop": [
+     240,
+     180,
+     220
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "american-coot-5016",
+    "original": "IMG_5016.JPG",
+    "crop": [
+     237,
+     166,
+     120
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -2330,9 +2671,26 @@
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
     "date": "2024-05-18"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
+   {
+    "file": "black-necked-stilt-5130",
+    "original": "IMG_5130.JPG",
+    "crop": [
+     275,
+     105,
+     200
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
    {
     "file": "black-necked-stilt-g1",
     "original": "black-necked-stilt-1.jpg",
@@ -2367,6 +2725,18 @@
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
     "date": "2024-05-18"
+   },
+   {
+    "file": "black-necked-stilt-5178",
+    "original": "IMG_5178.JPG",
+    "crop": [
+     238,
+     160,
+     140
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -2931,6 +3301,11 @@
     "place": "Janes Island State Park",
     "state": "Maryland",
     "date": "2025-06-28"
+   },
+   {
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -2961,6 +3336,30 @@
     "place": "Janes Island State Park",
     "state": "Maryland",
     "date": "2025-06-28"
+   },
+   {
+    "file": "willet-5230",
+    "original": "IMG_5230.JPG",
+    "crop": [
+     262,
+     165,
+     170
+    ],
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "willet-5234",
+    "original": "IMG_5234.JPG",
+    "crop": [
+     235,
+     165,
+     200
+    ],
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -3385,6 +3784,11 @@
     "place": "Westmoreland State Park",
     "state": "Virginia",
     "date": "2020-07-11"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -3443,6 +3847,18 @@
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-02-15"
+   },
+   {
+    "file": "double-crested-cormorant-5466",
+    "original": "IMG_5466.JPG",
+    "crop": [
+     240,
+     160,
+     130
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -3528,6 +3944,11 @@
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-21"
+   },
+   {
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -3593,6 +4014,30 @@
     "place": "Kiptopeke State Park",
     "state": "Virginia",
     "date": "2021-05-25"
+   },
+   {
+    "file": "brown-pelican-5239",
+    "original": "IMG_5239.JPG",
+    "crop": [
+     222,
+     102,
+     190
+    ],
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "brown-pelican-5241",
+    "original": "IMG_5241.JPG",
+    "crop": [
+     230,
+     150,
+     190
+    ],
+    "place": "Cape Canaveral",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "videos": [
@@ -3669,6 +4114,11 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2019-08-05"
+   },
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -3797,6 +4247,18 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2019-08-05"
+   },
+   {
+    "file": "great-blue-heron-5278",
+    "original": "IMG_5278.JPG",
+    "crop": [
+     245,
+     155,
+     260
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -3822,6 +4284,11 @@
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
     "date": "2024-05-18"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -3866,6 +4333,25 @@
     "place": "Huntley Meadows Park",
     "state": "Virginia",
     "date": "2019-08-05"
+   },
+   {
+    "file": "great-egret-5499",
+    "original": "IMG_5499.JPG",
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "great-egret-5352",
+    "original": "IMG_5352.JPG",
+    "crop": [
+     250,
+     150,
+     260
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -3975,9 +4461,26 @@
     "place": "Beaufort",
     "state": "South Carolina",
     "date": "2022-08-17"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
+   {
+    "file": "little-blue-heron-5519",
+    "original": "IMG_5519.JPG",
+    "crop": [
+     232,
+     155,
+     160
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
    {
     "file": "little-blue-heron-g1",
     "original": "little-blue-heron-1.jpg",
@@ -3991,6 +4494,18 @@
     "place": "Beaufort",
     "state": "South Carolina",
     "date": "2022-08-17"
+   },
+   {
+    "file": "little-blue-heron-5518",
+    "original": "IMG_5518.JPG",
+    "crop": [
+     232,
+     150,
+     160
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -4360,6 +4875,11 @@
     "date": "2021-05-25"
    },
    {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
     "place": "Black Point Wildlife Drive",
     "state": "Florida",
     "date": "2026-12-13"
@@ -4412,6 +4932,13 @@
     "place": "Cape Charles",
     "state": "Virginia",
     "date": "2021-05-25"
+   },
+   {
+    "file": "white-ibis-5313",
+    "original": "IMG_5313.JPG",
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -4621,6 +5148,11 @@
     "place": "Crow's Nest",
     "state": "Virginia",
     "date": "2021-09-11"
+   },
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -4693,6 +5225,18 @@
     "place": "Crow's Nest",
     "state": "Virginia",
     "date": "2019-06-23"
+   },
+   {
+    "file": "osprey-5292",
+    "original": "IMG_5292.JPG",
+    "crop": [
+     205,
+     163,
+     130
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ]
  },
@@ -4978,6 +5522,11 @@
     "place": "Crow's Nest",
     "state": "Virginia",
     "date": "2019-06-23"
+   },
+   {
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ],
   "photos": [
@@ -5008,6 +5557,30 @@
     "place": "Widewater State Park",
     "state": "Virginia",
     "date": "2018-12-26"
+   },
+   {
+    "file": "belted-kingfisher-5496",
+    "original": "IMG_5496.JPG",
+    "crop": [
+     226,
+     105,
+     110
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
+   },
+   {
+    "file": "belted-kingfisher-5425",
+    "original": "IMG_5425.JPG",
+    "crop": [
+     240,
+     158,
+     110
+    ],
+    "place": "Black Point Wildlife Drive",
+    "state": "Florida",
+    "date": "2026-12-13"
    }
   ]
  },
@@ -5289,6 +5862,11 @@
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
+   },
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
    }
   ],
   "photos": [
@@ -5319,6 +5897,18 @@
     "place": "San Pedro",
     "state": "Arizona",
     "date": "2022-09-01"
+   },
+   {
+    "file": "gila-woodpecker-4961",
+    "original": "IMG_4961.JPG",
+    "crop": [
+     217,
+     145,
+     80
+    ],
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
    }
   ]
  },
@@ -5698,6 +6288,11 @@
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-01-26"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -5770,6 +6365,18 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2018-12-29"
+   },
+   {
+    "file": "northern-flicker-4876",
+    "original": "IMG_4876.JPG",
+    "crop": [
+     230,
+     165,
+     100
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
@@ -6054,6 +6661,11 @@
     "place": "Norco",
     "state": "California",
     "date": "2023-04-11"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -6070,6 +6682,18 @@
     "place": "Norco",
     "state": "California",
     "date": "2023-04-11"
+   },
+   {
+    "file": "black-phoebe-4840",
+    "original": "IMG_4840.JPG",
+    "crop": [
+     240,
+     165,
+     170
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
@@ -7085,6 +7709,11 @@
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -7115,6 +7744,18 @@
     "place": "Sierra Vista",
     "state": "Arizona",
     "date": "2022-09-10"
+   },
+   {
+    "file": "verdin-4919",
+    "original": "IMG_4919.JPG",
+    "crop": [
+     222,
+     166,
+     70
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
@@ -7272,9 +7913,26 @@
     "place": "Fort Huachuca",
     "state": "Arizona",
     "date": "2022-09-02"
+   },
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
    }
   ],
   "photos": [
+   {
+    "file": "rock-wren-4998",
+    "original": "IMG_4998.JPG",
+    "crop": [
+     215,
+     160,
+     140
+    ],
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
+   },
    {
     "file": "rock-wren-g1",
     "original": "rock-wren-1.jpg",
@@ -7569,6 +8227,11 @@
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-01-26"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -7599,6 +8262,18 @@
     "place": "Burke Lake Park",
     "state": "Virginia",
     "date": "2019-01-26"
+   },
+   {
+    "file": "ruby-crowned-kinglet-4874",
+    "original": "IMG_4874.JPG",
+    "crop": [
+     245,
+     170,
+     130
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
@@ -8332,6 +9007,16 @@
     "place": "Varina",
     "state": "Virginia",
     "date": "2019-01-05"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   },
+   {
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
    }
   ],
   "photos": [
@@ -8383,6 +9068,30 @@
     "place": "Varina",
     "state": "Virginia",
     "date": "2019-03-11"
+   },
+   {
+    "file": "house-finch-4835",
+    "original": "IMG_4835.JPG",
+    "crop": [
+     240,
+     145,
+     170
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
+   },
+   {
+    "file": "house-finch-4983",
+    "original": "IMG_4983.JPG",
+    "crop": [
+     242,
+     155,
+     110
+    ],
+    "place": "South Mountain Park, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-19"
    }
   ]
  },
@@ -8517,6 +9226,11 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2019-01-14"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -8558,6 +9272,18 @@
     "place": "Fredericksburg",
     "state": "Virginia",
     "date": "2019-01-08"
+   },
+   {
+    "file": "chipping-sparrow-5223",
+    "original": "IMG_5223.JPG",
+    "crop": [
+     220,
+     150,
+     150
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -9033,6 +9759,11 @@
     "place": "Rio Salado Audubon Center, Phoenix",
     "state": "Arizona",
     "date": "2026-03-18"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ],
   "photos": [
@@ -9061,6 +9792,18 @@
     "place": "Rio Salado Audubon Center, Phoenix",
     "state": "Arizona",
     "date": "2026-03-18"
+   },
+   {
+    "file": "aberts-towhee-5009",
+    "original": "IMG_5009.JPG",
+    "crop": [
+     240,
+     170,
+     190
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -10048,6 +10791,16 @@
     "place": "Burke",
     "state": "Virginia",
     "date": "2021-05-04"
+   },
+   {
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
+   },
+   {
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
    }
   ],
   "photos": [
@@ -10113,6 +10866,42 @@
     "place": "Newport News Park",
     "state": "Virginia",
     "date": "2021-02-14"
+   },
+   {
+    "file": "yellow-rumped-warbler-5281",
+    "original": "IMG_5281.JPG",
+    "crop": [
+     240,
+     160,
+     190
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "yellow-rumped-warbler-5280",
+    "original": "IMG_5280.JPG",
+    "crop": [
+     235,
+     160,
+     190
+    ],
+    "place": "Ulumay Wildlife Sanctuary",
+    "state": "Florida",
+    "date": "2026-12-11"
+   },
+   {
+    "file": "yellow-rumped-warbler-5045",
+    "original": "IMG_5045.JPG",
+    "crop": [
+     220,
+     137,
+     110
+    ],
+    "place": "Gilbert Regional Park, Gilbert",
+    "state": "Arizona",
+    "date": "2026-03-23"
    }
   ]
  },
@@ -10732,6 +11521,11 @@
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-04-06"
+   },
+   {
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ],
   "photos": [
@@ -10762,6 +11556,18 @@
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-04-06"
+   },
+   {
+    "file": "house-sparrow-4948",
+    "original": "IMG_4948.JPG",
+    "crop": [
+     262,
+     158,
+     120
+    ],
+    "place": "Rio Salado Audubon Center, Phoenix",
+    "state": "Arizona",
+    "date": "2026-03-18"
    }
   ]
  },
