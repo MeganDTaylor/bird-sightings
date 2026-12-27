@@ -2,7 +2,7 @@
  {
   "id": "canada-goose",
   "name": "Canada Goose",
-  "number": 34,
+  "number": 36,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -69,7 +69,7 @@
  {
   "id": "mute-swan",
   "name": "Mute Swan",
-  "number": 31,
+  "number": 33,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -262,7 +262,7 @@
  {
   "id": "wood-duck",
   "name": "Wood Duck",
-  "number": 51,
+  "number": 53,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -331,7 +331,7 @@
  {
   "id": "northern-shoveler",
   "name": "Northern Shoveler",
-  "number": 36,
+  "number": 38,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -409,7 +409,7 @@
  {
   "id": "gadwall",
   "name": "Gadwall",
-  "number": 33,
+  "number": 35,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -459,7 +459,7 @@
  {
   "id": "american-wigeon",
   "name": "American Wigeon",
-  "number": 35,
+  "number": 37,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -502,7 +502,7 @@
  {
   "id": "mallard",
   "name": "Mallard",
-  "number": 32,
+  "number": 34,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -734,7 +734,7 @@
  {
   "id": "canvasback",
   "name": "Canvasback",
-  "number": 44,
+  "number": 46,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -789,7 +789,7 @@
  {
   "id": "ring-necked-duck",
   "name": "Ring-necked Duck",
-  "number": 22,
+  "number": 24,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -853,7 +853,7 @@
  {
   "id": "lesser-scaup",
   "name": "Lesser Scaup",
-  "number": 52,
+  "number": 54,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -908,7 +908,7 @@
  {
   "id": "bufflehead",
   "name": "Bufflehead",
-  "number": 23,
+  "number": 25,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -999,7 +999,7 @@
  {
   "id": "hooded-merganser",
   "name": "Hooded Merganser",
-  "number": 30,
+  "number": 32,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1068,7 +1068,7 @@
  {
   "id": "common-merganser",
   "name": "Common Merganser",
-  "number": 50,
+  "number": 52,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1099,7 +1099,7 @@
  {
   "id": "ruddy-duck",
   "name": "Ruddy Duck",
-  "number": 29,
+  "number": 31,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1142,7 +1142,7 @@
  {
   "id": "american-pekin",
   "name": "American Pekin",
-  "number": 42,
+  "number": 44,
   "kind": "bird",
   "order": "Anseriformes",
   "family": "Anatidae",
@@ -1300,7 +1300,7 @@
  {
   "id": "wild-turkey",
   "name": "Wild Turkey",
-  "number": 67,
+  "number": 3,
   "kind": "bird",
   "order": "Galliformes",
   "family": "Phasianidae",
@@ -1618,7 +1618,7 @@
  {
   "id": "mourning-dove",
   "name": "Mourning Dove",
-  "number": 3,
+  "number": 4,
   "kind": "bird",
   "order": "Columbiformes",
   "family": "Columbidae",
@@ -2273,7 +2273,7 @@
  {
   "id": "american-coot",
   "name": "American Coot",
-  "number": 37,
+  "number": 39,
   "kind": "bird",
   "order": "Gruiformes",
   "family": "Rallidae",
@@ -2487,7 +2487,7 @@
  {
   "id": "killdeer",
   "name": "Killdeer",
-  "number": 46,
+  "number": 48,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Charadriidae",
@@ -2789,7 +2789,7 @@
  {
   "id": "spotted-sandpiper",
   "name": "Spotted Sandpiper",
-  "number": 56,
+  "number": 58,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -2848,7 +2848,7 @@
  {
   "id": "solitary-sandpiper",
   "name": "Solitary Sandpiper",
-  "number": 63,
+  "number": 64,
   "kind": "bird",
   "order": "Charadriiformes",
   "family": "Scolopacidae",
@@ -3371,7 +3371,7 @@
  {
   "id": "double-crested-cormorant",
   "name": "Double-crested Cormorant",
-  "number": 43,
+  "number": 45,
   "kind": "bird",
   "order": "Suliformes",
   "family": "Phalacrocoracidae",
@@ -3645,7 +3645,7 @@
  {
   "id": "great-blue-heron",
   "name": "Great Blue Heron",
-  "number": 38,
+  "number": 40,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -3803,7 +3803,7 @@
  {
   "id": "great-egret",
   "name": "Great Egret",
-  "number": 39,
+  "number": 41,
   "kind": "bird",
   "order": "Pelecaniformes",
   "family": "Ardeidae",
@@ -4578,7 +4578,7 @@
  {
   "id": "turkey-vulture",
   "name": "Turkey Vulture",
-  "number": 27,
+  "number": 29,
   "kind": "bird",
   "order": "Cathartiformes",
   "family": "Cathartidae",
@@ -4602,7 +4602,7 @@
  {
   "id": "osprey",
   "name": "Osprey",
-  "number": 49,
+  "number": 51,
   "kind": "bird",
   "order": "Accipitriformes",
   "family": "Pandionidae",
@@ -4730,7 +4730,7 @@
  {
   "id": "bald-eagle",
   "name": "Bald Eagle",
-  "number": 20,
+  "number": 22,
   "kind": "bird",
   "order": "Accipitriformes",
   "family": "Accipitridae",
@@ -4834,7 +4834,7 @@
  {
   "id": "red-shouldered-hawk",
   "name": "Red-shouldered Hawk",
-  "number": 28,
+  "number": 30,
   "kind": "bird",
   "order": "Accipitriformes",
   "family": "Accipitridae",
@@ -4964,7 +4964,7 @@
  {
   "id": "belted-kingfisher",
   "name": "Belted Kingfisher",
-  "number": 61,
+  "number": 19,
   "kind": "bird",
   "order": "Coraciiformes",
   "family": "Alcedinidae",
@@ -5014,7 +5014,7 @@
  {
   "id": "yellow-bellied-sapsucker",
   "name": "Yellow-bellied Sapsucker",
-  "number": 19,
+  "number": 21,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5135,7 +5135,7 @@
  {
   "id": "red-headed-woodpecker",
   "name": "Red-headed Woodpecker",
-  "number": 17,
+  "number": 18,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5325,7 +5325,7 @@
  {
   "id": "red-bellied-woodpecker",
   "name": "Red-bellied Woodpecker",
-  "number": 10,
+  "number": 12,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5398,7 +5398,7 @@
  {
   "id": "downy-woodpecker",
   "name": "Downy Woodpecker",
-  "number": 9,
+  "number": 10,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5581,7 +5581,7 @@
  {
   "id": "pileated-woodpecker",
   "name": "Pileated Woodpecker",
-  "number": 11,
+  "number": 13,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -5684,7 +5684,7 @@
  {
   "id": "northern-flicker",
   "name": "Northern Flicker",
-  "number": 12,
+  "number": 14,
   "kind": "bird",
   "order": "Piciformes",
   "family": "Picidae",
@@ -6265,7 +6265,7 @@
  {
   "id": "eastern-kingbird",
   "name": "Eastern Kingbird",
-  "number": 59,
+  "number": 61,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Tyrannidae",
@@ -6619,7 +6619,7 @@
  {
   "id": "blue-jay",
   "name": "Blue Jay",
-  "number": 15,
+  "number": 11,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Corvidae",
@@ -6627,7 +6627,7 @@
    {
     "place": "Fredericksburg",
     "state": "Virginia",
-    "date": "2018-12-26"
+    "date": "2018-12-24"
    }
   ],
   "photos": [
@@ -6702,7 +6702,7 @@
  {
   "id": "american-crow",
   "name": "American Crow",
-  "number": 62,
+  "number": 63,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Corvidae",
@@ -6788,7 +6788,7 @@
  {
   "id": "purple-martin",
   "name": "Purple Martin",
-  "number": 58,
+  "number": 60,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Hirundinidae",
@@ -6812,7 +6812,7 @@
  {
   "id": "tree-swallow",
   "name": "Tree Swallow",
-  "number": 57,
+  "number": 59,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Hirundinidae",
@@ -6848,7 +6848,7 @@
  {
   "id": "barn-swallow",
   "name": "Barn Swallow",
-  "number": 64,
+  "number": 65,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Hirundinidae",
@@ -6912,7 +6912,7 @@
  {
   "id": "carolina-chickadee",
   "name": "Carolina Chickadee",
-  "number": 5,
+  "number": 6,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Paridae",
@@ -7035,7 +7035,7 @@
  {
   "id": "tufted-titmouse",
   "name": "Tufted Titmouse",
-  "number": 7,
+  "number": 8,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Paridae",
@@ -7166,7 +7166,7 @@
  {
   "id": "white-breasted-nuthatch",
   "name": "White-breasted Nuthatch",
-  "number": 4,
+  "number": 5,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Sittidae",
@@ -7174,7 +7174,7 @@
    {
     "place": "Fredericksburg",
     "state": "Virginia",
-    "date": "2018-11-25"
+    "date": "2018-11-21"
    }
   ],
   "photos": [
@@ -7325,7 +7325,7 @@
  {
   "id": "carolina-wren",
   "name": "Carolina Wren",
-  "number": 13,
+  "number": 15,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Troglodytidae",
@@ -7439,7 +7439,7 @@
  {
   "id": "blue-gray-gnatcatcher",
   "name": "Blue-gray Gnatcatcher",
-  "number": 65,
+  "number": 66,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Polioptilidae",
@@ -7489,7 +7489,7 @@
  {
   "id": "golden-crowned-kinglet",
   "name": "Golden-crowned Kinglet",
-  "number": 41,
+  "number": 43,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Regulidae",
@@ -7560,7 +7560,7 @@
  {
   "id": "ruby-crowned-kinglet",
   "name": "Ruby-crowned Kinglet",
-  "number": 40,
+  "number": 42,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Regulidae",
@@ -7776,7 +7776,7 @@
  {
   "id": "hermit-thrush",
   "name": "Hermit Thrush",
-  "number": 16,
+  "number": 17,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Turdidae",
@@ -7877,7 +7877,7 @@
  {
   "id": "american-robin",
   "name": "American Robin",
-  "number": 45,
+  "number": 47,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Turdidae",
@@ -7908,7 +7908,7 @@
  {
   "id": "gray-catbird",
   "name": "Gray Catbird",
-  "number": 55,
+  "number": 57,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Mimidae",
@@ -8036,7 +8036,7 @@
  {
   "id": "northern-mockingbird",
   "name": "Northern Mockingbird",
-  "number": 26,
+  "number": 28,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Mimidae",
@@ -8173,7 +8173,7 @@
  {
   "id": "cedar-waxwing",
   "name": "Cedar Waxwing",
-  "number": 66,
+  "number": 67,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Bombycillidae",
@@ -8318,7 +8318,7 @@
  {
   "id": "house-finch",
   "name": "House Finch",
-  "number": 14,
+  "number": 16,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Fringillidae",
@@ -8472,7 +8472,7 @@
  {
   "id": "american-goldfinch",
   "name": "American Goldfinch",
-  "number": 6,
+  "number": 7,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Fringillidae",
@@ -8503,7 +8503,7 @@
  {
   "id": "chipping-sparrow",
   "name": "Chipping Sparrow",
-  "number": 21,
+  "number": 23,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8640,7 +8640,7 @@
  {
   "id": "dark-eyed-junco",
   "name": "Dark-eyed Junco",
-  "number": 8,
+  "number": 9,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8716,7 +8716,7 @@
  {
   "id": "white-throated-sparrow",
   "name": "White-throated Sparrow",
-  "number": 24,
+  "number": 26,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -8931,7 +8931,7 @@
  {
   "id": "eastern-towhee",
   "name": "Eastern Towhee",
-  "number": 47,
+  "number": 49,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passerellidae",
@@ -9273,7 +9273,7 @@
  {
   "id": "red-winged-blackbird",
   "name": "Red-winged Blackbird",
-  "number": 25,
+  "number": 27,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9361,7 +9361,7 @@
  {
   "id": "brown-headed-cowbird",
   "name": "Brown-headed Cowbird",
-  "number": 48,
+  "number": 50,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -9385,7 +9385,7 @@
  {
   "id": "common-grackle",
   "name": "Common Grackle",
-  "number": 60,
+  "number": 62,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Icteridae",
@@ -10262,7 +10262,7 @@
  {
   "id": "summer-tanager",
   "name": "Summer Tanager",
-  "number": 54,
+  "number": 56,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10396,7 +10396,7 @@
  {
   "id": "northern-cardinal",
   "name": "Northern Cardinal",
-  "number": 18,
+  "number": 20,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Cardinalidae",
@@ -10723,7 +10723,7 @@
  {
   "id": "house-sparrow",
   "name": "House Sparrow",
-  "number": 53,
+  "number": 55,
   "kind": "bird",
   "order": "Passeriformes",
   "family": "Passeridae",
