@@ -6471,8 +6471,9 @@
    {
     "file": "olive-sided-flycatcher-g3",
     "original": "olive-sided-flycatcher-3.jpg",
-    "date": "2022-09-06",
-    "state": "Arizona"
+    "place": "Carr Peak",
+    "state": "Arizona",
+    "date": "2022-09-06"
    },
    {
     "file": "olive-sided-flycatcher-g4",
@@ -6874,8 +6875,9 @@
    {
     "file": "western-kingbird-g2",
     "original": "western-kingbird-2.jpg",
-    "date": "2022-09-06",
-    "state": "Arizona"
+    "place": "Fort Huachuca",
+    "state": "Arizona",
+    "date": "2022-09-06"
    },
    {
     "file": "western-kingbird-g3",
@@ -9238,7 +9240,8 @@
     "file": "chipping-sparrow-g4",
     "original": "chipping-sparrow-4.jpg",
     "place": "Fredericksburg",
-    "state": "Virginia"
+    "state": "Virginia",
+    "date": "2019-01-04"
    },
    {
     "file": "chipping-sparrow-g1",
@@ -9251,13 +9254,15 @@
     "file": "chipping-sparrow-g2",
     "original": "chipping-sparrow-2.jpg",
     "place": "Fredericksburg",
-    "state": "Virginia"
+    "state": "Virginia",
+    "date": "2019-01-04"
    },
    {
     "file": "chipping-sparrow-g3",
     "original": "chipping-sparrow-3.jpg",
     "place": "Fredericksburg",
-    "state": "Virginia"
+    "state": "Virginia",
+    "date": "2019-01-04"
    },
    {
     "file": "chipping-sparrow-g5",
