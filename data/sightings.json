@@ -2419,7 +2419,7 @@
    {
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ],
   "photos": [
@@ -2442,7 +2442,7 @@
     "original": "black-bellied-plover-3.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ]
  },
@@ -2894,7 +2894,7 @@
    {
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ],
   "photos": [
@@ -2903,14 +2903,14 @@
     "original": "greater-yellowlegs-1.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    },
    {
     "file": "greater-yellowlegs-g2",
     "original": "greater-yellowlegs-2.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ]
  },
@@ -2925,7 +2925,7 @@
    {
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    },
    {
     "place": "Janes Island State Park",
@@ -2946,14 +2946,14 @@
     "original": "willet-2.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    },
    {
     "file": "willet-g3",
     "original": "willet-3.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    },
    {
     "file": "willet-g4",
@@ -2975,7 +2975,7 @@
    {
     "place": "Newport News",
     "state": "Virginia",
-    "date": "2021-05-14"
+    "date": "2021-05-15"
    }
   ],
   "photos": [
@@ -6271,14 +6271,14 @@
   "family": "Tyrannidae",
   "sightings": [
    {
-    "place": "Fredericksburg",
-    "state": "Virginia",
-    "date": "2019-05-06"
-   },
-   {
     "place": "George Mason University",
     "state": "Virginia",
     "date": "2019-05-09"
+   },
+   {
+    "place": "Fredericksburg",
+    "state": "Virginia",
+    "date": "2020-05-06"
    }
   ],
   "photos": [
@@ -7302,7 +7302,7 @@
    {
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ],
   "photos": [
@@ -7311,14 +7311,14 @@
     "original": "marsh-wren-1.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    },
    {
     "file": "marsh-wren-g2",
     "original": "marsh-wren-2.jpg",
     "place": "Bombay Hook National Wildlife Refuge",
     "state": "Delaware",
-    "date": "2024-05-18"
+    "date": "2024-05-19"
    }
   ]
  },
@@ -8006,7 +8006,7 @@
    {
     "place": "Varina",
     "state": "Virginia",
-    "date": "2020-10-05"
+    "date": "2020-05-10"
    }
   ],
   "photos": [
@@ -11137,8 +11137,8 @@
   ]
  },
  {
-  "id": "insects-on-video",
-  "name": "Insects on video",
+  "id": "butterfly-video",
+  "name": "Butterfly",
   "number": null,
   "kind": "nature",
   "order": "",
@@ -11147,8 +11147,34 @@
   "sightings": [],
   "photos": [],
   "videos": [
-   "1yP4QOrfV8g",
-   "z_ZezVN7KrE",
+   "1yP4QOrfV8g"
+  ]
+ },
+ {
+  "id": "arrowhead-orbweaver-video",
+  "name": "Arrowhead Orbweaver",
+  "number": null,
+  "kind": "nature",
+  "order": "",
+  "group": "Insects",
+  "family": "",
+  "sightings": [],
+  "photos": [],
+  "videos": [
+   "z_ZezVN7KrE"
+  ]
+ },
+ {
+  "id": "beech-blight-aphid-video",
+  "name": "Beech Blight Aphids",
+  "number": null,
+  "kind": "nature",
+  "order": "",
+  "group": "Insects",
+  "family": "",
+  "sightings": [],
+  "photos": [],
+  "videos": [
    "Gp0chs1-Ttc"
   ]
  },

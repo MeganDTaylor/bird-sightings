@@ -13,34 +13,35 @@
 <link rel="icon" href="icon.png?v=2" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <div class="hero" id="top">
   <img src="photos/hero-3.jpg" alt="Wood stork gliding across a clear blue sky" fetchpriority="high">
-  <nav aria-label="Main"><a href="#photos">Photos</a><a href="https://docs.google.com/spreadsheets/d/121wesZB7186Y0wHEOVmyyXp9UXu3mU06U3CSkvvpw4o/edit">Life list</a></nav>
+  <nav aria-label="Main"><a href="#photos">Photos</a><a href="#map">Map</a><a href="https://docs.google.com/spreadsheets/d/121wesZB7186Y0wHEOVmyyXp9UXu3mU06U3CSkvvpw4o/edit">Life list</a></nav>
   <h1>Megan’s<br>Bird<br>Sightings</h1>
   <p><span id="total">210</span> birds in nine states since 2018</p>
 </div>
 <main id="photos">
   <form class="bar" role="search">
-    <div class="kinds" role="group" aria-label="What to show"><button type="button" data-kind="bird" aria-pressed="true">Birds</button><button type="button" data-kind="nature" aria-pressed="false">Other nature</button><button type="button" data-kind="" aria-pressed="false">Everything</button></div>
+    <div class="kinds" role="group" aria-label="What to show"><button type="button" data-kind="bird" aria-pressed="true">Birds</button><button type="button" data-kind="nature" aria-pressed="false">Other nature</button><button type="button" data-kind="video" aria-pressed="false">Videos</button><button type="button" data-kind="" aria-pressed="false">Everything</button></div>
     <select id="type" aria-label="Type, by scientific group"><option value="">All types</option></select>
     <select id="state" aria-label="State"><option value="">All states</option></select>
     <select id="year" aria-label="Year"><option value="">All years</option></select>
     <select id="sort" aria-label="Sort by"><option value="new">Newest first</option><option value="group">Scientific order</option><option value="name">A to Z</option></select>
     <input id="find" type="search" placeholder="Search" aria-label="Search by bird or place" autocomplete="off">
   </form>
-  <p id="count" role="status"></p>
+  <div class="line"><p id="count" role="status"></p><button type="button" id="swap">See these on a map</button></div>
   <div id="wall"></div>
+  <div id="atlas" hidden><div id="chart" role="region" aria-label="Map of birding places"></div><div id="panel"></div></div>
 </main>
 <footer><p>More birds on the way.</p><small>Photos © Megan Taylor. Please ask before using them. <a href="#top">Back to top</a></small></footer>
 <dialog id="view" aria-labelledby="v-name">
-  <img id="big" alt="">
-  <div class="about"><div><h2 id="v-name"></h2><p id="v-seen"></p><p id="v-kind"></p><p id="v-video"></p></div><div id="thumbs"></div></div>
-  <button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button><button id="close" aria-label="Close">✕</button>
+  <img id="big" alt=""><div id="player" hidden></div>
+  <div class="about"><div><h2 id="v-name"></h2><p id="v-seen"></p><p id="v-first"></p><p id="v-kind"></p></div><div id="thumbs"></div></div>
+  <button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button><button id="close" aria-label="Close" autofocus>✕</button>
 </dialog>
 <noscript><p>This site needs JavaScript to show the photos.</p></noscript>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
